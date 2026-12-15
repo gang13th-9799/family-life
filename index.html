@@ -36,6 +36,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 #v-home.on{min-height:100vh;min-height:100dvh;display:grid;place-items:center;position:relative}
 #v-home .mbtn{position:absolute;top:max(16px,env(safe-area-inset-top,0px));left:max(16px,env(safe-area-inset-left,0px));width:48px;height:48px;background:transparent;color:var(--ink);box-shadow:none}
 #v-home .mbtn svg{width:26px;height:26px}
+#v-home .hero{display:grid;justify-items:center;gap:14px}
+#v-home .word{font:800 clamp(20px,3.4vw,26px)/1 Prompt,sans-serif;letter-spacing:1px;color:var(--ink)}
+#v-home .word b{color:var(--red)}
 #v-home .mark{display:block;width:clamp(88px,22vw,128px);aspect-ratio:1;background:var(--red);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
 #v-home .foot{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font:500 13px Prompt,sans-serif;color:var(--mute);letter-spacing:.3px}
 
@@ -134,8 +137,8 @@ footer .brand b{color:#ff4b50}
 <main>
 <section class="view" id="v-home">
   <button class="mbtn" type="button" data-open aria-label="เปิดเมนู" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <i class="mark" role="img" aria-label="Family Life"></i>
-  <div class="foot"><i class="lg" aria-hidden="true"></i>FAMILY LIFE</div>
+  <div class="hero"><i class="mark" aria-hidden="true"></i><div class="word">FAMILY <b>LIFE</b></div></div>
+  <div class="foot">BE APART OF SUCCESS</div>
 </section>
 
 <section class="view" id="v-business"><div class="band"><div class="wrap">
