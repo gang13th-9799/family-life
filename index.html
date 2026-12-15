@@ -47,21 +47,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 #v-home .mark .pb{clip-path:polygon(-2% 102%,102% 102%,50% 46%)}
 #v-home .mark .pl{clip-path:polygon(-2% -2%,-2% 102%,54% 50%)}
 #v-home .mark::after{content:"";position:absolute;inset:-25%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgb(255 75 80 / .45),transparent 62%);opacity:0;pointer-events:none}
-#v-home .mark.go{animation:fl-pop 1.2s both}
+#v-home .mark.go{animation:fl-pop 1.6s both}
 #v-home .mark.go .whole{animation:fl-hide 1.2s step-end both}
 #v-home .mark.go .pt{animation:fl-t 1.2s cubic-bezier(.3,.7,.3,1) both}
 #v-home .mark.go .pr{animation:fl-r 1.2s cubic-bezier(.3,.7,.3,1) both}
 #v-home .mark.go .pb{animation:fl-b 1.2s cubic-bezier(.3,.7,.3,1) both}
 #v-home .mark.go .pl{animation:fl-l 1.2s cubic-bezier(.3,.7,.3,1) both}
-#v-home .mark.go::after{animation:fl-glow 1.2s ease-out both}
+#v-home .mark.go::after{animation:fl-glow 1.6s ease-out both}
 @keyframes fl-hide{0%{opacity:0}100%{opacity:1}}
 @keyframes fl-t{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateY(-38%)}70%{opacity:1;transform:translateY(3%)}85%,100%{opacity:1;transform:none}}
 @keyframes fl-r{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateX(38%)}70%{opacity:1;transform:translateX(-3%)}85%,100%{opacity:1;transform:none}}
 @keyframes fl-b{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateY(38%)}70%{opacity:1;transform:translateY(-3%)}85%,100%{opacity:1;transform:none}}
 @keyframes fl-l{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateX(-38%)}70%{opacity:1;transform:translateX(3%)}85%,100%{opacity:1;transform:none}}
-@keyframes fl-pop{0%,68%{transform:none}78%{transform:scale(1.06)}100%{transform:none}}
-@keyframes fl-glow{0%,62%{opacity:0;transform:scale(.6)}76%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
-@media(prefers-reduced-motion:reduce){#v-home .mark.go .p{animation:none}#v-home .mark.go .whole{animation:none}}
+@keyframes fl-pop{0%,51%{transform:none}58%{transform:scale(1.07)}72%,100%{transform:none}}
+@keyframes fl-glow{0%,46%{opacity:0;transform:scale(.6)}57%{opacity:1;transform:scale(1)}80%,100%{opacity:0;transform:scale(1.35)}}
+#v-home .mark .rg{position:absolute;inset:0;border:2px solid var(--red);border-radius:24%;opacity:0;pointer-events:none}
+#v-home .mark .sp{position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#f6b21b;opacity:0;pointer-events:none}
+#v-home .mark.go .rg{animation:fl-ring 1.6s cubic-bezier(.2,.7,.3,1) both}
+#v-home .mark.go .rg2{animation-delay:.14s;animation-duration:1.46s}
+#v-home .mark.go .sp{animation:fl-spark 1.6s cubic-bezier(.2,.8,.3,1) both}
+@keyframes fl-ring{0%,52%{opacity:0;transform:scale(.92)}57%{opacity:.75}100%{opacity:0;transform:scale(1.9)}}
+@keyframes fl-spark{0%,53%{opacity:0;transform:translate(0,0) scale(.3)}60%{opacity:1;transform:translate(calc(var(--x)*.35),calc(var(--y)*.35)) scale(1)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.4)}}
+@media(prefers-reduced-motion:reduce){#v-home .mark.go .p{animation:none}#v-home .mark.go .whole{animation:none}#v-home .mark.go .rg,#v-home .mark.go .sp{animation:none}}
 #v-home .foot{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font:500 13px Prompt,sans-serif;color:var(--mute);letter-spacing:.3px}
 
 /* inner pages header */
@@ -159,7 +166,7 @@ footer .brand b{color:#ff4b50}
 <main>
 <section class="view" id="v-home">
   <button class="mbtn" type="button" data-open aria-label="เปิดเมนู" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <div class="hero"><button class="mark" type="button" id="mark" aria-label="Family Life"><i class="whole"></i><i class="p pt"></i><i class="p pr"></i><i class="p pb"></i><i class="p pl"></i></button><div class="word">FAMILY <b>LIFE</b></div></div>
+  <div class="hero"><button class="mark" type="button" id="mark" aria-label="Family Life"><i class="whole"></i><i class="p pt"></i><i class="p pr"></i><i class="p pb"></i><i class="p pl"></i><span class="rg"></span><span class="rg rg2"></span><span class="sp" style="--x:0px;--y:-80px"></span><span class="sp" style="--x:44px;--y:-44px"></span><span class="sp" style="--x:80px;--y:0px"></span><span class="sp" style="--x:44px;--y:44px"></span><span class="sp" style="--x:0px;--y:80px"></span><span class="sp" style="--x:-44px;--y:44px"></span><span class="sp" style="--x:-80px;--y:0px"></span><span class="sp" style="--x:-44px;--y:-44px"></span></button><div class="word">FAMILY <b>LIFE</b></div></div>
   <div class="foot">BE APART OF SUCCESS</div>
 </section>
 
