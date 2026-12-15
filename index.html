@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Life ศูนย์ความรู้</title>
+<meta name="claude:search" content="ต้นแบบเว็บไซต์ความรู้ภาษาไทยสำหรับสมาชิกกลุ่มธุรกิจ หน้าแรกโล่งสีขาวมีแค่ปุ่มเมนูสีแดงตรงกลาง แตะแล้วเมนูเต็มจอเด้งออกมาให้เลือกหมวดธุรกิจ สินค้า แรงบันดาลใจ สมาชิกใหม่ และกิจกรรม พร้อมช่องค้นหา โทนแดงขาวเทาดำ เนื้อหาเป็นตัวอย่างรอใส่ของจริง">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141111);--ink:light-dark(#151313,#f3efee);--mute:light-dark(#5d5857,#b9b1af);
+--red:light-dark(#d71920,#ff4b50);--deep:light-dark(#a50f15,#7d0b10);--grey:light-dark(#efedeb,#221c1c);
+--line:light-dark(#dcd8d5,#3a3131);--card:light-dark(#ffffff,#1b1616)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Sarabun,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand,button,.menu a{font-family:Prompt,Tahoma,sans-serif}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.08;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(24px,4vw,34px);line-height:1.15;margin:0 0 8px}
+h3{font-size:19px;line-height:1.3;margin:0}
+p{margin:0 0 12px}
+a{color:var(--red)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* menu button */
+.mbtn{width:56px;height:56px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgb(215 25 32 / .28)}
+.mbtn svg{width:26px;height:26px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+
+/* home: clean */
+#v-home.on{min-height:100%;display:grid;place-items:center;position:relative}
+#v-home .mbtn{width:88px;height:88px}
+#v-home .mbtn svg{width:38px;height:38px}
+#v-home .foot{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font:500 13px Prompt,sans-serif;color:var(--mute);letter-spacing:.3px}
+
+/* inner pages header */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px}
+body.home header{display:none}
+body.home footer{display:none}
+.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand b{color:var(--red)}
+header .mbtn{width:48px;height:48px;box-shadow:none}
+
+/* pop-out menu */
+.menu{position:fixed;inset:0;z-index:20;background:var(--red);color:#fff;display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top,0px)) max(6vw,20px) 28px;overflow-y:auto;visibility:hidden;opacity:0;transform:scale(.96);transition:opacity .2s,transform .2s,visibility 0s .2s}
+.menu.open{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
+@media(prefers-reduced-motion:reduce){.menu,.menu.open{transition:none;transform:none}}
+.menu .x{align-self:flex-end;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer}
+.menu .x svg{width:24px;height:24px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.menu nav{display:grid;gap:4px;margin:12px 0 20px;max-width:640px;width:100%;align-self:center}
+.menu nav a{color:#fff;text-decoration:none;font-size:clamp(26px,6vw,38px);font-weight:700;padding:10px 0;border-bottom:1px solid rgb(255 255 255 / .25);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.menu nav a small{font:400 15px Sarabun,sans-serif;color:#ffe1e2;text-align:right}
+.menu nav a[aria-current]{color:#151313}
+.menu .search{max-width:640px;width:100%;align-self:center}
+.menu input{width:100%;font:16px Sarabun,sans-serif;padding:12px 14px;border-radius:12px;border:0;min-height:48px;background:#fff;color:#151313}
+.menu .list details{background:#fff;color:#151313;border:0}
+.menu .list summary small{color:#5d5857}
+.menu .list .cat{color:#a50f15}
+.menu .tag{margin-top:auto;padding-top:20px;text-align:center;font:700 18px Prompt,sans-serif;color:#ffe1e2}
+
+.note{font-size:14px;color:var(--mute);background:var(--grey);border-radius:10px;padding:8px 12px;display:inline-block;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;padding:0;list-style:none;margin:16px 0 0}
+.steps li{border-left:4px solid var(--red);padding:4px 0 4px 14px}
+.steps li b{font-family:Prompt,sans-serif;display:block}
+.list{display:grid;gap:10px;margin-top:16px}
+.list:empty{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px}
+summary{cursor:pointer;list-style:none;padding:14px 0;display:flex;gap:12px;align-items:flex-start;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary .cat{font-size:13px;color:var(--red);font-weight:600;white-space:nowrap}
+summary h3{font-size:17px}
+summary small{display:block;color:var(--mute);font-size:15px;font-family:Sarabun,sans-serif;font-weight:400}
+details[open] summary{border-bottom:1px solid var(--line)}
+details .body{padding:12px 0 16px}
+.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:12px}
+.ev div{background:#151313;color:#f3efee;border-radius:16px;padding:20px}
+.ev b{font-family:Prompt,sans-serif;font-size:22px;color:#ff4b50;display:block}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.cats button{font:500 15px Prompt,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.cats button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.warn{border:2px solid var(--red);border-radius:16px;padding:16px 18px;margin-top:20px}
+.warn h3{color:var(--red);margin-bottom:6px}
+.tpl{display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:16px;background:var(--grey);border-radius:18px;padding:18px;margin-top:16px}
+.tpl .img{aspect-ratio:1;border-radius:12px;background:repeating-linear-gradient(45deg,var(--line) 0 8px,transparent 8px 16px);display:grid;place-items:center;font-size:13px;color:var(--mute);text-align:center;padding:8px}
+.tpl dl{margin:0;display:grid;gap:6px}
+.tpl dt{font-family:Prompt,sans-serif;font-weight:700;font-size:15px}
+.tpl dd{margin:0 0 4px;color:var(--mute);font-size:15px}
+@media(max-width:520px){.tpl{grid-template-columns:1fr}.tpl .img{max-width:160px}}
+.quote{background:var(--red);color:#fff;border-radius:20px;padding:clamp(22px,4vw,40px);font-family:Prompt,sans-serif;font-weight:700;font-size:clamp(22px,3.6vw,32px);line-height:1.3}
+.quote button{display:block;margin-top:16px;font:500 15px Prompt,sans-serif;background:#fff;color:#a50f15;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+.empty{border:2px dashed var(--line);border-radius:16px;padding:20px;color:var(--mute)}
+.empty b{color:var(--ink);font-family:Prompt,sans-serif;display:block;margin-bottom:4px}
+.view{display:none}.view.on{display:block}
+footer{background:#151313;color:#cfc7c5;font-size:15px}
+footer .brand{color:#fff;display:block;margin-bottom:6px}
+footer .brand b{color:#ff4b50}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home">FAMILY <b>LIFE</b></a>
+  <button class="mbtn" type="button" data-open aria-label="เปิดเมนู" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="เมนู">
+  <button class="x" type="button" id="mclose" aria-label="ปิดเมนู"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <nav aria-label="เมนูหลัก">
+    <a href="#business">ธุรกิจ<small>พื้นฐานและแผนธุรกิจ</small></a>
+    <a href="#products">สินค้า<small>ข้อมูลตามแหล่งทางการ</small></a>
+    <a href="#inspire">แรงบันดาลใจ<small>คำคมและเรื่องราว</small></a>
+    <a href="#start">สมาชิกใหม่<small>เริ่มตรงนี้</small></a>
+    <a href="#events">กิจกรรม<small>งานประจำสัปดาห์</small></a>
+    <a href="https://gang13th-9799.github.io/financegame/" target="_blank" rel="noopener">เกมอิสรภาพทางการเงิน<small>เล่นเกมฝึกคิดเรื่องเงิน ↗</small></a>
+    <a href="#home">หน้าแรก<small></small></a>
+  </nav>
+  <form class="search" id="sf" role="search">
+    <input id="q" type="search" placeholder="ค้นหาบทความ เช่น PV, คำคม" autocomplete="off" aria-label="ค้นหาบทความ">
+    <div class="list" id="results"></div>
+  </form>
+  <div class="tag">Be apart of Success</div>
+</div>
+
+<main>
+<section class="view" id="v-home">
+  <button class="mbtn" type="button" data-open aria-label="เปิดเมนู" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="foot">FAMILY LIFE</div>
+</section>
+
+<section class="view" id="v-business"><div class="band"><div class="wrap">
+  <h1>ข้อมูลธุรกิจ</h1>
+  <p class="note">บทความในหน้านี้เป็นตัวอย่างหัวข้อ รอทีมใส่เนื้อหาจริงจากคู่มือทางการ</p>
+  <a class="game" href="https://gang13th-9799.github.io/financegame/" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--red);color:#fff;text-decoration:none;border-radius:16px;padding:16px 18px;margin:4px 0 16px"><span><b style="font-family:Prompt,sans-serif;font-size:19px;display:block">เกมอิสรภาพทางการเงิน</b><span style="font-size:15px;color:#ffe1e2">ฝึกสร้างรายได้แบบ passive ผ่านเกมกระดาน เล่นได้ 6 คน</span></span><span style="font:600 15px Prompt,sans-serif;background:#fff;color:#a50f15;border-radius:999px;padding:8px 16px;white-space:nowrap">เล่นเกม ↗</span></a>
+  <div class="cats" id="c-business"></div>
+  <div class="list" id="l-business"></div>
+</div></div></section>
+
+<section class="view" id="v-products"><div class="band"><div class="wrap">
+  <h1>ข้อมูลสินค้า</h1>
+  <p class="note">หมวดและหน้าสินค้าเป็นแม่แบบ ยังไม่มีข้อมูลสินค้าจริง</p>
+  <div class="cats" id="c-products"></div>
+  <div class="list" id="l-products"></div>
+  <h2 style="margin-top:32px">แม่แบบหน้าสินค้า 1 ชิ้น</h2>
+  <div class="tpl">
+    <div class="img">รูปสินค้าจากเว็บทางการ</div>
+    <dl>
+      <dt>ชื่อสินค้า</dt><dd>ตามที่เขียนบนฉลากและเว็บทางการ</dd>
+      <dt>รายละเอียด</dt><dd>คัดลอกจากข้อมูลทางการเท่านั้น ไม่แต่งเติม</dd>
+      <dt>เลข อย. (ถ้ามี)</dt><dd>ใส่ตามฉลาก</dd>
+      <dt>วิธีใช้</dt><dd>ตามฉลาก</dd>
+      <dt>ประสบการณ์ของสมาชิก</dt><dd>เล่าการใช้งานทั่วไปได้ แต่ไม่อ้างผลรักษาโรค</dd>
+    </dl>
+  </div>
+  <div class="warn">
+    <h3>ก่อนลงข้อมูลสินค้า</h3>
+    <p>อาหารเสริมและเครื่องสำอางมีกฎของ อย. เรื่องการโฆษณา ห้ามอ้างว่ารักษา ป้องกัน หรือบำบัดโรค ควรใช้ข้อความตามฉลากและเว็บทางการของ Amway ประเทศไทยเท่านั้น</p>
+    <p style="margin:0">Amway ก็มีจรรยาบรรณสำหรับนักธุรกิจเรื่องการทำสื่อและเว็บไซต์ ควรเช็กกับ Amway ประเทศไทยก่อนเปิดให้คนนอกกลุ่มเห็น</p>
+  </div>
+</div></div></section>
+
+<section class="view" id="v-inspire"><div class="band"><div class="wrap">
+  <h1>แรงบันดาลใจ</h1>
+  <p class="note">คำคมด้านล่างเป็นข้อความตัวอย่าง</p>
+  <div class="quote"><span id="qt">ไปคนเดียวไปได้เร็ว ไปด้วยกันไปได้ไกล</span><button type="button" id="qn">คำคมถัดไป</button></div>
+  <div class="grid" style="margin-top:20px">
+    <div class="empty"><b>เรื่องราวของสมาชิก</b>พื้นที่สำหรับเรื่องจริงจากคนในทีม ใส่เมื่อเจ้าของเรื่องยินยอม</div>
+    <div class="empty"><b>คลิปจากงานของทีม</b>เช่น ช่วงปิดท้ายของ Family BTC</div>
+    <div class="empty"><b>หนังสือแนะนำ</b>รายชื่อหนังสือที่ทีมอยากให้อ่าน</div>
+  </div>
+  <div class="cats" id="c-inspire" style="margin-top:24px"></div>
+  <div class="list" id="l-inspire"></div>
+</div></div></section>
+
+<section class="view" id="v-start"><div class="band"><div class="wrap">
+  <h1>สมาชิกใหม่ เริ่มตรงนี้</h1>
+  <p class="note">ขั้นตอนตัวอย่าง รอทีมกำหนดลำดับจริง</p>
+  <ol class="steps">
+    <li><b>รู้จักทีม Family Life</b>เป้าหมายของกลุ่มและคนที่ช่วยดูแลคุณ</li>
+    <li><b>เข้าใจคำพื้นฐาน</b>PV, BV และคำที่ได้ยินบ่อยในงาน</li>
+    <li><b>ลองใช้สินค้าจริง</b>เริ่มจากสินค้าที่ใช้ในบ้านทุกวัน</li>
+    <li><b>เข้างานประจำสัปดาห์</b>Money Monday และ Family BTC</li>
+    <li><b>สอนต่อได้</b>ใช้ชุดเนื้อหาเดียวกันกับทีมของคุณ</li>
+  </ol>
+</div></div></section>
+
+<section class="view" id="v-events"><div class="band"><div class="wrap">
+  <h1>กิจกรรมประจำสัปดาห์</h1>
+  <p class="note">วันเวลาและสถานที่รอทีมใส่</p>
+  <div class="ev">
+    <div><b>Money Monday</b>เรื่องเงินและการวางแผนธุรกิจ</div>
+    <div><b>Family BTC</b>งานพบปะของทีม พร้อมช่วงปิดท้ายสร้างแรงบันดาลใจ</div>
+  </div>
+</div></div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span class="brand">FAMILY <b>LIFE</b></span>
+  <p>Be apart of Success</p>
+  <p style="margin:0">เว็บไซต์ภายในของกลุ่ม Family Life ไม่ใช่เว็บไซต์ทางการของ Amway ประเทศไทย ข้อมูลสินค้าและแผนธุรกิจให้ยึดตามเอกสารทางการ</p>
+</div></footer>
+
+<script>
+{
+const items=[
+ {s:'business',c:'เริ่มต้น',t:'สมัครแล้วทำอะไรต่อ ใน 7 วันแรก',d:'เช็กลิสต์สำหรับสมาชิกใหม่',b:'พื้นที่สำหรับเช็กลิสต์ของทีม เช่น คนที่ต้องคุยด้วย งานที่ควรเข้า และสินค้าที่ควรลองก่อน'},
+ {s:'business',c:'พื้นฐาน',t:'PV และ BV คืออะไร',d:'อธิบายคำที่ได้ยินบ่อยแบบเข้าใจง่าย',b:'ใส่คำอธิบายจากคู่มือธุรกิจทางการของ Amway ประเทศไทย เพื่อให้ทุกคนเข้าใจตรงกัน'},
+ {s:'business',c:'แผนธุรกิจ',t:'แผนการตลาด สรุปจากคู่มือทางการ',d:'อ้างอิงเอกสารทางการทุกตัวเลข',b:'ตัวเลขและเงื่อนไขทุกข้อควรคัดลอกจากเอกสารทางการ พร้อมบอกวันที่ของเอกสาร'},
+ {s:'business',c:'แผนธุรกิจ',t:'Power of 5,000 PV 2026',d:'สไลด์ของทีม แปลงเป็นบทความอ่านบนมือถือ',b:'นำเนื้อหาจากสไลด์ของทีมมาใส่ ส่วนที่พูดถึงรายได้ควรเขียนเป็นตัวอย่างการคำนวณตามแผน ไม่ใช่สัญญาว่าจะได้'},
+ {s:'business',c:'สอนทีม',t:'Copy + Paste สอนต่อให้ได้แบบเดียวกัน',d:'ทำซ้ำให้ทีมทำตามได้ทุกคน',b:'ขั้นตอนการสอนต่อที่ทีมใช้จริง พร้อมสื่อที่ส่งต่อได้'},
+ {s:'business',c:'จรรยาบรรณ',t:'พูดเรื่องรายได้อย่างไรให้ถูกต้อง',d:'สิ่งที่ควรและไม่ควรพูดกับคนใหม่',b:'สรุปจากจรรยาบรรณของ Amway ประเทศไทย ให้สมาชิกใช้เป็นแนวทางเดียวกัน'},
+ {s:'products',c:'โภชนาการ',t:'หมวดโภชนาการและอาหารเสริม',d:'ยังไม่มีสินค้า รอเพิ่มจากข้อมูลทางการ',b:'ทุกข้อความต้องตรงตามฉลากและที่ อย. อนุญาต'},
+ {s:'products',c:'ความงาม',t:'หมวดความงามและดูแลผิว',d:'ยังไม่มีสินค้า รอเพิ่มจากข้อมูลทางการ',b:'ใช้รายละเอียดและวิธีใช้จากเว็บทางการ'},
+ {s:'products',c:'ของใช้ในบ้าน',t:'หมวดของใช้ในบ้าน',d:'ยังไม่มีสินค้า รอเพิ่มจากข้อมูลทางการ',b:'ใช้รายละเอียดและวิธีใช้จากเว็บทางการ'},
+ {s:'products',c:'ดูแลตัวเอง',t:'หมวดของใช้ส่วนตัว',d:'ยังไม่มีสินค้า รอเพิ่มจากข้อมูลทางการ',b:'ใช้รายละเอียดและวิธีใช้จากเว็บทางการ'},
+ {s:'products',c:'เครื่องใช้',t:'หมวดเครื่องใช้ในบ้าน',d:'ยังไม่มีสินค้า รอเพิ่มจากข้อมูลทางการ',b:'ใช้รายละเอียดและวิธีใช้จากเว็บทางการ'},
+ {s:'inspire',c:'ตั้งเป้า',t:'เขียนเป้าหมายให้เห็นภาพ',d:'บทความตัวอย่างเรื่องการตั้งเป้า',b:'พื้นที่สำหรับบทความของทีม'},
+ {s:'inspire',c:'ทัศนคติ',t:'วันที่ท้อ ทำอะไรได้บ้าง',d:'บทความตัวอย่างสำหรับวันที่เหนื่อย',b:'พื้นที่สำหรับบทความของทีม'},
+ {s:'inspire',c:'ทีม',t:'ทำไมไปด้วยกันถึงไปได้ไกล',d:'บทความตัวอย่างเรื่องพลังของทีม',b:'พื้นที่สำหรับบทความของทีม'}
+];
+const quotes=['ไปคนเดียวไปได้เร็ว ไปด้วยกันไปได้ไกล','ก้าวเล็ก ๆ ทุกวัน ดีกว่าก้าวใหญ่ที่ไม่เคยเริ่ม','สำเร็จได้ เมื่อเราช่วยให้คนอื่นสำเร็จด้วย','ทำซ้ำสิ่งที่ถูกต้อง จนกลายเป็นนิสัย'];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const row=i=>`<details><summary><span class="cat">${esc(i.c)}</span><div><h3>${esc(i.t)}</h3><small>${esc(i.d)}</small></div></summary><div class="body">${esc(i.b)}</div></details>`;
+const filt={};
+function drawList(s){
+  const f=filt[s]||'ทั้งหมด';
+  document.getElementById('l-'+s).innerHTML=items.filter(i=>i.s===s&&(f==='ทั้งหมด'||i.c===f)).map(row).join('');
+  const cats=['ทั้งหมด',...new Set(items.filter(i=>i.s===s).map(i=>i.c))];
+  document.getElementById('c-'+s).innerHTML=cats.map(c=>`<button type="button" data-s="${s}" data-c="${esc(c)}" aria-pressed="${c===f}">${esc(c)}</button>`).join('');
+}
+['business','products','inspire'].forEach(drawList);
+document.addEventListener('click',e=>{const b=e.target.closest('.cats button');if(!b)return;filt[b.dataset.s]=b.dataset.c;drawList(b.dataset.s)});
+
+const menu=document.getElementById('menu'),q=document.getElementById('q'),res=document.getElementById('results');
+let opener=null;
+function setOpen(o){
+  menu.classList.toggle('open',o);
+  document.querySelectorAll('[data-open]').forEach(b=>b.setAttribute('aria-expanded',o));
+  document.body.style.overflow=o?'hidden':'';
+  if(o){document.getElementById('mclose').focus()}else if(opener){opener.focus()}
+}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{opener=b;setOpen(true)}));
+document.getElementById('mclose').addEventListener('click',()=>setOpen(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setOpen(false)});
+menu.addEventListener('click',e=>{if(e.target.closest('nav a'))setOpen(false)});
+
+const secName={business:'ธุรกิจ',products:'สินค้า',inspire:'แรงบันดาลใจ'};
+q.addEventListener('input',()=>{
+  const v=q.value.trim().toLowerCase();
+  if(!v){res.innerHTML='';return}
+  const hit=items.filter(i=>(i.t+i.d+i.c+i.b).toLowerCase().includes(v));
+  res.innerHTML=hit.length?hit.map(i=>row({...i,c:secName[i.s]})).join(''):'<p style="margin:4px 0">ยังไม่มีบทความที่ตรงกับคำนี้</p>';
+});
+document.getElementById('sf').addEventListener('submit',e=>e.preventDefault());
+let qi=0;document.getElementById('qn').addEventListener('click',()=>{qi=(qi+1)%quotes.length;document.getElementById('qt').textContent=quotes[qi]});
+
+const views=['home','business','products','inspire','start','events'];
+function route(){
+  const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
+  views.forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));
+  document.body.classList.toggle('home',v==='home');
+  menu.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
