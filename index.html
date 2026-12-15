@@ -39,7 +39,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 #v-home .hero{display:grid;justify-items:center;gap:14px}
 #v-home .word{font:800 clamp(20px,3.4vw,26px)/1 Prompt,sans-serif;letter-spacing:1px;color:var(--ink)}
 #v-home .word b{color:var(--red)}
-#v-home .mark{display:block;width:clamp(88px,22vw,128px);aspect-ratio:1;background:var(--red);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+#v-home .mark{display:block;position:relative;isolation:isolate;width:clamp(88px,22vw,128px);aspect-ratio:1;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#v-home .mark i{position:absolute;inset:0;background:var(--red);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+#v-home .mark .p{opacity:0}
+#v-home .mark .pt{clip-path:polygon(-2% -2%,102% -2%,50% 54%)}
+#v-home .mark .pr{clip-path:polygon(102% -2%,102% 102%,46% 50%)}
+#v-home .mark .pb{clip-path:polygon(-2% 102%,102% 102%,50% 46%)}
+#v-home .mark .pl{clip-path:polygon(-2% -2%,-2% 102%,54% 50%)}
+#v-home .mark::after{content:"";position:absolute;inset:-25%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgb(255 75 80 / .45),transparent 62%);opacity:0;pointer-events:none}
+#v-home .mark.go{animation:fl-pop 1.2s both}
+#v-home .mark.go .whole{animation:fl-hide 1.2s step-end both}
+#v-home .mark.go .pt{animation:fl-t 1.2s cubic-bezier(.3,.7,.3,1) both}
+#v-home .mark.go .pr{animation:fl-r 1.2s cubic-bezier(.3,.7,.3,1) both}
+#v-home .mark.go .pb{animation:fl-b 1.2s cubic-bezier(.3,.7,.3,1) both}
+#v-home .mark.go .pl{animation:fl-l 1.2s cubic-bezier(.3,.7,.3,1) both}
+#v-home .mark.go::after{animation:fl-glow 1.2s ease-out both}
+@keyframes fl-hide{0%{opacity:0}100%{opacity:1}}
+@keyframes fl-t{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateY(-38%)}70%{opacity:1;transform:translateY(3%)}85%,100%{opacity:1;transform:none}}
+@keyframes fl-r{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateX(38%)}70%{opacity:1;transform:translateX(-3%)}85%,100%{opacity:1;transform:none}}
+@keyframes fl-b{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateY(38%)}70%{opacity:1;transform:translateY(-3%)}85%,100%{opacity:1;transform:none}}
+@keyframes fl-l{0%{opacity:1;transform:none}25%{opacity:.35;transform:translateX(-38%)}70%{opacity:1;transform:translateX(3%)}85%,100%{opacity:1;transform:none}}
+@keyframes fl-pop{0%,68%{transform:none}78%{transform:scale(1.06)}100%{transform:none}}
+@keyframes fl-glow{0%,62%{opacity:0;transform:scale(.6)}76%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
+@media(prefers-reduced-motion:reduce){#v-home .mark.go .p{animation:none}#v-home .mark.go .whole{animation:none}}
 #v-home .foot{position:absolute;bottom:max(20px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font:500 13px Prompt,sans-serif;color:var(--mute);letter-spacing:.3px}
 
 /* inner pages header */
@@ -137,7 +159,7 @@ footer .brand b{color:#ff4b50}
 <main>
 <section class="view" id="v-home">
   <button class="mbtn" type="button" data-open aria-label="เปิดเมนู" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <div class="hero"><i class="mark" aria-hidden="true"></i><div class="word">FAMILY <b>LIFE</b></div></div>
+  <div class="hero"><button class="mark" type="button" id="mark" aria-label="Family Life"><i class="whole"></i><i class="p pt"></i><i class="p pr"></i><i class="p pb"></i><i class="p pl"></i></button><div class="word">FAMILY <b>LIFE</b></div></div>
   <div class="foot">BE APART OF SUCCESS</div>
 </section>
 
@@ -267,6 +289,9 @@ q.addEventListener('input',()=>{
 document.getElementById('sf').addEventListener('submit',e=>e.preventDefault());
 let qi=0;document.getElementById('qn').addEventListener('click',()=>{qi=(qi+1)%quotes.length;document.getElementById('qt').textContent=quotes[qi]});
 
+const mark=document.getElementById('mark');
+mark.addEventListener('click',()=>{mark.classList.remove('go');void mark.offsetWidth;mark.classList.add('go')});
+mark.addEventListener('animationend',e=>{if(e.target===mark)mark.classList.remove('go')});
 const views=['home','business','products','inspire','start','events'];
 function route(){
   const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
