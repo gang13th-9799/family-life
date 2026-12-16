@@ -1,0 +1,2167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>แผนธุรกิจ Family Life · งานนำเสนอ 33 สไลด์</title>
+<meta name="claude:search" content="ตัวอย่างงานนำเสนอแผนธุรกิจ Amway Core Plan ของกลุ่ม Family Life แบบมีแอนิเมชัน 5 สไลด์ สไตล์โมเดิร์นมินิมอล เลือกโทนสีได้">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Family Life">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* neutrals */
+  --bg:#ffffff; --bg2:#f4f6fa; --card:#ffffff; --line:#e2e7ef; --ink:#15203a; --grey:#5f6879;
+  /* theme: primary (สีหลัก) + secondary (สีรอง), chosen by the user */
+  --fill:#2050b0; --acc:#1d3f8f; --accd:#9db8ff; --soft:#eaf0fc;
+  --fillB:#e0343a; --accB:#c0282e; --softB:#fdeaea; --onB:#fff;
+  --fill2:#0f2a5c; --sl:#0f2a5c; --sld:#8fa6d6; --soft2:#e3e8f1;
+  --fillC:#f5a623; --slC:#a86d00; --softC:#fff3dc; --onC:#1b1b1b;
+  --fillD:#3fa9f5; --slD:#1477c2; --softD:#e6f3fe;
+  /* accents (สีเน้น): same meaning in every theme */
+  --mark:#ffd84a; --markSoft:#fff3bf; --good:#1e9e5a; --goodSoft:#e3f5ea; --emph:#d32f2f;
+  --on1:#fff; --on2:#fff; --onGood:#fff;
+  --hi:var(--mark); --hiSoft:var(--markSoft); --glow:rgba(0,0,0,.14);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+:root[data-theme="dark"]{--bg:#121418;--bg2:#1a1d23;--card:#1c1f26;--line:#30343d;--ink:#f1f2f5;--grey:#a9aeb9;--acc:var(--accd);--sl:var(--sld);--soft:#232833;--soft2:#2a2f39;--markSoft:#4a3f12;--goodSoft:#173a28;--emph:#ff6b6b}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--ink);transition:background .4s,color .4s}
+body{font-family:Prompt,system-ui,sans-serif;overflow:hidden}
+.acc{color:var(--acc)}
+
+/* deck */
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;width:100%;height:100%;scroll-snap-align:start;position:relative;overflow-y:auto;overflow-x:hidden;padding:clamp(70px,9vh,96px) clamp(18px,5vw,88px) 96px;padding:clamp(70px,9vh,96px) clamp(18px,5cqw,88px) 96px}
+.inner{max-width:1200px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,2.6vh,28px)}
+
+/* chrome */
+.brand{position:fixed;top:18px;left:clamp(14px,3vw,32px);left:clamp(14px,3cqw,32px);display:flex;align-items:center;gap:10px;z-index:6;font-family:Prompt;font-weight:600;letter-spacing:.22em;font-size:12px}
+.mark{display:inline-block;background:var(--fill);-webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat;transition:background .4s}
+.brand .mark{width:28px;height:28px}
+.count{position:fixed;right:clamp(14px,3vw,32px);right:clamp(14px,3cqw,32px);top:22px;font-family:Prompt;font-size:13px;color:var(--grey);z-index:6;letter-spacing:.1em}
+.count b{color:var(--acc);font-weight:700}
+.pal{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:6;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line);box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.pal span{font-family:Prompt;font-size:12px;color:var(--grey);white-space:nowrap}
+.sw{width:24px;height:24px;border-radius:50%;border:2px solid var(--card);outline:1.5px solid transparent;cursor:pointer;padding:0;transition:outline-color .2s,transform .2s}
+.sw:hover{transform:scale(1.1)}
+.sw[aria-pressed="true"]{outline-color:var(--ink)}
+.nav{position:fixed;left:0;right:0;bottom:16px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:6;pointer-events:none}
+.nav>*{pointer-events:auto}
+.btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--fill);color:var(--on1);border-color:var(--fill)}
+.btn:disabled{opacity:.35;pointer-events:none}
+.btn svg{width:18px;height:18px}
+.dots{display:flex;gap:8px;padding:10px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.dot{width:8px;height:8px;border-radius:99px;background:var(--line);border:0;cursor:pointer;transition:width .35s var(--ease),background .35s}
+.dot.cur{width:26px;background:var(--fill)}
+
+/* motion */
+.a{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.a.r{transform:translateX(28px)} .a.z{transform:scale(.9)}
+.on .a{opacity:1;transform:none;transition-delay:calc(var(--d,0) * 90ms)}
+.slow.on .a{transition-delay:calc(var(--d,0) * 170ms)}
+.rule{height:3px;background:linear-gradient(90deg,var(--fill),var(--fillB));width:0;transition:width 1s var(--ease) .6s;border-radius:3px}
+.on .rule{width:var(--w,120px)}
+
+.kicker{font-family:Prompt;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--accB)}
+.title{font-family:Prompt;font-weight:700;font-size:clamp(26px,3.8vw,48px);font-size:clamp(26px,3.8cqw,48px);line-height:1.2}
+.title small{font-weight:500;font-size:.5em;color:var(--grey);margin-left:.3em}
+.lead{font-size:clamp(16px,1.6vw,20px);font-size:clamp(16px,1.6cqw,20px);color:var(--grey);line-height:1.6;max-width:760px}
+.note{font-size:12.5px;color:var(--grey);line-height:1.6}
+
+/* 1 cover */
+.s1 .inner{align-items:center;text-align:center;gap:clamp(12px,2.2vh,22px)}
+.s1 .bigmark{width:clamp(110px,16vh,170px);height:clamp(110px,16vh,170px);opacity:0;transform:scale(.6) rotate(-12deg);transition:transform 1.1s cubic-bezier(.3,1.5,.5,1) .1s,opacity .6s .1s,background .4s}
+.s1.on .bigmark{opacity:1;transform:none}
+.s1 h1{font-family:Prompt;font-weight:800;line-height:1.02;font-size:clamp(56px,9vw,124px);font-size:clamp(56px,9cqw,124px);color:var(--acc)}
+.s1 h2{font-family:Prompt;font-weight:700;font-size:clamp(26px,3.6vw,48px);font-size:clamp(26px,3.6cqw,48px);line-height:1.1}
+.s1 .tag{font-family:Prompt;font-weight:500;letter-spacing:.22em;font-size:clamp(11px,1vw,14px);font-size:clamp(11px,1cqw,14px);color:var(--grey)}
+.s1 .rule{margin:0 auto}
+.blob{position:absolute;border-radius:50%;background:var(--soft);z-index:-1;transition:background .4s}
+.s1{z-index:0}
+.b1{width:46vmax;height:46vmax;left:-16vmax;top:-18vmax}
+.b2{width:34vmax;height:34vmax;right:-12vmax;bottom:-14vmax;background:var(--softD)}
+.on .b1{animation:drift 14s ease-in-out infinite alternate}
+.on .b2{animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(3vmax,2vmax) scale(1.05)}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,200px));gap:clamp(12px,3vw,40px);gap:clamp(12px,3cqw,40px);justify-content:center;margin-top:8px}
+.pillars div{border-top:2px solid var(--line);padding-top:12px}
+.pillars b{display:block;font-family:Prompt;font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--accB)}
+.pillars span{font-size:13px;color:var(--grey)}
+
+/* 2 */
+.big{font-family:Prompt;font-weight:800;font-size:clamp(64px,12vw,168px);font-size:clamp(64px,12cqw,168px);line-height:.95;color:var(--acc);letter-spacing:-.02em}
+.big small{font-size:.3em;font-weight:700;color:var(--ink);letter-spacing:0;margin-left:.2em}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 22px 20px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--fill),var(--fillB));transition:width .9s var(--ease) calc(var(--d,0)*90ms + .3s)}
+.on .card::before{width:100%}
+.card .n{font-family:Prompt;font-weight:700;font-size:12px;color:var(--accB);letter-spacing:.2em}
+.card h3{font-family:Prompt;font-weight:700;font-size:22px;margin:6px 0}
+.card p{font-size:15px;line-height:1.55}
+.card .know{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--grey);line-height:1.55}
+.card .know b{color:var(--ink);font-family:Prompt;font-weight:600}
+
+/* 3 power of plan (follows the original layout) */
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px clamp(14px,2.4vw,30px) 20px;padding:30px clamp(14px,2.4cqw,30px) 20px;position:relative}
+.box .head{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);background:var(--fill);color:var(--on1);font-family:Prompt;font-weight:600;font-size:clamp(14px,1.4vw,17px);font-size:clamp(14px,1.4cqw,17px);padding:6px 22px;border-radius:99px;white-space:nowrap;transition:background .4s}
+.gen{display:grid;grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr;align-items:start}
+.col{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.lab{font-family:Prompt;font-weight:600;font-size:15px;padding:4px 14px;border-radius:99px;background:var(--softC);color:var(--slC)}
+.ico{width:clamp(70px,8vw,96px);width:clamp(70px,8cqw,96px);height:clamp(70px,8vw,96px);height:clamp(70px,8cqw,96px);border-radius:22px;background:var(--softD);display:grid;place-items:center;color:var(--slD)}
+.ico svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ico.end{background:var(--soft);box-shadow:inset 0 0 0 2px var(--fill);color:var(--acc)}
+.ico img{width:80%;height:80%;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.14));transform:scale(.6);opacity:0;transition:transform .6s cubic-bezier(.3,1.6,.5,1),opacity .4s;transition-delay:calc(var(--d,0)*90ms + .2s)}
+.on .ico img{transform:none;opacity:1}
+.clay{object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.16))}
+.bob{animation:bob 5s ease-in-out infinite alternate}
+img[data-dg]{translate:var(--dgx,0px) var(--dgy,0px)}
+img.bob{translate:var(--dgx,0px) calc(var(--dgy,0px) + var(--bob,0px))}
+@property --bob{syntax:'<length>';inherits:false;initial-value:0px}
+@keyframes bob{to{--bob:-10px;rotate:-2deg}}
+.pillars .clay{display:block;width:clamp(54px,6vw,76px);width:clamp(54px,6cqw,76px);height:clamp(54px,6vw,76px);height:clamp(54px,6cqw,76px);margin:0 auto 8px}
+.deco{position:absolute;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s .6s}
+.on .deco{opacity:1}
+.deco.c1{width:clamp(90px,11vw,150px);width:clamp(90px,11cqw,150px);left:5%;bottom:10%}
+.deco.c2{width:clamp(80px,9vw,130px);width:clamp(80px,9cqw,130px);right:6%;top:13%;animation-delay:-2s}
+.deco.c3{width:clamp(80px,9vw,120px);width:clamp(80px,9cqw,120px);right:5%;top:9%}
+.deco.c4{width:clamp(70px,8vw,110px);width:clamp(70px,8cqw,110px);right:5%;top:8%}
+.card .cico{position:absolute;right:14px;top:14px;width:58px;height:58px}
+.card h3{padding-right:58px}
+.slide>.inner{position:relative;z-index:1}
+.sh .clay{width:30px;height:30px;flex:0 0 30px}
+.result{position:relative}
+.result .rico{position:absolute;left:-14px;top:-26px;width:64px;height:64px}
+@media (max-width:900px){.deco{display:none}}
+@media (max-width:560px){.card .cico{width:44px;height:44px}.result .rico{width:48px;height:48px;left:-8px;top:-22px}}
+.sub{font-size:12.5px;color:var(--grey);line-height:1.3;min-height:1.3em}
+.badge{font-family:Prompt;font-weight:800;font-size:clamp(20px,2.2vw,26px);font-size:clamp(20px,2.2cqw,26px);color:var(--onC);background:var(--fillC);border-radius:99px;padding:2px 20px;min-width:72px;transition:background .4s}
+.mil{font-family:Prompt;font-weight:600;font-size:14px;color:var(--slC)}
+.arr{align-self:center;margin-top:-34px;color:var(--slD)}
+.arr svg{width:100%;height:20px;overflow:visible}
+.arr path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .6s var(--ease) calc(var(--d,0)*90ms)}
+.on .arr path{stroke-dashoffset:0}
+.brace{grid-column:3 / 6;display:flex;flex-direction:column;align-items:center;margin-top:4px}
+.brace svg{width:80%;height:22px;overflow:visible}
+.brace path{fill:none;stroke:var(--emph);stroke-width:2.4;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset .9s var(--ease) calc(var(--d,0)*90ms)}
+.on .brace path{stroke-dashoffset:0}
+.b60{font-family:Prompt;font-weight:800;font-size:22px;background:var(--markSoft);color:var(--ink);border:2px solid var(--mark);border-radius:99px;padding:0 20px;margin-top:2px}
+.srcnote{grid-column:7;font-size:10.5px;color:var(--grey);text-align:center;margin-top:4px}
+.amw{display:grid;grid-template-columns:1fr 80px 1fr 1.3fr;align-items:center;gap:10px}
+.amw .arr{margin-top:-30px}
+.checks{border:1.5px dashed var(--line);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.checks span{font-family:Prompt;font-weight:600;font-size:clamp(15px,1.5vw,18px);font-size:clamp(15px,1.5cqw,18px);display:flex;align-items:center;gap:10px}
+.checks svg{width:24px;height:24px;flex:0 0 24px}
+.checks circle{fill:var(--good)}
+.checks path{stroke:var(--onGood);stroke-width:2.4;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .5s var(--ease) calc(var(--d,0)*90ms + .2s)}
+.on .checks path{stroke-dashoffset:0}
+.stack3{display:flex;flex-direction:column;gap:clamp(26px,4vh,40px)}
+
+/* 4 */
+.two{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(18px,3vw,40px);gap:clamp(18px,3cqw,40px);align-items:start}
+.steps{list-style:none;display:flex;flex-direction:column;gap:2px}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps .num{font-family:Prompt;font-weight:700;font-size:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--accB);color:var(--accB)}
+.steps .t{font-size:15.5px;line-height:1.45}
+.steps .t b{font-family:Prompt;font-weight:700;color:var(--accB)}
+.steps .t small{display:block;font-size:13px;color:var(--grey)}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;font-family:Prompt;font-size:15px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.tbl th{background:var(--fill2);color:var(--on2);font-weight:600;padding:10px 12px;text-align:right;font-size:13px;letter-spacing:.04em;transition:background .4s}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:8px 12px;text-align:right;border-top:1px solid var(--line);font-weight:500;transition:background .6s,box-shadow .6s}
+.tbl td.p{color:var(--acc);font-weight:700}
+.tbl tr.hl td{background:var(--soft)}
+.tbl tbody tr{opacity:0;transform:translateX(-16px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--d,0)*80ms + .3s)}
+.on .tbl tbody tr{opacity:1;transform:none}
+
+/* 5 discount example (follows the original layout) */
+.ex{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(18px,3vw,40px);gap:clamp(18px,3cqw,40px);align-items:start}
+.spoke{position:relative;width:min(100%,330px);aspect-ratio:1;margin:0 auto 14px}
+.spoke svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.spoke svg.lines line{stroke:var(--sl);stroke-width:.6;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .5s var(--ease);transition-delay:calc(var(--d)*90ms + .4s)}
+.on .spoke svg.lines line{stroke-dashoffset:0}
+.spoke .c{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--fill);color:var(--on1);display:grid;place-items:center;font-family:Prompt;font-weight:700;font-size:clamp(18px,2vw,24px);font-size:clamp(18px,2cqw,24px);transform:translate(-50%,-50%) scale(.5);opacity:0;transition:transform .6s cubic-bezier(.3,1.5,.5,1) .1s,opacity .4s .1s,background .4s;box-shadow:0 10px 28px var(--glow)}
+.on .spoke .c{transform:translate(-50%,-50%);opacity:1}
+.spoke .p{position:absolute;width:17%;aspect-ratio:1;border-radius:50%;border:2px solid var(--sl);background:var(--card);display:grid;place-items:center;font-family:Prompt;font-weight:700;font-size:clamp(15px,1.6vw,20px);font-size:clamp(15px,1.6cqw,20px);color:var(--sl);left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--d)*90ms + .5s)}
+.on .spoke .p{transform:translate(-50%,-50%) scale(1)}
+.ex .tbl{font-size:14px}
+.ex .tbl td{padding:6px 10px}
+/* rows light up in step with the explanation */
+.mark15 td{background:var(--card)}
+.on .mark15 td{background:var(--soft2);box-shadow:inset 0 2px 0 var(--sl),inset 0 -2px 0 var(--sl);transition-delay:1.6s}
+.on .mark150 td{background:var(--soft);box-shadow:inset 0 2px 0 var(--fill),inset 0 -2px 0 var(--fill);transition-delay:2.4s}
+.story{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2vw,26px);padding:clamp(16px,2cqw,26px);display:flex;flex-direction:column;gap:10px;font-size:clamp(14.5px,1.25vw,16.5px);font-size:clamp(14.5px,1.25cqw,16.5px);line-height:1.65}
+.story .pill{display:inline-block;background:var(--fill);color:var(--on1);font-family:Prompt;font-weight:700;border-radius:99px;padding:0 14px;margin-right:6px}
+.mk{font-family:Prompt;font-weight:700;color:#2b2218;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 85%/0% 55%;transition:background-size .8s var(--ease) 1.2s;padding:0 2px}
+.on .mk{background-size:100% 55%}
+.sh{font-family:Prompt;font-weight:700;display:flex;align-items:center;gap:8px;margin-top:4px}
+.sh i{width:10px;height:10px;border-radius:50%;background:var(--fill);flex:0 0 10px}
+.em{font-family:Prompt;font-weight:600;color:var(--emph)}
+.sh i.tm{background:var(--sl)}
+.bar{font-family:Prompt;font-weight:700;text-align:center;border-radius:12px;padding:8px 12px}
+.bar.t{background:var(--soft2);border:1.5px solid var(--sl)}
+.bar.y{background:var(--soft);border:1.5px solid var(--fill)}
+.indent{padding-left:18px}
+.result{background:var(--good);color:var(--onGood);border-radius:18px;padding:14px 20px;text-align:center;box-shadow:0 14px 34px var(--glow);transition:background .4s}
+.result .lbl{font-family:Prompt;font-weight:600;font-size:clamp(15px,1.4vw,18px);font-size:clamp(15px,1.4cqw,18px)}
+.result .val{font-family:Prompt;font-weight:800;font-size:clamp(22px,2.8vw,34px);font-size:clamp(22px,2.8cqw,34px);line-height:1.3}
+.result .val b{color:var(--mark)}
+
+/* responsive */
+@media (max-width:900px){
+  .three,.two,.ex{grid-template-columns:1fr}
+  .gen{grid-template-columns:1fr 1fr;gap:18px 10px}
+  .gen .arr{display:none}
+  .brace{grid-column:1 / -1}
+  .srcnote{grid-column:1 / -1}
+  .amw{grid-template-columns:1fr 50px 1fr}
+  .amw .checks{grid-column:1 / -1}
+  .pal span{display:none}
+}
+@media (max-width:560px){
+  .brand span{display:none}
+  .pillars{grid-template-columns:1fr;max-width:260px;margin-left:auto;margin-right:auto}
+  .steps .t{font-size:14.5px}
+  .tbl{font-size:13.5px}
+  .tbl th,.tbl td{padding:7px 8px}
+  .sw{width:22px;height:22px}
+}
+
+/* full screen */
+.deck{height:100vh;height:100dvh}
+.fs{position:fixed;right:clamp(14px,3vw,32px);right:clamp(14px,3cqw,32px);top:52px;z-index:7;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:opacity .3s,background .2s}
+.fs:hover{background:var(--fill);color:var(--on1);border-color:var(--fill)}
+.fs svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fs .out{display:none}
+.focus .fs .in{display:none} .focus .fs .out{display:block}
+.focus .brand,.focus .pal,.focus .count{display:none}
+.focus .slide{padding-top:max(28px,env(safe-area-inset-top));padding-bottom:max(76px,env(safe-area-inset-bottom))}
+.focus .fs{top:max(10px,env(safe-area-inset-top));opacity:.25}
+.focus .nav{opacity:0;transition:opacity .4s}
+.focus.awake .nav,.focus.awake .fs{opacity:1}
+@media (max-width:560px){.fs{top:auto;bottom:18px;right:14px}.focus .fs{top:auto;bottom:max(18px,env(safe-area-inset-bottom))}}
+
+/* settings: ธีมสีเว็บไซต์ */
+.gear{position:fixed;right:clamp(14px,3vw,32px);right:clamp(14px,3cqw,32px);top:12px;z-index:8;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.gear:hover{background:var(--fill);color:var(--on1);border-color:var(--fill)}
+.gear svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.fs{top:12px;right:calc(clamp(14px,3vw,32px) + 48px);right:calc(clamp(14px,3cqw,32px) + 48px)}
+.count{right:calc(clamp(14px,3vw,32px) + 100px);right:calc(clamp(14px,3cqw,32px) + 100px)}
+.focus .gear{display:none}
+.focus .fs{right:clamp(14px,3vw,32px);right:clamp(14px,3cqw,32px)}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:9}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(370px,94vw);width:min(370px,94cqw);background:var(--card);color:var(--ink);z-index:10;box-shadow:-10px 0 40px rgba(0,0,0,.15);display:flex;flex-direction:column;font-family:Prompt}
+.panel[hidden],.scrim[hidden]{display:none}
+.ph{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.ph h3{font-size:18px;font-weight:700}
+.x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;cursor:pointer}
+.pb{overflow-y:auto;padding:6px 18px 24px}
+.pb section{padding:14px 0;border-bottom:1px solid var(--line)}
+.pb section:last-child{border-bottom:0}
+.pb h4{font-size:14px;font-weight:600;margin-bottom:10px}
+.pb h4 small{display:block;font-weight:400;font-size:12px;color:var(--grey);font-family:Prompt}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dotc{width:30px;height:30px;border-radius:50%;border:2px solid var(--card);outline:1.5px solid var(--line);cursor:pointer;padding:0}
+.dotc[aria-pressed="true"]{outline:2.5px solid var(--ink)}
+.row input[type=color],.acc-row input{width:34px;height:34px;border:1px solid var(--line);border-radius:10px;padding:2px;background:var(--card);cursor:pointer}
+.row label{font-size:12px;color:var(--grey);display:flex;align-items:center;gap:6px}
+.row .grp{flex:0 0 100%;font-size:11.5px;color:var(--grey);margin-top:2px}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.slot{display:inline-flex;align-items:center;gap:8px;font-family:Prompt;font-size:13px;padding:6px 12px 6px 6px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.slot i{width:24px;height:24px;border-radius:8px;display:inline-block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.slot[aria-pressed="true"]{border-color:var(--ink);font-weight:600}
+.hint{font-family:Prompt;font-size:12.5px;color:var(--grey);margin:0 0 10px}
+.chip i.st{width:30px;border-radius:8px}
+.acc-row{display:flex;align-items:center;gap:10px;font-family:Prompt;font-size:14px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:Prompt;font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed="true"]{border-color:var(--ink);font-weight:600}
+.chip i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.tip{font-family:Prompt;font-size:12.5px;color:var(--grey);line-height:1.5;margin:10px 0 8px}
+#code{width:100%;font-family:ui-monospace,monospace;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--bg2);color:var(--ink);resize:none}
+@media (max-width:560px){.fs{top:auto;right:14px}.count{right:62px}}
+@media (prefers-reduced-motion:reduce){
+  .deck{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  .a,.tbl tbody tr{opacity:1 !important;transform:none !important}
+  .rule{width:var(--w,120px)} .card::before{width:100%}
+  .arr path,.brace path,.checks path,.spoke svg.lines line{stroke-dashoffset:0}
+  .s1 .bigmark{opacity:1;transform:none}
+  .spoke .c{opacity:1;transform:translate(-50%,-50%)} .spoke .p{transform:translate(-50%,-50%)}
+  .mk{background-size:100% 55%}
+}
+
+/* ===== v-bigtext: less text, bigger text, info pop-ups, bigger icons ===== */
+.kicker{font-size:15px}
+.title{font-size:clamp(30px,4.4vw,56px);font-size:clamp(30px,4.4cqw,56px)}
+.lead{font-size:clamp(19px,2vw,26px);font-size:clamp(19px,2cqw,26px);color:var(--ink)}
+.s1 .tag{font-size:clamp(14px,1.3vw,18px);font-size:clamp(14px,1.3cqw,18px)}
+.pillars{grid-template-columns:repeat(3,minmax(0,240px))}
+.pillars b{font-size:16px}
+.pillars span{font-size:16px}
+.pillars .clay{width:clamp(84px,9vw,120px);width:clamp(84px,9cqw,120px);height:clamp(84px,9vw,120px);height:clamp(84px,9cqw,120px)}
+.deco.c1{left:5%;top:12%;bottom:auto}
+@media (max-width:999px){.deco{display:none}}
+/* slide 2 */
+.bigrow{display:flex;align-items:center;gap:clamp(14px,3vw,44px);gap:clamp(14px,3cqw,44px);flex-wrap:wrap}
+.bigrow .bigico{width:clamp(110px,14vw,200px);width:clamp(110px,14cqw,200px);height:auto}
+.three{gap:clamp(20px,2.4vw,30px);gap:clamp(20px,2.4cqw,30px);row-gap:48px;margin-top:30px}
+.card{overflow:visible;padding:26px 24px 22px}
+.card::before{left:20px;border-radius:0 0 4px 4px}
+.on .card::before{width:calc(100% - 40px)}
+.card .cico{right:-14px;top:-34px;width:clamp(86px,8vw,108px);width:clamp(86px,8cqw,108px);height:auto}
+.card .n{font-size:14px;padding-right:72px}
+.card h3{font-size:clamp(24px,2.4vw,30px);font-size:clamp(24px,2.4cqw,30px);padding-right:72px}
+.card p{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px);line-height:1.5}
+.kn{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:10px;font-family:Prompt;font-weight:600;font-size:17px;color:var(--accB)}
+.kn .inf{margin-left:0}
+/* slide 3 */
+.box .head{font-size:clamp(17px,1.8vw,22px);font-size:clamp(17px,1.8cqw,22px)}
+.lab{font-size:clamp(17px,1.7vw,22px);font-size:clamp(17px,1.7cqw,22px);display:inline-flex;align-items:center;gap:6px}
+.lab .inf{margin-left:2px;width:15px;height:15px;font-size:12px}
+.badge{font-size:clamp(24px,2.6vw,32px);font-size:clamp(24px,2.6cqw,32px)}
+.mil{font-size:17px;display:flex;align-items:center;gap:4px}
+.checks span{font-size:clamp(18px,1.9vw,24px);font-size:clamp(18px,1.9cqw,24px)}
+.ico{overflow:visible;width:clamp(78px,8.4vw,106px);width:clamp(78px,8.4cqw,106px);height:clamp(78px,8.4vw,106px);height:clamp(78px,8.4cqw,106px)}
+.ico img{width:135%;height:115%;max-width:none}
+.col{gap:14px}
+/* slide 4 */
+.trow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.trow .tico{width:clamp(80px,10vw,130px);width:clamp(80px,10cqw,130px);height:auto;flex:0 0 auto}
+.steps li{grid-template-columns:44px 1fr;padding:9px 0}
+.steps .num{width:36px;height:36px;font-size:16px}
+.steps .t{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px)}
+.tbl{font-size:17px}
+.tbl th{font-size:15px}
+/* slide 5 */
+.story{font-size:clamp(17px,1.5vw,20px);font-size:clamp(17px,1.5cqw,20px);gap:12px}
+.ex .tbl{font-size:16px}
+.sh{font-size:clamp(19px,1.8vw,23px);font-size:clamp(19px,1.8cqw,23px)}
+.sh .clay{width:46px;height:46px;flex:0 0 46px}
+.result{padding:16px 20px 16px clamp(62px,6vw,80px);padding:16px 20px 16px clamp(62px,6cqw,80px);margin-top:14px}
+.result .rico{left:-26px;top:-40px;width:clamp(76px,7vw,96px);width:clamp(76px,7cqw,96px);height:auto}
+.result .lbl{font-size:clamp(17px,1.6vw,20px);font-size:clamp(17px,1.6cqw,20px)}
+/* info button + pop-up */
+.inf{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;border:0;background:var(--softB);color:var(--accB);box-shadow:inset 0 0 0 1px var(--accB);font-family:Prompt;font-weight:700;font-size:13px;line-height:1;cursor:pointer;vertical-align:middle;margin-left:5px;position:relative;z-index:2;font-style:normal;letter-spacing:0;text-transform:none;padding:0;transition:background .2s,color .2s}
+.inf::after{content:"";position:absolute;inset:-12px}
+.inf:hover,.inf[aria-expanded="true"]{background:var(--fillB);color:var(--onB)}
+.inf{padding-top:1px}
+.inf:focus-visible{outline:3px solid var(--fillB);outline-offset:2px}
+.big .inf{width:20px;height:20px;font-size:16px;vertical-align:super;margin-left:6px}
+.pop{position:fixed;z-index:80;width:max-content;max-width:min(400px,calc(100vw - 24px));max-width:min(400px,calc(100cqw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px 50px 18px 20px;box-shadow:0 20px 50px rgba(0,0,0,.24);font-size:17px;line-height:1.6}
+.pop[hidden]{display:none}
+.pop .pt{font-family:Prompt;font-weight:700;color:var(--accB);font-size:18px;margin-bottom:6px}
+.pop .pc p+p{margin-top:8px}
+.pop .x{position:absolute;right:10px;top:10px;width:32px;height:32px;border-radius:50%;border:0;background:var(--bg2);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+@media (max-width:900px){.three{margin-top:40px}}
+@media (max-width:560px){
+  .pop{left:12px !important;right:12px;top:auto !important;bottom:max(12px,env(safe-area-inset-bottom));width:auto;max-width:none}
+  .steps .t{font-size:17px}
+  .tbl{font-size:15.5px}
+  .ex .tbl{font-size:15px}
+  .card .cico{width:84px;top:-30px}
+  .result .rico{width:68px;left:-14px;top:-34px}
+  .result{padding-left:58px}
+  .bigrow .bigico{width:92px}
+  .trow .tico{width:72px}
+}
+
+/* ===== slides 5, 7-10 (originals 05, 07-10) ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,44px);gap:clamp(22px,3cqw,44px);align-items:start}
+.colL,.colR{display:flex;flex-direction:column;gap:clamp(14px,2vh,22px);min-width:0}
+.title.t2{font-size:clamp(24px,2.9vw,38px);font-size:clamp(24px,2.9cqw,38px);line-height:1.3}
+.title .acc,.title.t2 .acc{color:var(--acc)}
+.fd{opacity:0;transition:opacity .5s var(--ease) calc(var(--d,0)*120ms + .4s)}
+.on .fd{opacity:1}
+svg .nd{opacity:0;transition:opacity .5s var(--ease) calc(var(--d,0)*110ms + .2s)}
+.on svg .nd{opacity:1}
+svg .ln{fill:none;stroke:var(--slD);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .6s var(--ease) calc(var(--d,0)*110ms + .2s)}
+.on svg .ln{stroke-dashoffset:0}
+svg .ahp{fill:var(--slD)}
+svg text{font-family:Prompt;text-anchor:middle}
+/* s5 tiers */
+.pinimg{flex:0 0 auto;height:clamp(92px,8.4vw,116px);height:clamp(92px,8.4cqw,116px);width:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.12))}
+.pinimg.short{height:calc(clamp(92px,8.4vw,116px)*.59);height:calc(clamp(92px,8.4cqw,116px)*.59);align-self:center}
+.tbl.lvt td.lv{white-space:nowrap}
+.tbl.lvt .pins{height:clamp(40px,3.4vw,50px);height:clamp(40px,3.4cqw,50px);width:auto;vertical-align:middle;margin-right:10px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.14))}
+
+.tier{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 18px 12px 12px}
+.pin{flex:0 0 auto;width:clamp(76px,7vw,92px);width:clamp(76px,7cqw,92px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:clamp(14px,1.3vw,17px);font-size:clamp(14px,1.3cqw,17px);color:#1b1b1b;box-shadow:inset 0 -6px 12px rgba(0,0,0,.18),0 8px 18px rgba(0,0,0,.14)}
+.pin.silver{background:radial-gradient(circle at 35% 30%,#ffffff,#c9d0d8 55%,#8e98a3)}
+.pin.gold{background:radial-gradient(circle at 35% 30%,#fff4c2,#f0c44c 55%,#b8861d)}
+.pin.plat{background:radial-gradient(circle at 35% 30%,#8fb0ef,#2f4f96 55%,#14254f);color:#fff}
+.tt{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px);line-height:1.45}
+.tt .pv{color:var(--acc);font-weight:700}
+.tt .lvl{color:var(--accB);font-weight:700}
+.times{display:flex;gap:6px;margin-top:6px}
+.times i{width:12px;height:12px;border-radius:50%;background:var(--fillD);transform:scale(0);transition:transform .4s cubic-bezier(.3,1.6,.5,1) calc(var(--k)*90ms + 1s)}
+.on .times i{transform:scale(1)}
+.perk{display:flex;align-items:center;gap:14px;font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px);line-height:1.5;background:var(--soft2);border-radius:18px;padding:12px 16px}
+.perk .clay{width:clamp(64px,6vw,84px);width:clamp(64px,6cqw,84px);height:auto;flex:0 0 auto;margin:-18px 0 -18px -8px}
+.perk b{color:var(--ink)}
+.more{font-size:17px;color:var(--grey);display:flex;align-items:center}
+.flow{width:100%;height:auto;display:block;margin:6px 0 10px}
+.flow .amw-r{fill:var(--softD);stroke:var(--fillD);stroke-width:2}
+.flow .ref{fill:var(--soft2);stroke:var(--fill2);stroke-width:2}
+.flow .you{fill:var(--fill)}
+.flow .pvb{fill:var(--markSoft);stroke:var(--mark);stroke-width:2}
+.flow .tB{font-size:22px;font-weight:700;fill:var(--ink)}
+.flow .tY{font-size:22px;font-weight:700;fill:var(--on1)}
+.flow .tP{font-size:18px;font-weight:700;fill:var(--ink)}
+.flow circle{fill:var(--card);stroke:var(--fillC);stroke-width:2.5}
+.flow .nd text{font-size:19px;font-weight:700;fill:var(--slC)}
+.flow .nd .tB,.flow .nd .tP{fill:var(--ink)} .flow .nd .tY{fill:var(--on1)}
+.flow .cut line{stroke:var(--emph);stroke-width:3;opacity:0;transition:opacity .4s calc(var(--d)*110ms + .3s)}
+.on .flow .cut line{opacity:1}
+.bar{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px);line-height:1.5}
+/* s7 */
+.leg{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding-top:8px}
+.you3{width:clamp(72px,7vw,92px);width:clamp(72px,7cqw,92px);aspect-ratio:1;border-radius:50%;background:var(--fill);color:var(--on1);display:grid;place-items:center;font-weight:700;font-size:clamp(20px,2vw,26px);font-size:clamp(20px,2cqw,26px);box-shadow:0 10px 24px var(--glow)}
+.rows{display:flex;flex-direction:column;gap:12px;border-left:3px solid var(--fillD);padding-left:16px}
+.lrow{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:10px;position:relative}
+.lrow::before{content:"";position:absolute;left:-16px;top:50%;width:14px;height:3px;background:var(--fillD)}
+.ltr{width:46px;height:46px;border-radius:50%;border:2.5px solid var(--fillC);color:var(--slC);background:var(--card);display:grid;place-items:center;font-weight:700;font-size:22px}
+.calc{display:flex;flex-direction:column;font-size:clamp(15px,1.35vw,18px);font-size:clamp(15px,1.35cqw,18px);line-height:1.35;font-weight:500}
+.chip{background:var(--soft);border:2px solid var(--fill);border-radius:12px;padding:6px 12px;font-weight:800;font-size:clamp(18px,1.8vw,24px);font-size:clamp(18px,1.8cqw,24px);color:var(--acc);white-space:nowrap}
+.hl6{display:flex;align-items:center;gap:14px;font-size:clamp(19px,1.9vw,25px);font-size:clamp(19px,1.9cqw,25px);font-weight:600;line-height:1.5}
+.hl6 .clay{width:clamp(70px,7vw,96px);width:clamp(70px,7cqw,96px);height:auto;flex:0 0 auto}
+.result.sum{text-align:left;padding:22px 22px 20px clamp(62px,6vw,80px);padding:22px 22px 20px clamp(62px,6cqw,80px)}
+.pill2{display:inline-block;background:var(--card);color:var(--ink);font-weight:700;border-radius:99px;padding:2px 16px;margin-bottom:8px}
+.result.sum .st{font-size:clamp(17px,1.55vw,20px);font-size:clamp(17px,1.55cqw,20px);line-height:1.6;font-weight:500}
+.result.sum .st b{color:var(--mark)}
+/* s8 */
+.tbl.lvt td,.tbl.lvt th{text-align:left}
+.tbl.lvt td.lv{font-weight:700;color:var(--accB)}
+.tbl.lvt b{color:var(--acc)}
+.box.exb,.box.wbox,.box.hbox,.box.fbox{padding-top:34px}
+.box p{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px);line-height:1.6}
+.box p+p{margin-top:10px}
+.cico2{position:absolute;right:-16px;top:-46px;width:clamp(72px,7vw,96px);width:clamp(72px,7cqw,96px);height:auto;z-index:2}
+.box .head .inf{margin-left:8px;background:var(--card)}
+.box .head{white-space:normal;text-align:center;line-height:1.3;max-width:calc(100% - 24px);width:max-content}
+.exb .head,.wbox .head,.hbox .head{max-width:calc(100% - 150px)}
+@media (max-width:560px){.exb .head,.wbox .head,.hbox .head{max-width:calc(100% - 120px)}.box.wbox,.box.hbox{padding-top:50px}}
+.tbl.wt{font-size:16px}
+.tbl.wt td{padding:5px 10px}
+.tbl.wt td:not(:first-child),.tbl.wt th:not(:first-child){text-align:center}
+.tbl.wt tr.grp td{font-weight:700;text-align:left;font-size:15px;letter-spacing:.02em}
+.tbl.wt .g1 td{background:var(--soft)} .tbl.wt .g2 td{background:var(--soft2)} .tbl.wt .g3 td{background:var(--softC)}
+.tbl.wt tr.grp td{color:var(--ink)}
+/* s9 */
+.s9g{grid-template-columns:1.05fr 1fr}
+.title.t2 small{display:block;font-size:.62em;color:var(--accB);margin:2px 0 0}
+.tbl.awt{font-size:16px}
+.tbl.awt td{padding:5px 10px}
+.tbl.awt th{font-size:13.5px;line-height:1.3;vertical-align:bottom}
+.tbl.awt th .inf{margin-left:4px;background:var(--card)}
+.result.tot{padding-left:clamp(62px,6vw,80px);padding-left:clamp(62px,6cqw,80px)}
+.chart{margin:4px 0 8px}
+.chart .lab{margin-bottom:4px}
+.chart .lab.b{background:var(--softB);color:var(--accB)}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .ax{stroke:var(--grey);stroke-width:1.6}
+.chart .tx{font-size:14px;fill:var(--grey)}
+.chart .tl{font-size:16px;font-weight:700;fill:var(--ink);text-anchor:start}
+.chart .tk{fill:var(--accB)}
+.chart .te{text-anchor:end}
+.chart .ahp{fill:var(--fillB)}
+.chart .t60{font-size:17px;font-weight:800;fill:var(--emph)}
+.chart .ln.up{stroke:var(--fillB);stroke-width:3}
+.chart .ln.dot{stroke:var(--emph);stroke-width:2.4;stroke-dasharray:3 6;stroke-dashoffset:0;opacity:0;transition:opacity .4s calc(var(--d)*110ms + .3s)}
+.on .chart .ln.dot{opacity:1}
+.chart .pt{fill:var(--fillB)}
+/* s10 */
+.inc{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 18px 6px 6px;font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px)}
+.inc b{color:var(--acc)}
+.ib{flex:0 0 auto;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:22px}
+.ib.you{background:var(--fill);color:var(--on1)} .ib.k{background:var(--fillB);color:var(--onB)}
+.net{position:relative;width:100%;max-width:520px;aspect-ratio:3/2;margin:8px auto 0}
+.net svg{position:absolute;inset:0;width:100%;height:100%}
+.net line{stroke:var(--sl);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .5s var(--ease) calc(var(--d)*110ms + .3s)}
+.on .net line{stroke-dashoffset:0}
+.net .n{position:absolute;left:var(--x);top:var(--y);width:var(--w);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) calc(var(--d)*110ms + .2s);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;line-height:1;font-size:clamp(15px,1.6vw,20px);font-size:clamp(15px,1.6cqw,20px)}
+.on .net .n{transform:translate(-50%,-50%) scale(1)}
+.net .n small{font-size:.62em;margin-top:2px}
+.net .n.p{background:var(--card);border:2.5px solid var(--fill2);color:var(--sl)}
+.net .n.c{background:var(--fill);color:var(--on1);font-size:clamp(18px,2vw,26px);font-size:clamp(18px,2cqw,26px)}
+.net .n.c2{background:var(--fillB);color:var(--onB);font-size:clamp(18px,2vw,26px);font-size:clamp(18px,2cqw,26px)}
+.box .big2{font-size:clamp(19px,1.9vw,25px);font-size:clamp(19px,1.9cqw,25px);font-weight:600}
+.quote{display:flex;gap:14px;align-items:center;margin-top:14px;background:var(--soft);border-radius:18px;padding:14px 18px;font-size:clamp(18px,1.75vw,23px);font-size:clamp(18px,1.75cqw,23px);line-height:1.55;font-weight:500}
+.quote .clay{width:clamp(66px,6.4vw,90px);width:clamp(66px,6.4cqw,90px);height:auto;flex:0 0 auto}
+@media (max-width:900px){
+  .split,.s9g{grid-template-columns:1fr}
+  .box.wbox,.box.hbox,.box.fbox,.box.exb{margin-top:18px}
+}
+@media (max-width:560px){
+  .tier{gap:12px;padding:10px 12px 10px 10px}
+  .pin{width:66px;font-size:13px}
+  .pinimg{height:78px}
+  .pinimg.short{height:46px}
+  .tbl.lvt .pins{height:34px;margin-right:6px}
+  .lrow{grid-template-columns:auto 1fr auto;row-gap:6px}
+  .lrow .chip{grid-column:2 / 3;justify-self:start}
+  .lrow .inf{grid-column:3;grid-row:1}
+  .tbl.wt,.tbl.awt{font-size:14px}
+  .tbl.wt td,.tbl.awt td{padding:5px 6px}
+  .tbl.awt th{font-size:12px}
+  .cico2{width:64px;top:-38px;right:-6px}
+  .inc{border-radius:20px}
+  .result.sum{padding-left:58px}
+}
+@media (prefers-reduced-motion:reduce){
+  .fd,svg .nd,.flow .cut line,.chart .ln.dot{opacity:1 !important}
+  svg .ln,.net line{stroke-dashoffset:0 !important}
+  .net .n{transform:translate(-50%,-50%) !important}
+  .times i{transform:none !important}
+}
+/* ===== slides 11-15 (originals 11-15, Core Plus) ===== */
+/* s11 cover */
+.cv{z-index:0}
+.cv .inner{align-items:center;text-align:center;gap:clamp(12px,2.4vh,24px)}
+.cv h1{font-weight:800;line-height:1.05;font-size:clamp(50px,8vw,112px);font-size:clamp(50px,8cqw,112px);color:var(--ink)}
+.cv h1 .acc{display:block;color:var(--acc)}
+.cv .rule{margin:0 auto}
+.cv .yr{font-weight:700;font-size:clamp(20px,2.4vw,32px);font-size:clamp(20px,2.4cqw,32px);background:var(--markSoft);border:2px solid var(--mark);border-radius:99px;padding:4px 26px}
+.cv .kicker{font-size:clamp(15px,1.4vw,19px);font-size:clamp(15px,1.4cqw,19px)}
+.cvico{display:flex;gap:clamp(14px,3vw,40px);gap:clamp(14px,3cqw,40px);justify-content:center;align-items:flex-end;margin-top:6px}
+.cvico img{height:clamp(70px,9vw,120px);height:clamp(70px,9cqw,120px);width:auto}
+/* title row + monthly chip */
+.ttl{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ttl .title small{display:block;margin:2px 0 0;font-size:.42em;letter-spacing:.08em;color:var(--accB);font-weight:700}
+.mchip{display:inline-flex;align-items:center;gap:8px;background:var(--softC);color:var(--slC);font-weight:700;border-radius:99px;padding:4px 16px 4px 6px;font-size:clamp(16px,1.5vw,19px);font-size:clamp(16px,1.5cqw,19px);white-space:nowrap}
+.mchip img{width:34px;height:34px}
+/* s12 reward ladder */
+.box.lad{padding-top:40px}
+.box .head.s{background:var(--fill2);color:var(--on2)}
+.stair{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));align-items:end;gap:clamp(8px,1.2vw,16px);gap:clamp(8px,1.2cqw,16px)}
+.stp{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;min-width:0}
+.stp .si{height:clamp(62px,6.4vw,88px);height:clamp(62px,6.4cqw,88px);width:auto;max-width:100%;object-fit:contain}
+.stp .pinp{display:flex;gap:6px;align-items:flex-end;justify-content:center}
+.stp .pinp img{height:clamp(40px,3.6vw,52px);height:clamp(40px,3.6cqw,52px);width:auto;filter:drop-shadow(0 4px 7px rgba(0,0,0,.14))}
+.stp .sn{font-weight:600;font-size:clamp(15px,1.35vw,19px);font-size:clamp(15px,1.35cqw,19px);line-height:1.35}
+.stp .sn small{display:block;font-weight:500;font-size:.78em;color:var(--grey);margin-top:2px}
+.stp .cap{font-size:13px;color:var(--grey);line-height:1.3;margin-top:-4px}
+.ped{width:100%;height:calc(34px + var(--h,0) * 16px);border-radius:14px 14px 6px 6px;background:linear-gradient(180deg,var(--soft),var(--card));border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transform-origin:bottom;transform:scaleY(.2);opacity:0;transition:transform .6s var(--ease) calc(var(--d,0)*90ms + .2s),opacity .4s calc(var(--d,0)*90ms + .2s)}
+.on .ped{transform:none;opacity:1}
+.ldr .ped{background:linear-gradient(180deg,var(--soft2),var(--card))}
+.pct{font-weight:800;font-size:clamp(18px,1.9vw,26px);font-size:clamp(18px,1.9cqw,26px);color:var(--acc);white-space:nowrap}
+.pct i{font-style:normal;font-weight:600;color:var(--grey);font-size:.7em;margin:0 4px}
+.tagn{display:inline-block;background:var(--emph);color:#fff;font-weight:700;font-size:14px;border-radius:8px;padding:1px 10px;line-height:1.5}
+.slog{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-weight:800;font-size:clamp(20px,2.2vw,30px);font-size:clamp(20px,2.2cqw,30px);color:var(--acc)}
+.slog svg{width:clamp(36px,3.4vw,48px);width:clamp(36px,3.4cqw,48px);height:auto;fill:none;stroke:var(--fillB);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+/* people trees (s13-s15) */
+.gtree{display:flex;flex-direction:column;align-items:center}
+.gnode{display:flex;flex-direction:column;align-items:center;gap:6px;position:relative;width:var(--cw,clamp(96px,9.4vw,124px));width:var(--cw,clamp(96px,9.4cqw,124px))}
+.gav{position:relative;width:clamp(70px,6.6vw,92px);width:clamp(70px,6.6cqw,92px);aspect-ratio:1}
+.gav .ph{width:100%;height:100%;border-radius:50%;background:var(--card);border:3px solid var(--fill2);object-fit:cover;display:block}
+.gav .ph.you{background:var(--fill);border-color:var(--fill);color:var(--on1);display:grid;place-items:center;font-weight:700;font-size:clamp(19px,1.8vw,24px);font-size:clamp(19px,1.8cqw,24px)}
+.okc{position:absolute;right:-6px;top:-4px;width:28px;height:28px}
+.okc circle{fill:var(--good)} .okc path{fill:none;stroke:var(--onGood);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.pbg{position:absolute;right:-12px;top:-8px;min-width:44px;height:44px;border-radius:50%;background:var(--fillB);color:var(--onB);display:grid;place-items:center;font-weight:800;font-size:16px;padding:0 4px;box-shadow:0 4px 10px var(--glow)}
+.gv{font-weight:700;background:var(--fill2);color:var(--on2);border-radius:99px;padding:1px 12px;font-size:clamp(15px,1.35vw,18px);font-size:clamp(15px,1.35cqw,18px);white-space:nowrap;display:inline-flex;align-items:center}
+.gv .inf{background:var(--card)}
+.gs{font-weight:700;color:var(--slC);font-size:clamp(15px,1.35vw,18px);font-size:clamp(15px,1.35cqw,18px)}
+.stem{width:3px;height:18px;background:var(--sl)}
+.kids{display:flex;justify-content:center;gap:clamp(6px,1.4vw,20px);gap:clamp(6px,1.4cqw,20px);position:relative;padding-top:24px}
+.kids::before{content:"";position:absolute;top:0;height:3px;background:var(--sl);left:calc(var(--cw,clamp(96px,9.4vw,124px))/2);left:calc(var(--cw,clamp(96px,9.4cqw,124px))/2);right:calc(var(--cw,clamp(96px,9.4vw,124px))/2);right:calc(var(--cw,clamp(96px,9.4cqw,124px))/2)}
+.kids>.gnode::before{content:"";position:absolute;left:50%;top:-24px;width:3px;height:24px;margin-left:-1.5px;background:var(--sl)}
+.result.gr{padding:12px 18px 12px clamp(62px,6vw,80px);padding:12px 18px 12px clamp(62px,6cqw,80px);margin-top:18px}
+.result.gr .val{font-size:clamp(22px,2.4vw,30px);font-size:clamp(22px,2.4cqw,30px)}
+/* s14 three cards */
+.bf3 .card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+.bf3 .card h3{padding-right:0;align-self:flex-start;text-align:left}
+.bigc{width:clamp(136px,12.4vw,176px);width:clamp(136px,12.4cqw,176px);aspect-ratio:1;border-radius:50%;background:var(--fill);color:var(--on1);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:6px auto;box-shadow:0 12px 28px var(--glow)}
+.bigc b{font-weight:800;font-size:clamp(42px,4.2vw,60px);font-size:clamp(42px,4.2cqw,60px);line-height:1}
+.bigc span{font-size:clamp(15px,1.3vw,18px);font-size:clamp(15px,1.3cqw,18px);font-weight:600}
+.bigc.p2{background:var(--fillB);color:var(--onB)}
+.bf3 .card p{font-size:clamp(17px,1.55vw,20px);font-size:clamp(17px,1.55cqw,20px);line-height:1.45}
+.bf3 .gtree{--cw:clamp(76px,6.6vw,92px);--cw:clamp(76px,6.6cqw,92px)}
+.bf3 .gav{width:clamp(58px,5vw,72px);width:clamp(58px,5cqw,72px)}
+.bf3 .pbg{min-width:36px;height:36px;font-size:14px;right:-10px}
+/* s15 example */
+.s15g{grid-template-columns:1fr 1.1fr}
+.exh{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:clamp(18px,1.7vw,22px);font-size:clamp(18px,1.7cqw,22px);background:var(--fill);color:var(--on1);border-radius:99px;padding:4px 18px 4px 6px;align-self:flex-start}
+.exh img{width:34px;height:34px;object-fit:contain}
+.s15g .gtree{--cw:clamp(78px,7.4vw,104px);--cw:clamp(78px,7.4cqw,104px)}
+.ratio{align-self:center;font-weight:600;font-size:clamp(16px,1.45vw,19px);font-size:clamp(16px,1.45cqw,19px);background:var(--soft2);border-radius:99px;padding:4px 18px;margin-top:6px}
+.calcb{display:flex;flex-direction:column;gap:12px}
+.calcb .ln1{font-size:clamp(18px,1.65vw,22px);font-size:clamp(18px,1.65cqw,22px);font-weight:600;line-height:1.5}
+.calcb .ln1 b{color:var(--acc)}
+.clist{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:baseline;font-size:clamp(16px,1.45vw,19px);font-size:clamp(16px,1.45cqw,19px);font-weight:500}
+.clist .k{color:var(--sl);font-weight:700}
+.clist .v{text-align:right;font-weight:700;white-space:nowrap}
+.bfi{border:2px solid var(--fillB);border-radius:18px;padding:14px 16px;background:var(--softB)}
+.bfi .bt{display:inline-block;background:var(--fillB);color:var(--onB);font-weight:700;border-radius:99px;padding:2px 14px;margin-bottom:6px;font-size:clamp(15px,1.35vw,18px);font-size:clamp(15px,1.35cqw,18px)}
+.bfi .bv{font-size:clamp(19px,1.8vw,24px);font-size:clamp(19px,1.8cqw,24px);font-weight:600}
+.bfi .bv .em{font-size:1.5em;font-weight:800}
+@media (max-width:900px){
+  .s15g{grid-template-columns:1fr}
+  .stair{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;row-gap:22px}
+  .ped{height:auto;min-height:40px;padding:4px 0}
+  .slog{justify-content:center}
+}
+@media (max-width:560px){
+  .kids{gap:4px}
+  .gnode{--cw:84px}
+  .kids,.gtree{--cw:84px}
+  .gav{width:64px}
+  .gv{font-size:14px;padding:1px 8px}
+  .pbg{min-width:34px;height:34px;font-size:13px;right:-8px}
+  .s15g .gtree,.bf3 .gtree{--cw:76px}
+  .s15g .gav{width:56px}
+  .clist{font-size:14.5px;gap:4px 8px}
+  .stp .cap{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.ped{transform:none !important;opacity:1 !important}}
+
+/* ===== slides 16-20 (originals 16-20) ===== */
+.bigc.txt b{font-size:clamp(30px,3vw,42px);font-size:clamp(30px,3cqw,42px)}
+.bigc.txt span{font-size:clamp(18px,1.7vw,23px);font-size:clamp(18px,1.7cqw,23px);font-weight:700}
+.bf3 .card p .sm{font-size:.82em;color:var(--grey)}
+.bpin{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bpin img{height:clamp(56px,5vw,72px);height:clamp(56px,5cqw,72px);width:auto;filter:drop-shadow(0 5px 9px rgba(0,0,0,.16))}
+.bpin span{font-weight:700;background:var(--softC);color:var(--slC);border-radius:99px;padding:2px 14px;font-size:clamp(15px,1.35vw,18px);font-size:clamp(15px,1.35cqw,18px)}
+.youw{position:relative;display:flex;justify-content:center}
+.ypin{position:absolute;left:calc(50% + clamp(56px,5.4vw,74px));left:calc(50% + clamp(56px,5.4cqw,74px));top:6px;height:clamp(46px,4.4vw,62px);height:clamp(46px,4.4cqw,62px);width:auto;filter:drop-shadow(0 5px 9px rgba(0,0,0,.16))}
+.qrow{display:flex;align-items:center;gap:clamp(10px,1.6vw,20px);gap:clamp(10px,1.6cqw,20px);flex-wrap:wrap}
+.ql{display:inline-flex;align-items:center;gap:8px;background:var(--fill);color:var(--on1);font-weight:700;font-size:clamp(18px,1.8vw,24px);font-size:clamp(18px,1.8cqw,24px);border-radius:99px;padding:4px 22px 4px 6px;white-space:nowrap;min-width:clamp(150px,14vw,190px);min-width:clamp(150px,14cqw,190px)}
+.ql img{width:clamp(40px,3.6vw,50px);width:clamp(40px,3.6cqw,50px);height:clamp(40px,3.6vw,50px);height:clamp(40px,3.6cqw,50px);object-fit:contain;background:var(--card);border-radius:50%;padding:3px}
+.qt{flex:1;min-width:240px;background:var(--soft);border:1.5px solid var(--line);border-radius:16px;padding:10px 18px;font-weight:600;font-size:clamp(18px,1.75vw,23px);font-size:clamp(18px,1.75cqw,23px);line-height:1.45}
+.qt b{color:var(--acc)}
+.qrow.rw{margin-bottom:-6px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,44px);gap:clamp(18px,3cqw,44px)}
+.aw{display:flex;flex-direction:column;align-items:center;gap:clamp(14px,2vh,22px);background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px 16px 24px}
+.awh{display:flex;align-items:center;gap:10px;font-weight:700;font-size:clamp(18px,1.8vw,24px);font-size:clamp(18px,1.8cqw,24px);border-radius:99px;padding:4px 20px 4px 6px}
+.awh img{height:clamp(40px,3.6vw,50px);height:clamp(40px,3.6cqw,50px);width:auto}
+.aw.sv .awh{background:#eef1f5;color:#2e3a4d}
+.aw.gd .awh{background:#fdf1cf;color:#6b4a00}
+.awc{width:clamp(180px,17vw,240px);width:clamp(180px,17cqw,240px);aspect-ratio:1;border-radius:50%;background:var(--fill);color:var(--on1);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;box-shadow:0 0 0 clamp(7px,.8vw,11px) #d7dce4,0 16px 34px var(--glow);box-shadow:0 0 0 clamp(7px,.8cqw,11px) #d7dce4,0 16px 34px var(--glow)}
+.aw.gd .awc{background:var(--fillB);color:var(--onB);box-shadow:0 0 0 clamp(7px,.8vw,11px) #e9c35b,0 16px 34px var(--glow);box-shadow:0 0 0 clamp(7px,.8cqw,11px) #e9c35b,0 16px 34px var(--glow)}
+.awc span{font-weight:600;font-size:clamp(17px,1.6vw,22px);font-size:clamp(17px,1.6cqw,22px)}
+.awc b{font-weight:800;font-size:clamp(40px,4.2vw,60px);font-size:clamp(40px,4.2cqw,60px)}
+.t19{width:clamp(70px,7vw,100px);width:clamp(70px,7cqw,100px);height:auto}
+.per{display:flex;align-items:center;gap:clamp(12px,2vw,24px);gap:clamp(12px,2cqw,24px);flex-wrap:wrap}
+.per .pt{flex:1;min-width:260px;background:var(--softB);border:1.5px solid var(--fillB);border-radius:16px;padding:10px 18px;font-weight:600;font-size:clamp(18px,1.85vw,25px);font-size:clamp(18px,1.85cqw,25px);text-align:center}
+.per .pt b{color:var(--accB)}
+.cal{display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--fillB);border-radius:16px;padding:6px 12px;font-weight:800;font-size:clamp(16px,1.5vw,20px);font-size:clamp(16px,1.5cqw,20px);color:var(--accB)}
+.cal i{font-style:normal;color:var(--grey)}
+.cal em{font-style:normal;background:var(--fillB);color:var(--onB);border-radius:99px;padding:1px 12px;font-weight:700}
+.qrow.tb{align-items:flex-start}
+.t19t{flex:1;min-width:280px;font-size:clamp(17px,1.65vw,22px);font-size:clamp(17px,1.65cqw,22px)}
+.t19t th{font-size:clamp(15px,1.4vw,18px);font-size:clamp(15px,1.4cqw,18px)}
+.t19t td,.t19t th{text-align:left !important}
+.t19t td.p{font-weight:800}
+.title.ctr{text-align:center}
+.lhead{align-self:center;background:var(--fill2);color:var(--on2);font-weight:700;font-size:clamp(20px,2.2vw,30px);font-size:clamp(20px,2.2cqw,30px);border-radius:99px;padding:6px 34px}
+.lead4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px);gap:clamp(14px,2cqw,26px);margin-top:clamp(30px,5vh,56px)}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(62px,6vw,84px) 14px 20px;padding:clamp(62px,6cqw,84px) 14px 20px;position:relative;text-align:center}
+.lc>img{position:absolute;left:50%;top:0;transform:translate(-50%,-55%);width:clamp(96px,9vw,128px);width:clamp(96px,9cqw,128px);height:auto}
+.lc .lt{font-weight:700;font-size:clamp(17px,1.6vw,22px);font-size:clamp(17px,1.6cqw,22px);line-height:1.35;color:var(--sl)}
+.lc .lt span{display:block;color:var(--ink);font-weight:600}
+.lc .lt small{display:block;margin-top:6px;font-weight:500;font-size:.72em;color:var(--grey)}
+@media (max-width:900px){
+  .lead4{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:64px}
+  .duo{grid-template-columns:1fr;row-gap:22px}
+}
+@media (max-width:560px){
+  .ypin{left:calc(50% + 36px);height:40px}
+  .g17{--cw:74px}
+  .g17 .gav{width:54px}
+  .qt,.per .pt{min-width:0;flex-basis:100%}
+  .t19t{min-width:0;flex-basis:100%}
+  .ql{min-width:0}
+}
+
+/* ===== slides 21-25 (originals 21-25) ===== */
+.cond2{flex:1;min-width:280px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cb{background:var(--soft2);border:1.5px solid var(--line);border-radius:16px;padding:10px 16px}
+.cb .ch{font-weight:700;font-size:clamp(16px,1.45vw,19px);font-size:clamp(16px,1.45cqw,19px);color:var(--sl);margin-bottom:4px}
+.cb ul{margin:0;padding-left:20px;font-weight:500;font-size:clamp(16px,1.45vw,19px);font-size:clamp(16px,1.45cqw,19px);line-height:1.45}
+.t21{flex:1;min-width:300px;font-size:clamp(15px,1.4vw,18px);font-size:clamp(15px,1.4cqw,18px)}
+.t21 th{font-size:clamp(13px,1.15vw,15px);font-size:clamp(13px,1.15cqw,15px)}
+.t21 td{padding:5px 12px}
+.t21 th:not(:first-child),.t21 td:not(:first-child){text-align:right}
+.title .arw{color:var(--grey);font-weight:600}
+.inc{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px clamp(10px,1.6vw,20px);padding:12px clamp(10px,1.6cqw,20px);max-width:900px;width:100%;margin:0 auto}
+.ir{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:clamp(8px,1.4vw,18px);gap:clamp(8px,1.4cqw,18px);padding:5px 10px;border-radius:12px}
+.ir:nth-child(even){background:var(--bg2)}
+.ib{width:clamp(36px,3.2vw,44px);width:clamp(36px,3.2cqw,44px);height:clamp(36px,3.2vw,44px);height:clamp(36px,3.2cqw,44px);border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:clamp(12px,1.05vw,15px);font-size:clamp(12px,1.05cqw,15px);line-height:1}
+.ib.p1{background:var(--fill);color:var(--on1);font-size:clamp(16px,1.4vw,20px);font-size:clamp(16px,1.4cqw,20px)}
+.ib.c{background:var(--fillC);color:var(--onC)}
+.ib.s{background:var(--fill2);color:var(--on2)}
+.ib.g{background:var(--mark);color:#2b2218}
+.ib.e{background:var(--good);color:var(--onGood)}
+.ib.q{background:var(--fillB);color:var(--onB)}
+.ib.im img{width:118%;height:118%;object-fit:contain}
+.il{font-weight:700;font-size:clamp(17px,1.65vw,22px);font-size:clamp(17px,1.65cqw,22px);display:inline-flex;align-items:center}
+.if{color:var(--grey);font-weight:600;font-size:clamp(15px,1.4vw,19px);font-size:clamp(15px,1.4cqw,19px);white-space:nowrap}
+.iv{font-weight:800;font-size:clamp(19px,1.9vw,26px);font-size:clamp(19px,1.9cqw,26px);color:var(--acc);white-space:nowrap;text-align:right;min-width:clamp(110px,11vw,160px);min-width:clamp(110px,11cqw,160px)}
+.iv small{font-size:.62em;font-weight:600;color:var(--grey)}
+.itot{max-width:900px;width:100%;margin:6px auto 0}
+.itot .val{font-size:clamp(22px,2.4vw,32px);font-size:clamp(22px,2.4cqw,32px)}
+.itot .val b{font-size:1.35em}
+@media (max-width:900px){.cond2{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .ir{grid-template-columns:auto minmax(0,1fr) auto;row-gap:0}
+  .ir .if{grid-column:2;grid-row:2;font-size:13.5px}
+  .ir .iv{grid-row:1 / span 2;grid-column:3;min-width:0}
+  .t21,.cond2{min-width:0;flex-basis:100%}
+  .t21 td,.t21 th{padding:5px 6px}
+}
+
+/* ===== slides 26-28 (originals 26-28) ===== */
+.title.tico{display:flex;align-items:center;justify-content:center;gap:14px}
+.title.tico img{height:clamp(44px,4.4vw,64px);height:clamp(44px,4.4cqw,64px);width:auto;filter:drop-shadow(0 5px 9px rgba(0,0,0,.16))}
+#s28 .inner{align-items:center;text-align:center;gap:clamp(10px,1.8vh,18px)}
+.chk-t{font-weight:800;font-size:clamp(32px,4.4vw,60px);font-size:clamp(32px,4.4cqw,60px);line-height:1.1}
+.chk-h{font-weight:800;font-size:clamp(28px,3.8vw,52px);font-size:clamp(28px,3.8cqw,52px);line-height:1.2}
+.chk-s{font-weight:600;font-size:clamp(20px,2.3vw,32px);font-size:clamp(20px,2.3cqw,32px);color:var(--grey)}
+.cheque{position:relative;width:min(760px,100%);background:var(--card);border:2px solid var(--line);border-radius:18px;padding:clamp(18px,2.4vw,30px) clamp(18px,3vw,40px);padding:clamp(18px,2.4cqw,30px) clamp(18px,3cqw,40px);box-shadow:0 18px 40px var(--glow);text-align:left;background-image:repeating-linear-gradient(135deg,transparent 0 14px,var(--bg2) 14px 15px);margin-top:4px}
+.cq-date{display:flex;justify-content:flex-end;align-items:flex-end;gap:8px;font-weight:600;font-size:13px;letter-spacing:.1em;color:var(--grey)}
+.cq-date i{display:inline-block;width:140px;border-bottom:1.5px solid var(--grey)}
+.cq-row{display:flex;align-items:flex-end;gap:14px;border-bottom:1.5px solid var(--grey);padding:10px 0 4px;margin-top:8px}
+.cq-l{font-weight:600;font-size:clamp(11px,1vw,14px);font-size:clamp(11px,1cqw,14px);letter-spacing:.1em;color:var(--grey);white-space:nowrap}
+.cq-line{flex:1}
+.cq-amt{font-style:italic;font-weight:500;font-size:clamp(34px,4.6vw,62px);font-size:clamp(34px,4.6cqw,62px);line-height:1;color:var(--accB);clip-path:inset(0 100% 0 0);transition:clip-path 1.6s var(--ease) 1.1s}
+.on .cq-amt{clip-path:inset(0 0 0 0)}
+.cq-sig{margin:14px 0 0 auto;width:200px;border-top:1.5px solid var(--grey);padding-top:4px;text-align:center;font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--grey)}
+.cq-pen{position:absolute;right:clamp(-30px,-2vw,-10px);right:clamp(-30px,-2cqw,-10px);top:clamp(30px,5vw,60px);top:clamp(30px,5cqw,60px);width:clamp(70px,8vw,110px);width:clamp(70px,8cqw,110px);height:auto;transform:translate(-120px,0);opacity:0;transition:transform 1.6s var(--ease) 1.1s,opacity .4s .9s}
+.cq-pen rect{fill:var(--ink)} .cq-pen path{fill:var(--mark)}
+.on .cq-pen{transform:none;opacity:1}
+.four4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);gap:clamp(10px,1.6cqw,22px);width:100%;max-width:1100px;margin-top:8px}
+.f4{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 14px;text-align:left}
+.fi{flex:0 0 auto;width:clamp(50px,4.6vw,64px);width:clamp(50px,4.6cqw,64px);height:clamp(50px,4.6vw,64px);height:clamp(50px,4.6cqw,64px);border-radius:50%;display:grid;place-items:center}
+.fi img{width:120%;height:120%;object-fit:contain}
+.fi svg{width:64%;height:64%}
+.fi svg rect{fill:currentColor} .fi svg .ln{fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.k1 .fi{background:var(--softC)}
+.k2 .fi{background:var(--good);color:var(--onGood)}
+.k3 .fi{background:var(--fill2);color:var(--on2)}
+.k4 .fi{background:var(--emph);color:#fff}
+.ft{font-weight:600;font-size:clamp(16px,1.5vw,20px);font-size:clamp(16px,1.5cqw,20px);line-height:1.3}
+.ft b{display:block;font-weight:800;font-size:1.2em}
+.k1 .ft b{color:var(--slC)} .k2 .ft b{color:var(--good)} .k3 .ft b{color:var(--sl)} .k4 .ft b{color:var(--emph)}
+@media (max-width:900px){.four4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cq-pen{display:none}.cq-row{flex-wrap:wrap;gap:4px}.cq-date i{width:80px}}
+@media (prefers-reduced-motion:reduce){.cq-amt{clip-path:none !important}.cq-pen{transform:none !important;opacity:1 !important}}
+
+/* ===== New Zealand banner (s22-s27) ===== */
+.nzb{position:relative;max-width:900px;width:100%;margin:4px auto 0;border-radius:22px;overflow:hidden;height:clamp(110px,17vh,200px);box-shadow:0 14px 32px var(--glow)}
+.nzb img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;transform-origin:50% 30%}
+.on .nzb img{animation:nzf 9s ease-in-out infinite alternate}
+@keyframes nzf{from{transform:scale(1)}to{transform:scale(1.07) translateY(-2%)}}
+.nzt{position:absolute;left:clamp(12px,2vw,26px);left:clamp(12px,2cqw,26px);bottom:clamp(10px,1.6vw,18px);bottom:clamp(10px,1.6cqw,18px);color:#fff;font-weight:600;letter-spacing:.32em;font-size:clamp(13px,1.4vw,19px);font-size:clamp(13px,1.4cqw,19px);line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+.nzt small{display:block;font-weight:500;letter-spacing:.2em;font-size:.68em}
+@media (prefers-reduced-motion:reduce){.on .nzb img{animation:none}}
+
+/* ===== compact layout trial (s12 s14 s15 s19 s24) ===== */
+.slide.cmp{padding:clamp(56px,7vh,80px) clamp(14px,3vw,48px) 84px;padding:clamp(56px,7vh,80px) clamp(14px,3cqw,48px) 84px}
+.cmp .inner{max-width:1320px;gap:clamp(12px,1.9vh,22px)}
+.cmp .title{font-size:clamp(32px,4.6vw,62px);font-size:clamp(32px,4.6cqw,62px);line-height:1.15}
+.cmp .mchip{font-size:clamp(18px,1.9vw,24px);font-size:clamp(18px,1.9cqw,24px);padding:4px 18px 4px 4px}
+.cmp .mchip img{width:clamp(46px,4.2vw,58px);width:clamp(46px,4.2cqw,58px);height:auto;margin:-12px 0 -12px -8px}
+.cmp .box .head{font-size:clamp(19px,2.1vw,26px);font-size:clamp(19px,2.1cqw,26px);padding:6px 26px}
+.cmp .bar{font-size:clamp(19px,2vw,26px);font-size:clamp(19px,2cqw,26px);padding:10px 16px}
+.cmp .result .rico{left:-34px;top:-52px;width:clamp(96px,9vw,126px);width:clamp(96px,9cqw,126px)}
+.cmp .result.gr{padding:14px 20px 14px clamp(80px,8vw,110px);padding:14px 20px 14px clamp(80px,8cqw,110px);margin-top:26px}
+.cmp .result .lbl{font-size:clamp(18px,1.8vw,23px);font-size:clamp(18px,1.8cqw,23px)}
+.cmp .result .val,.cmp .result.gr .val{font-size:clamp(26px,3vw,40px);font-size:clamp(26px,3cqw,40px)}
+/* s12 ladder */
+.cmp .box.lad{padding:40px clamp(10px,1.6vw,22px) 14px;padding:40px clamp(10px,1.6cqw,22px) 14px}
+.cmp .stair{gap:clamp(6px,1vw,14px);gap:clamp(6px,1cqw,14px)}
+.cmp .stp{gap:6px}
+.cmp .stp .si{height:clamp(84px,9vw,128px);height:clamp(84px,9cqw,128px);margin-bottom:-4px}
+.cmp .stp .sn{font-size:clamp(17px,1.65vw,23px);font-size:clamp(17px,1.65cqw,23px);line-height:1.3}
+.cmp .stp .sn small{font-size:.74em}
+.cmp .stp .pinp img{height:clamp(56px,5.2vw,76px);height:clamp(56px,5.2cqw,76px)}
+.cmp .stp .cap{font-size:clamp(14px,1.2vw,16px);font-size:clamp(14px,1.2cqw,16px)}
+.cmp .ped{height:calc(40px + var(--h,0) * 20px)}
+.cmp .pct{font-size:clamp(22px,2.5vw,34px);font-size:clamp(22px,2.5cqw,34px)}
+.cmp .tagn{font-size:clamp(15px,1.3vw,18px);font-size:clamp(15px,1.3cqw,18px);padding:2px 12px}
+.cmp .slog{font-size:clamp(24px,2.7vw,38px);font-size:clamp(24px,2.7cqw,38px)}
+.cmp .slog svg{width:clamp(44px,4.2vw,60px);width:clamp(44px,4.2cqw,60px)}
+/* s14 three cards */
+.cmp .three{margin-top:40px;gap:clamp(16px,2vw,26px);gap:clamp(16px,2cqw,26px);row-gap:58px}
+.cmp .card{padding:22px 20px 20px}
+.cmp .card .cico{right:-22px;top:-50px;width:clamp(110px,10.4vw,146px);width:clamp(110px,10.4cqw,146px)}
+.cmp .card .n{font-size:16px;padding-right:110px}
+.cmp .card h3{font-size:clamp(26px,2.7vw,34px);font-size:clamp(26px,2.7cqw,34px);padding-right:110px}
+.cmp .bf3 .card{gap:6px}
+.cmp .bigc{width:clamp(160px,15vw,214px);width:clamp(160px,15cqw,214px)}
+.cmp .bigc b{font-size:clamp(52px,5.3vw,78px);font-size:clamp(52px,5.3cqw,78px)}
+.cmp .bigc span{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px)}
+.cmp .bf3 .card p{font-size:clamp(19px,1.85vw,25px);font-size:clamp(19px,1.85cqw,25px);line-height:1.4}
+.cmp .bf3 .gtree{--cw:clamp(86px,8vw,112px);--cw:clamp(86px,8cqw,112px)}
+.cmp .bf3 .gav{width:clamp(68px,6.3vw,90px);width:clamp(68px,6.3cqw,90px)}
+.cmp .bf3 .pbg{min-width:42px;height:42px;font-size:16px}
+.cmp .gv{font-size:clamp(17px,1.65vw,22px);font-size:clamp(17px,1.65cqw,22px);padding:2px 14px}
+/* s15 example */
+.cmp .s15g{grid-template-columns:1fr 1.15fr;gap:clamp(18px,2.4vw,36px);gap:clamp(18px,2.4cqw,36px)}
+.cmp .exh{font-size:clamp(21px,2.1vw,28px);font-size:clamp(21px,2.1cqw,28px);padding:4px 22px 4px 4px}
+.cmp .exh img{width:clamp(54px,5vw,68px);width:clamp(54px,5cqw,68px);height:auto;margin:-14px 0 -14px -10px}
+.cmp .s15g .gtree{--cw:clamp(92px,8.8vw,124px);--cw:clamp(92px,8.8cqw,124px)}
+.cmp .s15g .gav{width:clamp(76px,7.4vw,104px);width:clamp(76px,7.4cqw,104px)}
+.cmp .pbg{min-width:46px;height:46px;font-size:17px}
+.cmp .ratio{font-size:clamp(18px,1.75vw,23px);font-size:clamp(18px,1.75cqw,23px);padding:6px 20px}
+.cmp .calcb{gap:14px;padding:22px clamp(14px,2vw,26px) 18px;padding:22px clamp(14px,2cqw,26px) 18px}
+.cmp .calcb .ln1{font-size:clamp(20px,2vw,27px);font-size:clamp(20px,2cqw,27px);line-height:1.45}
+.cmp .clist{font-size:clamp(18px,1.75vw,23px);font-size:clamp(18px,1.75cqw,23px);gap:8px 14px}
+.cmp .bfi{padding:14px 18px}
+.cmp .bfi .bt{font-size:clamp(17px,1.6vw,21px);font-size:clamp(17px,1.6cqw,21px)}
+.cmp .bfi .bv{font-size:clamp(21px,2.15vw,29px);font-size:clamp(21px,2.15cqw,29px)}
+/* s19 rows + table */
+.cmp .t19{width:clamp(116px,11.4vw,156px);width:clamp(116px,11.4cqw,156px);margin:-24px 0 -24px}
+.cmp .per .pt{font-size:clamp(20px,2.15vw,29px);font-size:clamp(20px,2.15cqw,29px);padding:12px 20px}
+.cmp .cal{font-size:clamp(18px,1.85vw,25px);font-size:clamp(18px,1.85cqw,25px);padding:8px 14px}
+.cmp .ql{font-size:clamp(20px,2.15vw,29px);font-size:clamp(20px,2.15cqw,29px);min-width:clamp(186px,17.5vw,240px);min-width:clamp(186px,17.5cqw,240px);padding:4px 24px 4px 4px}
+.cmp .ql img{width:clamp(60px,5.6vw,78px);width:clamp(60px,5.6cqw,78px);height:clamp(60px,5.6vw,78px);height:clamp(60px,5.6cqw,78px);margin:-14px 0 -14px -12px;padding:4px}
+.cmp .qt{font-size:clamp(20px,2.1vw,28px);font-size:clamp(20px,2.1cqw,28px);padding:12px 20px;line-height:1.4}
+.cmp .t19t{font-size:clamp(19px,2vw,27px);font-size:clamp(19px,2cqw,27px)}
+.cmp .t19t th{font-size:clamp(17px,1.65vw,22px);font-size:clamp(17px,1.65cqw,22px);padding:12px 16px}
+.cmp .t19t td{padding:12px 16px}
+/* s24 income list */
+.cmp .inc,.cmp .itot,.cmp .nzb{max-width:1120px}
+.cmp .inc{padding:10px clamp(10px,1.6vw,20px);padding:10px clamp(10px,1.6cqw,20px);gap:2px}
+.cmp .ir{padding:4px 12px;gap:clamp(10px,1.6vw,22px);gap:clamp(10px,1.6cqw,22px)}
+.cmp .ib{width:clamp(50px,4.6vw,64px);width:clamp(50px,4.6cqw,64px);height:clamp(50px,4.6vw,64px);height:clamp(50px,4.6cqw,64px);font-size:clamp(15px,1.4vw,20px);font-size:clamp(15px,1.4cqw,20px)}
+.cmp .ib.p1{font-size:clamp(20px,1.9vw,27px);font-size:clamp(20px,1.9cqw,27px)}
+.cmp .ib.im img{width:140%;height:140%}
+.cmp .il{font-size:clamp(20px,2.05vw,28px);font-size:clamp(20px,2.05cqw,28px)}
+.cmp .if{font-size:clamp(17px,1.7vw,23px);font-size:clamp(17px,1.7cqw,23px)}
+.cmp .iv{font-size:clamp(22px,2.4vw,32px);font-size:clamp(22px,2.4cqw,32px);min-width:clamp(140px,14vw,200px);min-width:clamp(140px,14cqw,200px)}
+.cmp .itot .val{font-size:clamp(26px,3vw,40px);font-size:clamp(26px,3cqw,40px)}
+.cmp .nzb{height:clamp(96px,14vh,170px)}
+@media (max-width:900px){
+  .cmp .s15g{grid-template-columns:1fr}
+  .cmp .stp .si{height:clamp(72px,14vw,100px);height:clamp(72px,14cqw,100px)}
+}
+@media (max-width:560px){
+  .slide.cmp{padding-left:12px;padding-right:12px}
+  .cmp .card .cico{width:96px;top:-40px;right:-10px}
+  .cmp .card .n,.cmp .card h3{padding-right:86px}
+  .cmp .result .rico{width:78px;left:-12px;top:-40px}
+  .cmp .result.gr{padding-left:70px}
+  .cmp .bf3 .gtree,.cmp .s15g .gtree{--cw:80px}
+  .cmp .bf3 .gav,.cmp .s15g .gav{width:62px}
+  .cmp .pbg,.cmp .bf3 .pbg{min-width:36px;height:36px;font-size:14px}
+  .cmp .gv{font-size:15px;padding:1px 8px}
+  .cmp .clist{font-size:16px;gap:4px 8px}
+  .cmp .ql img{width:52px;height:52px}
+  .cmp .ir .if{font-size:15px}
+  .cmp .ib{width:46px;height:46px}
+  .cmp .iv{min-width:0}
+}
+
+/* ===== fit-to-screen frame 2:1 / 16:9 / 3:2 / 10:7 / 4:3 (trial on .cmp slides) ===== */
+.slide.cmp.fit{padding:0;overflow:hidden}
+.slide.cmp.fit>.inner{position:absolute;left:var(--fx,50%);top:var(--fy,50%);width:var(--W,1600px);min-height:900px;height:auto;max-width:none;margin:0;padding:26px 44px 30px;gap:18px;justify-content:center;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:50% 50%}
+.fit .title{font-size:54px}
+.fit .mchip{font-size:22px}
+.fit .mchip img{width:54px}
+.fit .box .head{font-size:24px}
+.fit .bar{font-size:23px}
+.fit .result .rico{width:112px;left:-30px;top:-46px}
+.fit .result.gr{padding-left:96px}
+.fit .result .lbl{font-size:21px}
+.fit .result .val,.fit .result.gr .val{font-size:36px}
+/* s12 */
+.fit .box.lad{padding:38px 18px 12px}
+.fit .stair{grid-template-columns:repeat(var(--n,5),minmax(0,1fr));align-items:end;gap:12px;row-gap:12px}
+.fit .stp .si{height:104px}
+.fit .stp .sn{font-size:20px}
+.fit .stp .pinp img{height:64px}
+.fit .stp .cap{font-size:14px}
+.fit .ped{height:calc(34px + var(--h,0) * 16px);min-height:0;padding:0}
+.fit .pct{font-size:28px}
+.fit .tagn{font-size:16px}
+.fit .slog{font-size:32px;justify-content:flex-end}
+.fit .slog svg{width:52px}
+/* s14 */
+.fit .three{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.fit .card .cico{width:132px;right:-22px;top:-50px}
+.fit .card .n{font-size:15px;padding-right:104px}
+.fit .card h3{font-size:30px;padding-right:104px}
+.fit .bigc{width:190px}
+.fit .bigc b{font-size:68px}
+.fit .bigc span{font-size:19px}
+.fit .bf3 .card p{font-size:22px}
+.fit .bf3 .gtree{--cw:100px}
+.fit .bf3 .gav{width:80px}
+.fit .bf3 .pbg{min-width:40px;height:40px;font-size:16px}
+.fit .gv{font-size:19px;padding:2px 12px}
+.fit .kids{gap:14px}
+.fit .gav .ph.you{font-size:24px}
+/* s15 */
+.fit .s15g{grid-template-columns:1fr 1.15fr;gap:30px}
+.fit .exh{font-size:25px}
+.fit .exh img{width:62px}
+.fit .s15g .gtree{--cw:112px}
+.fit .s15g .gav{width:94px}
+.fit .pbg{min-width:44px;height:44px;font-size:17px}
+.fit .ratio{font-size:21px}
+.fit .calcb{gap:12px;padding:20px 22px 16px}
+.fit .calcb .ln1{font-size:24px}
+.fit .clist{font-size:21px;gap:6px 12px}
+.fit .bfi .bt{font-size:19px}
+.fit .bfi .bv{font-size:26px}
+/* s19 */
+.fit .t19{width:140px}
+.fit .per{gap:20px}
+.fit .per .pt{font-size:26px;min-width:0;flex:1 1 auto}
+.fit .cal{font-size:22px}
+.fit .qrow{gap:18px}
+.fit .ql{font-size:26px;min-width:210px}
+.fit .ql img{width:70px;height:70px}
+.fit .qt{font-size:25px;min-width:0;flex:1 1 auto}
+.fit .t19t{font-size:24px;min-width:0;flex:1 1 auto}
+.fit .t19t th{font-size:20px}
+/* s24 */
+.fit .inc,.fit .itot,.fit .nzb{max-width:1180px}
+.fit .inc{padding:8px 18px;border-radius:22px}
+.fit .ir{grid-template-columns:auto minmax(0,1fr) auto auto;padding:3px 12px;gap:18px}
+.fit .ir .if{grid-column:auto;grid-row:auto;font-size:21px}
+.fit .ir .iv{grid-column:auto;grid-row:auto;font-size:28px;min-width:170px}
+.fit .ib{width:46px;height:46px;font-size:17px}
+.fit .ib.p1{font-size:23px}
+.fit .il{font-size:25px}
+.fit .itot .val{font-size:34px}
+.fit .nzb{height:118px}
+.fit .nzt{font-size:16px}
+/* fit frame: slides 1-5 */
+.fit .split:not(.s15g){grid-template-columns:1fr 1fr;gap:36px}
+.fit .box:not(.calcb):not(.lad){padding:32px 26px 20px}
+.fit .colL{gap:18px}
+.fit .card p{font-size:21px}
+.fit .kicker{font-size:17px}
+.fit .lead{font-size:25px;max-width:980px}
+.fit .tbl{font-size:19px}
+.fit .tbl th{font-size:16px}
+.s1.fit .bigmark{width:160px;height:160px}
+.s1.fit h1{font-size:120px}
+.s1.fit h2{font-size:46px}
+.s1.fit .tag{font-size:17px}
+.fit .pillars{grid-template-columns:repeat(3,minmax(0,260px));gap:40px;max-width:none;margin-left:0;margin-right:0;justify-content:center}
+.fit .pillars .clay{width:110px;height:110px}
+.fit .pillars b{font-size:18px}
+.fit .pillars span{font-size:17px}
+.fit .bigrow{gap:40px;flex-wrap:nowrap}
+.fit .bigrow .bigico{width:190px}
+.fit .big{font-size:150px}
+.fit .kn{font-size:18px}
+.fit .stack3{gap:36px}
+.fit .gen{grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr;gap:0}
+.fit .gen .arr{display:block}
+.fit .brace{grid-column:3 / 6}
+.fit .amw{grid-template-columns:1fr 80px 1fr 1.3fr}
+.fit .amw .checks{grid-column:auto}
+.fit .lab{font-size:21px}
+.fit .ico{width:104px;height:104px}
+.fit .badge{font-size:30px}
+.fit .mil{font-size:17px}
+.fit .b60{font-size:24px}
+.fit .checks span{font-size:23px}
+.fit .two{grid-template-columns:1fr 1.15fr;gap:36px}
+.fit .trow .tico{width:120px}
+.fit .steps li{grid-template-columns:48px 1fr}
+.fit .steps .num{width:38px;height:38px;font-size:17px}
+.fit .steps .t{font-size:21px}
+.fit .pinimg{height:110px}
+.fit .pinimg.short{height:65px}
+.fit .tier{gap:16px;padding:12px 18px 12px 12px}
+.fit .tt{font-size:21px}
+.fit .perk{font-size:21px}
+.fit .perk .clay{width:84px}
+.fit .more{font-size:18px}
+
+/* fit frame: bigger text and icons on the other 18 slides */
+.fit .gtree{--cw:112px}
+.fit .gav{width:88px}
+.fit .gs{font-size:19px}
+/* s6 */
+.fit .ex{grid-template-columns:.8fr 1.2fr;gap:32px}
+.fit .spoke{width:min(100%,360px)}
+.fit .spoke .c{font-size:28px}
+.fit .spoke .p{font-size:22px}
+.fit .ex .tbl{font-size:19px}
+.fit .ex .tbl td{padding:6px 12px}
+.fit .story{font-size:21px;gap:12px;padding:24px}
+.fit .sh{font-size:24px}
+.fit .sh .clay{width:66px;height:66px;flex:0 0 66px;margin:-12px 0}
+/* s7 */
+.fit .you3{width:110px;font-size:30px}
+.fit .rows{gap:14px}
+.fit .ltr{width:54px;height:54px;font-size:25px}
+.fit .calc{font-size:21px}
+.fit .chip{font-size:28px;padding:6px 14px}
+.fit .hl6{font-size:27px}
+.fit .hl6 .clay{width:120px;margin:-16px 0}
+.fit .result.sum{padding:24px 24px 22px 100px}
+.fit .result.sum .st{font-size:21px}
+.fit .pill2{font-size:19px}
+/* s8 s9 */
+.fit .title.t2{font-size:40px}
+.fit .tbl.lvt .pins{height:58px}
+.fit .box p{font-size:22px}
+.fit .cico2{width:124px;right:-22px;top:-58px}
+.fit .exb .head,.fit .wbox .head,.fit .hbox .head{max-width:calc(100% - 180px)}
+.fit .tbl.wt{font-size:18px}
+.fit .tbl.wt tr.grp td{font-size:17px}
+.fit .s9g{grid-template-columns:1.05fr 1fr}
+.fit .tbl.awt{font-size:18px}
+.fit .tbl.awt th{font-size:15px}
+.fit .result.tot{padding-left:100px}
+/* s10 */
+#s10.fit .inc{font-size:22px;padding:8px 20px 8px 8px}
+#s10.fit .ib{width:64px;height:64px;font-size:24px}
+.fit .net{max-width:600px}
+.fit .net .n{font-size:20px}
+.fit .net .n.c,.fit .net .n.c2{font-size:28px}
+.fit .box .big2{font-size:26px}
+.fit .quote{font-size:23px}
+.fit .quote .clay{width:112px;margin:-14px 0}
+/* s11 */
+.cv.fit h1{font-size:118px}
+.cv.fit .yr{font-size:34px}
+.cv.fit .kicker{font-size:20px}
+.fit .cvico{gap:44px}
+.fit .cvico img{height:140px}
+/* s16-s18 */
+.fit .bigc.txt b{font-size:44px}
+.fit .bigc.txt span{font-size:24px}
+.fit .bpin img{height:84px}
+.fit .bpin span{font-size:19px}
+.fit .ypin{height:72px;left:calc(50% + 72px)}
+.fit .duo{grid-template-columns:1fr 1fr;gap:44px}
+.fit .awh{font-size:26px}
+.fit .awh img{height:64px;margin:-10px 0}
+.fit .awc{width:250px}
+.fit .awc span{font-size:23px}
+.fit .awc b{font-size:64px}
+/* s20 s21 */
+.fit .lhead{font-size:30px}
+.fit .lead4{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:70px}
+.fit .lc{padding:92px 14px 22px}
+.fit .lc>img{width:150px}
+.fit .lc .lt{font-size:23px}
+.fit .cond2{grid-template-columns:1fr 1fr;min-width:0}
+.fit .cb .ch{font-size:21px}
+.fit .cb ul{font-size:20px}
+.fit .t21{font-size:20px;min-width:0}
+.fit .t21 th{font-size:16px}
+.fit .t21 td{padding:6px 14px}
+/* s22-s27 */
+.fit .title.tico img{height:78px}
+/* s28 */
+.fit .chk-t{font-size:62px}
+.fit .chk-h{font-size:52px}
+.fit .chk-s{font-size:32px}
+.fit .cheque{width:820px;padding:30px 40px}
+.fit .cq-date,.fit .cq-l{font-size:15px}
+.fit .cq-amt{font-size:66px}
+.fit .cq-sig{font-size:14px}
+.fit .cq-pen{width:124px;right:-30px;top:60px}
+.fit .four4{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;max-width:1300px}
+.fit .f4{padding:12px 16px}
+.fit .fi{width:72px;height:72px}
+.fit .ft{font-size:21px}
+/* s10 badge rows: keep the badge beside the text, as in the original */
+#s10 .inc{flex-direction:row;align-items:center;gap:14px;border-radius:99px;padding:6px 18px 6px 6px;max-width:none;margin:0}
+#s10 .ib{width:56px;height:56px;font-size:22px}
+
+/* container frame: sizes follow the deck width, or the frame width in fit mode */
+#deck{container-type:inline-size}
+.slide.cmp.fit>.inner{container-type:inline-size}
+/* ===== split slides (Dec 16): 6b 8b 9b 12b 21b ===== */
+.contd{font-size:.5em;font-weight:600;color:var(--grey);margin-left:8px;white-space:nowrap}
+.story.sup,.story.blk{position:relative}
+.story.sup{justify-content:center;padding-top:clamp(64px,6vw,92px);padding-top:clamp(64px,6cqw,92px)}
+.story.sup p{font-size:clamp(20px,2.2vw,30px);font-size:clamp(20px,2.2cqw,30px);line-height:1.65}
+.story .bico{position:absolute;right:-16px;top:-46px;width:clamp(100px,10vw,150px);width:clamp(100px,10cqw,150px);height:auto;z-index:2;pointer-events:none}
+.story.blk .sh{padding-right:clamp(84px,8.4vw,124px);padding-right:clamp(84px,8.4cqw,124px);font-size:clamp(21px,2.2vw,28px);font-size:clamp(21px,2.2cqw,28px)}
+.duo.d6{align-items:stretch;margin-top:clamp(28px,3vw,44px);margin-top:clamp(28px,3cqw,44px)}
+.split.s8a{align-items:center}
+.split.s8b{grid-template-columns:.85fr 1.15fr;align-items:center}
+.lcol{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.lcol .gico{width:clamp(130px,15vw,230px);width:clamp(130px,15cqw,230px);height:auto}
+.lcol .lead{font-size:clamp(21px,2.3vw,32px);font-size:clamp(21px,2.3cqw,32px);max-width:none;color:var(--ink)}
+.solo{width:100%;max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.rw21{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(14px,2vw,30px);gap:clamp(14px,2cqw,30px)}
+.rw21 .cbig{width:clamp(110px,13vw,200px);width:clamp(110px,13cqw,200px);height:auto}
+@media (max-width:900px){.split.s8b{grid-template-columns:1fr}.rw21{grid-template-columns:1fr}.rw21 .cbig{margin:0 auto;width:120px}}
+/* fit frame for the split slides */
+.fit .story.sup{padding:112px 36px 36px}
+.fit .story.sup p{font-size:32px}
+.fit .story .bico{width:176px;right:-28px;top:-66px}
+.fit .duo.d6{gap:44px;margin-top:56px}
+.fit .story.blk{padding:30px 30px 28px;gap:16px;font-size:24px}
+.fit .story.blk .sh{font-size:32px;padding-right:140px}
+.fit .story.blk .bar{font-size:27px}
+#s6b.fit .result{margin-top:34px}
+.fit .s8a{gap:44px}
+.fit .s8a .tbl.lvt{font-size:25px}
+.fit .s8a .tbl.lvt th{font-size:19px}
+.fit .s8a .tbl.lvt td{padding:16px 14px}
+.fit .s8a .tbl.lvt .pins{height:80px;margin:-12px 4px -12px 0}
+.fit .s8a .exb{font-size:27px}
+.fit .s8a .exb .head{font-size:30px}
+.fit .split.s8b{grid-template-columns:.8fr 1.2fr;gap:44px}
+.fit .lcol .gico{width:260px}
+.fit .lcol .lead{font-size:34px;max-width:none}
+.fit .s8b .tbl.wt{font-size:21px}
+.fit .s8b .tbl.wt tr.grp td{font-size:20px}
+.fit .solo{max-width:1320px}
+.fit .s9a .title.t2{font-size:46px}
+.fit .s9a .tbl.awt{font-size:23px}
+.fit .s9a .tbl.awt th{font-size:18px}
+.fit .s9a .tbl.awt td{padding:7px 14px}
+.fit .s9b .hbox .head{font-size:32px}
+.fit .s9b .hbox .bar{font-size:27px}
+#s12.fit .stp .si,#s12b.fit .stp .si{height:240px;max-width:100%;object-fit:contain}
+#s12.fit .stp .sn,#s12b.fit .stp .sn{font-size:min(24px,1.75cqw)}
+#s12.fit .stp .pinp img{height:140px;max-width:100%;object-fit:contain}
+#s12.fit .stp .pinp img:nth-child(n+2),#s12.fit .stp .pinp img:has(+img){max-width:48%}
+#s12.fit .box.lad,#s12b.fit .box.lad{margin-top:30px}
+#s21.fit .qt{font-size:30px}
+#s21.fit .cb .ch{font-size:25px}
+#s21.fit .cb ul{font-size:24px}
+#s21.fit .ql img,#s21b.fit .ql img{width:90px;height:90px}
+.fit .rw21{gap:34px;margin-top:20px}
+.fit .rw21 .cbig{width:230px}
+#s21b.fit .t21{font-size:25px}
+#s21b.fit .t21 th{font-size:19px}
+#s21b.fit .t21 td{padding:9px 16px}
+/* fit frame: icons about 25% bigger again (Gang Dec 16) */
+.fit .mchip img{width:66px}
+.fit .result .rico{width:140px;left:-40px;top:-62px}
+.fit .result.gr{padding-left:112px}
+.fit .result.sum{padding-left:116px}
+.fit .result.tot{padding-left:116px}
+.fit .stp .si{height:128px}
+.fit .stp .pinp img{height:80px}
+.fit .card .cico{width:168px;right:-30px;top:-68px}
+.fit .card .n{padding-right:136px}
+.fit .card h3{padding-right:136px}
+.fit .exh img{width:78px}
+.fit .ql img{width:86px;height:86px}
+.s1.fit .bigmark{width:196px;height:196px}
+.fit .pillars .clay{width:138px;height:138px}
+.fit .bigrow .bigico{width:236px}
+.fit .ico{width:128px;height:128px}
+.fit .trow .tico{width:150px}
+.fit .pinimg{height:136px}
+.fit .pinimg.short{height:80px}
+.fit .perk .clay{width:104px}
+.fit .sh .clay{width:82px;height:82px;flex:0 0 82px;margin:-18px 0}
+.fit .you3{width:132px}
+.fit .hl6 .clay{width:150px;margin:-24px 0}
+.fit .tbl.lvt .pins{height:70px;margin:-8px 4px -8px 0}
+.fit .cico2{width:156px;right:-30px;top:-76px}
+.fit .exb .head,.fit .wbox .head,.fit .hbox .head{max-width:calc(100% - 200px)}
+.fit .quote .clay{width:140px;margin:-20px 0}
+.fit .cvico img{height:176px}
+.fit .bpin img{height:104px}
+.fit .ypin{height:88px;left:calc(50% + 74px)}
+.fit .awh img{height:80px;margin:-16px 0}
+.fit .lc{padding-top:116px}
+.fit .lc>img{width:190px}
+.fit .title.tico img{height:98px;margin:-10px 0}
+.fit .fi{width:90px;height:90px}
+#s10.fit .quote .clay{width:140px}
+
+/* ===== render fixes after viewing every slide in a browser (Dec 16) ===== */
+/* slide 8: the PV/BV working stays on its own lines instead of breaking word by word */
+#s7 .calc span{white-space:nowrap}
+#s7.fit .s7g{grid-template-columns:auto minmax(0,1fr)}
+/* pin and clock icons in the income lists: room around them so they don't run into the words or into each other */
+.cmp .ib.im{margin-inline:6px 10px}
+.cmp .ib.im{width:clamp(56px,5.2cqw,72px);height:clamp(56px,5.2cqw,72px);background:none;margin-block:-4px}
+.cmp .ib.im img{width:100%;height:100%}
+.fit .ib.im{width:62px;height:62px}
+/* measuring pass for the icon dodge: no motion while measuring */
+.measure .a{transition:none!important;animation:none!important;transform:none!important}
+.measure .bob{animation:none!important}
+/* slide 3: the Amway tower keeps its own space so it no longer hides its label and the 40 badge */
+#s3 .amw .ico:not(.end){height:auto;background:none}
+#s3 .amw .ico:not(.end) img{width:auto;height:clamp(110px,13cqw,190px)}
+#s3.fit .amw .ico:not(.end) img{height:200px}
+/* slide 10: the city icon sits in its own space beside the world table, clear of the column heads */
+#s8b.fit .s8b{padding-right:120px}
+#s8b.fit .wbox .cico2{right:-150px;top:-40px}
+/* income lists (slides 27-32): every row the same width, columns lined up, so the list reads as one tidy table */
+.cmp:not(#s10) .inc{align-items:stretch;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;row-gap:5px}
+.cmp:not(#s10) .inc>.ir{grid-column:1 / -1;grid-template-columns:subgrid}
+/* slide 7: room on the right card for the man icon */
+#s6b.fit .story.blk:last-child{padding-right:120px}
+#s6b.fit .story.blk:last-child .bico{right:-40px}
+.nw{white-space:nowrap}
+/* phone and narrow screens (scrolling pages): bigger ladder icons on slides 15-16, and story icons sit above the text instead of on it */
+@media (max-width:900px){
+  .cmp:not(.fit) .stp .si{height:clamp(110px,28cqw,160px);max-width:100%;object-fit:contain}
+  .cmp:not(.fit) .stp .pinp img{height:clamp(70px,16cqw,100px)}
+  .slide:not(.fit) .story .bico{position:static;display:block;margin:-30px -4px 6px auto;width:clamp(90px,24cqw,130px)}
+}
+@media (max-width:900px){.slide:not(.fit) .pillars b{letter-spacing:.04em;font-size:clamp(11px,3.2cqw,15px)}.slide:not(.fit) .pillars{gap:10px}}
+/* rank pins in award tables (Dec 16, Gang: put each rank's pin in the tables, tables are the focus) */
+.rkc{display:inline-flex;align-items:center;gap:12px;vertical-align:middle}
+.pinr{height:40px;width:31px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 5px rgba(0,0,0,.16))}
+.fit .pinr{height:54px;width:42px}
+#s8b.fit .pinr{height:46px;width:36px}
+.fit .split.s8b{grid-template-columns:.6fr 1.4fr;gap:36px}
+#s8b.fit .s8b .tbl.wt td{padding:3px 12px}
+#s9.fit .s9a .tbl.awt td{padding:4px 16px}
+#s21b.fit .t21 td{padding:5px 16px}
+@media (max-width:900px){.slide:not(.fit) .pinr{height:36px;width:28px}.slide:not(.fit) .rkc{gap:8px}}
+/* page 11: table split in two halves side by side so it can be large */
+.awt2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.awt2 .tbl{margin:0}
+@media (max-width:900px){.slide:not(.fit) .awt2{grid-template-columns:1fr;gap:0}.slide:not(.fit) .awt2 .tbl+.tbl thead{display:none}}
+#s9.fit .s9a .tbl.awt{font-size:25px}
+#s9.fit .s9a .tbl.awt td{padding:8px 14px}
+#s9.fit .pinr{height:62px;width:48px}
+#s9.fit .solo{max-width:none}
+/* page 10: table larger, city icon sits on the card corner (dodge moves it off text) */
+#s8b.fit .s8b{padding-right:40px}
+#s8b.fit .wbox .cico2{right:-62px;top:-72px;width:96px}
+#s8b.fit .s8b .tbl.wt{font-size:25px}
+#s8b.fit .s8b .tbl.wt tr.grp td{font-size:22px}
+#s8b.fit .s8b .tbl.wt td{padding:2px 14px}
+#s8b.fit .pinr{height:50px;width:39px}
+/* page 26: table is the focus: label sits above it, names on one line, cash icon smaller */
+#s21b.fit .qrow.tb{flex-direction:column;align-items:stretch;flex-wrap:nowrap}
+#s21b.fit .qrow.tb .ql{align-self:flex-start}
+#s21b.fit .rw21 .cbig{width:170px}
+#s21b.fit .rw21{margin-top:6px}
+#s21b.fit .pinr{height:52px;width:40px}
+#s21b.fit .t21 td{padding:3px 16px}
+/* tables never overlap: each half of page 11 may only be as wide as its column; names break only before สองผู้สถาปนา */
+.awt2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.awt2 .tbl{width:100%;table-layout:auto}
+.rkn{display:inline}
+/* page 11: both halves use the same column widths so stacked tables line up */
+.awt2 .tbl th:nth-child(2),.awt2 .tbl td:nth-child(2){width:27%}
+.awt2 .tbl th:nth-child(3),.awt2 .tbl td:nth-child(3){width:29%}
+a.brand{color:inherit;text-decoration:none}
+/* โลโก้ Family Life เป็นสีแดงเสมอ ไม่เปลี่ยนตามธีม (Gang) */
+.mark{background:var(--logo-red,#d71920)}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+
+<a class="brand" href="../index.html" title="กลับหน้าแรกเว็บ Family Life" aria-label="กลับหน้าแรกเว็บ Family Life"><i class="mark" aria-hidden="true"></i><span>FAMILY LIFE</span></a>
+<button class="gear" id="gear" aria-label="ธีมสีเว็บไซต์" title="ธีมสีเว็บไซต์" aria-expanded="false" aria-controls="panel">
+  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+</button>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="panel" id="panel" aria-label="ธีมสีเว็บไซต์" hidden>
+  <div class="ph"><h3>ธีมสีเว็บไซต์</h3><button class="x" id="pclose" aria-label="ปิด">&times;</button></div>
+  <div class="pb">
+    <section><h4>ธีมสำเร็จรูป</h4><div class="chips" id="presets"></div></section>
+    <section><h4>สีหลัก 2 สี <small>กดเลือกช่องสีก่อน แล้วกดสีที่ต้องการ</small></h4><div class="slots" id="slotP"></div><p class="hint" id="hintP"></p><div class="row" id="rowP"></div></section>
+    <section><h4>สีรอง 3 สี <small>กดเลือกช่องสีก่อน แล้วกดสีที่ต้องการ</small></h4><div class="slots" id="slotS"></div><p class="hint" id="hintS"></p><div class="row" id="rowS"></div></section>
+    <section><h4>สีเน้น <small>ช่วยบรรยายและเน้นคำ</small></h4>
+      <label class="acc-row"><input type="color" id="cMark"><span>ไฮไลต์ประโยคสำคัญ</span></label>
+      <label class="acc-row"><input type="color" id="cGood"><span>ผลลัพธ์ / เงินที่ได้</span></label>
+      <label class="acc-row"><input type="color" id="cEmph"><span>คำและตัวเลขที่ต้องจำ</span></label>
+    </section>
+    <section><h4>พื้นหลัง</h4><div class="chips" id="bgs">
+      <button class="chip" data-bg="white">ขาว</button><button class="chip" data-bg="cream">ครีม</button></div></section>
+    <section class="foot">
+      <button class="chip" id="reset">กลับไปใช้ธีมของเว็บ</button>
+      <p class="tip">สีที่เลือกตรงนี้จะใช้เฉพาะในเครื่องนี้ ถ้าอยากให้ทุกคนเห็น ให้คัดลอกค่าด้านล่างไปใส่ในไฟล์ theme-config.js แทนบรรทัด defaultTheme</p>
+      <textarea id="code" readonly rows="3" aria-label="ค่าสีสำหรับแอดมิน"></textarea>
+      <button class="chip" id="copy">คัดลอกค่าสี</button> <span class="tip" id="copied"></span>
+    </section>
+  </div>
+</aside>
+
+<button class="fs" id="fs" aria-label="เต็มจอ" title="เต็มจอ">
+  <svg class="in" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+  <svg class="out" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+</button>
+<div class="count"><b id="cur">01</b> / <span id="tot">33</span></div>
+
+<main class="deck" id="deck">
+
+<!-- 1 -->
+<section class="slide s1 cmp" id="s1" aria-label="หน้าปก">
+  <i class="blob b1"></i><i class="blob b2"></i>
+  <img class="deco clay bob c1" src="img/moneybag.webp" alt="">
+  <img class="deco clay bob c2" src="img/globe.webp" alt="">
+  <div class="inner">
+    <i class="mark bigmark" aria-hidden="true"></i>
+    <div class="kicker a" style="--d:3">Amway · People Products Possibilities™</div>
+    <h1 class="a" style="--d:4">แผนธุรกิจ</h1>
+    <h2 class="a" style="--d:5">Amway Core Plan</h2>
+    <div class="rule" style="--w:140px"></div>
+    <div class="tag a" style="--d:7">A BIGGER YOU · A BRIGHTER TOMORROW</div>
+    <div class="pillars">
+      <div class="a" style="--d:8"><img class="clay" src="img/crowd.webp" alt=""><b>PEOPLE</b><span>Better Lives</span></div>
+      <div class="a" style="--d:9"><img class="clay" src="img/products.webp" alt=""><b>PRODUCTS</b><span>Better Health</span></div>
+      <div class="a" style="--d:10"><img class="clay" src="img/tljump.webp" alt=""><b>POSSIBILITIES</b><span>A Brighter Tomorrow</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide cmp" id="s2" aria-label="ผลตอบแทน 6,000 ล้านบาท">
+  <div class="inner">
+    <div class="title a">ครองแชมป์การจ่ายผลตอบแทนให้นักธุรกิจแอมเวย์ในปี พ.ศ. 2567</div>
+    <div class="bigrow a" style="--d:1">
+      <div>
+        <div class="lead">แอมเวย์จ่ายผลตอบแทนทะลุ</div>
+        <div class="big"><span class="num" data-to="6000">6,000</span><small>ล้านบาท</small><button class="inf" type="button" data-t="ผลตอบแทน 6,000 ล้านบาท" data-c="* ผลตอบแทนที่บริษัทจ่ายให้กับนักธุรกิจแอมเวย์ช่วงระหว่างเดือนมกราคม-ธันวาคม พ.ศ.2567" aria-label="หมายเหตุ: ผลตอบแทน 6,000 ล้านบาท">*</button></div>
+      </div>
+      <img class="clay bob bigico" src="img/moneybag.webp" alt="">
+    </div>
+    <div class="lead a" style="--d:2">จ่ายผลตอบแทนตอบโจทย์ทั้งรายได้และไลฟ์สไตล์ผ่าน 3 ส่วน</div>
+    <div class="three">
+      <div class="card a" style="--d:3"><img class="clay cico" src="img/coins.webp" alt=""><div class="n">01</div><h3>CorePlan</h3>
+        <p>อันดับหนึ่งเรื่องความยุติธรรม รายได้ไม่มีเพดานจำกัด</p>
+        <div class="kn"><button class="inf" type="button" data-t="รู้หรือไม่" data-c="แอมเวย์จ่ายรายได้ตรงเวลามากกว่า 37 ปี จ่ายภาษีถูกต้องมากกว่า 6,000 ล้านบาท**|** นับตั้งแต่เริ่มเปิดดำเนินการในประเทศไทย เดือนพฤษภาคม พ.ศ.2530" aria-label="คำอธิบายเพิ่ม: รู้หรือไม่">+</button><span>รู้หรือไม่</span></div></div>
+      <div class="card a" style="--d:4"><img class="clay cico" src="img/ic-cash.webp" alt=""><div class="n">02</div><h3>CorePlus+</h3>
+        <p>รายได้พิเศษส่งเสริมการเจริญเติบโตที่ต่อเนื่องและยั่งยืน</p>
+        <div class="kn"><button class="inf" type="button" data-t="รู้หรือไม่" data-c="ตั้งแต่ พ.ศ. 2562 ที่มีการเปิดตัวแผนคอร์พลัส แอมเวย์จ่ายเงินเพิ่มให้นักธุรกิจแล้วมากกว่า 4,800 ล้านบาท" aria-label="คำอธิบายเพิ่ม: รู้หรือไม่">+</button><span>รู้หรือไม่</span></div></div>
+      <div class="card a" style="--d:5"><img class="clay cico" src="img/globe.webp" alt=""><div class="n">03</div><h3>We Touch The World</h3>
+        <p>ไลฟ์สไตล์สุดเอ็กซ์คลูซีฟ พร้อมการดูแลระดับโลก</p>
+        <div class="kn"><button class="inf" type="button" data-t="รู้หรือไม่" data-c="แอมเวย์เดินทางท่องโลกกว้างไปแล้วมากกว่า 56 ประเทศ เป็นระยะทางกว่า 1.8 ล้านกิโลเมตร และมีนักธุรกิจแอมเวย์ร่วมเดินทางมากกว่า 65,000 คน" aria-label="คำอธิบายเพิ่ม: รู้หรือไม่">+</button><span>รู้หรือไม่</span></div></div>
+    </div>
+  </div>
+</section>
+<!-- 3 -->
+<section class="slide cmp" id="s3" aria-label="ศักยภาพของแผนธุรกิจ">
+  <div class="inner">
+    <div class="title a">ศักยภาพของแผนธุรกิจฯ <small>(The power of plan)</small></div>
+    <div class="stack3">
+      <div class="box a" style="--d:1">
+        <div class="head">โครงสร้างธุรกิจทั่วไป</div>
+        <div class="gen">
+          <div class="col a" style="--d:2"><div class="lab">ผู้ผลิต</div>
+            <div class="ico"><img src="img/ic-machine.webp" alt=""></div>
+            <div class="badge">40</div></div>
+          <div class="arr" style="--d:3"><svg viewBox="0 0 46 20"><path d="M4 10h36M32 3l8 7-8 7"/></svg></div>
+          <div class="col a" style="--d:4"><div class="lab">ค้าส่ง<button class="inf" type="button" data-t="ค้าส่ง" data-c="makro · Big C · Lotus&#x27;s" aria-label="คำอธิบายเพิ่ม: ค้าส่ง">+</button></div>
+            <div class="ico"><img src="img/ic-truck.webp" alt=""></div>
+            <div class="badge">30</div></div>
+          <div class="arr" style="--d:5"><svg viewBox="0 0 46 20"><path d="M4 10h36M32 3l8 7-8 7"/></svg></div>
+          <div class="col a" style="--d:6"><div class="lab">ค้าปลีก<button class="inf" type="button" data-t="ค้าปลีก" data-c="7-Eleven" aria-label="คำอธิบายเพิ่ม: ค้าปลีก">+</button></div>
+            <div class="ico"><img src="img/shop.webp" alt=""></div>
+            <div class="badge">30</div></div>
+          <div class="arr" style="--d:7"><svg viewBox="0 0 46 20"><path d="M4 10h36M32 3l8 7-8 7"/></svg></div>
+          <div class="col a" style="--d:8"><div class="lab">ผู้บริโภค</div>
+            <div class="ico end"><img src="img/ic-hr.webp" alt=""></div>
+            <div class="badge">100</div><div class="mil">(1 ล้านล้านบาท)<button class="inf" type="button" data-t="ที่มา" data-c="ที่มา ประชาชาติธุรกิจ ฉบับ 19 เมษายน 2566 12.59น." aria-label="คำอธิบายเพิ่ม: ที่มา">+</button></div></div>
+          <div class="brace a" style="--d:10"><svg viewBox="0 0 200 22" preserveAspectRatio="none"><path d="M2 2c0 8 6 10 20 10h66c8 0 12 2 12 9 0-7 4-9 12-9h66c14 0 20-2 20-10"/></svg><div class="b60">60</div></div>
+        </div>
+      </div>
+      <div class="box a" style="--d:12">
+        <div class="head">โครงสร้างธุรกิจ แอมเวย์</div>
+        <div class="amw">
+          <div class="col a" style="--d:13"><div class="lab">บริษัท แอมเวย์</div>
+            <div class="ico"><img src="img/tower.webp" alt=""></div>
+            <div class="badge">40</div></div>
+          <div class="arr" style="--d:14"><svg viewBox="0 0 46 20" preserveAspectRatio="none"><path d="M4 10h36M32 3l8 7-8 7"/></svg></div>
+          <div class="col a" style="--d:15"><div class="lab">ผู้บริโภค</div>
+            <div class="ico end"><img src="img/ic-hr.webp" alt=""></div>
+            <div class="badge">60</div></div>
+          <div class="checks">
+            <span class="a r" style="--d:17"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg>เปลี่ยนที่ซื้อสินค้า</span>
+            <span class="a r" style="--d:18"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg>เปลี่ยนสินค้าที่ซื้อ</span>
+            <span class="a r" style="--d:19"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg>เปลี่ยนเป็นโอกาส</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 4 -->
+<section class="slide cmp" id="s4" aria-label="แผนธุรกิจ 10 ขั้นตอน">
+  <div class="inner">
+    <div class="trow">
+      <div>
+        <div class="kicker a">Amway Core Plan</div>
+        <div class="title a" style="--d:1">แผนธุรกิจ <span class="acc">10</span> ขั้นตอน</div>
+      </div>
+      <img class="clay bob tico" src="img/coins.webp" alt="">
+    </div>
+    <div class="two">
+      <div>
+        <ol class="steps">
+          <li class="a" style="--d:2"><span class="num">1</span><div class="t">กำไร <b>10%</b> จากราคาขายปลีก</div></li>
+          <li class="a" style="--d:3"><span class="num">2</span><div class="t">ส่วนลด <b>3% - 21%</b> จากระดับ PV ที่ทำได้</div></li>
+        </ol>
+        <table class="tbl a" style="--d:3"><thead><tr><th>PV</th><th>% ส่วนลด</th><th>BV (3.23)</th></tr></thead><tbody><tr class="hl" style="--d:1"><td>150,000</td><td class="p">21%</td><td>484,500</td></tr><tr class="" style="--d:2"><td>90,000</td><td class="p">18%</td><td>290,700</td></tr><tr class="" style="--d:3"><td>55,000</td><td class="p">15%</td><td>177,650</td></tr><tr class="" style="--d:4"><td>30,000</td><td class="p">12%</td><td>96,900</td></tr><tr class="" style="--d:5"><td>15,000</td><td class="p">9%</td><td>48,450</td></tr><tr class="" style="--d:6"><td>5,000</td><td class="p">6%</td><td>16,150</td></tr><tr class="" style="--d:7"><td>2,500</td><td class="p">3%</td><td>8,075</td></tr></tbody></table>
+      </div>
+      <ol class="steps" start="3">
+        <li class="a r" style="--d:4"><span class="num">3</span><div class="t">เงิน <b>2%</b> ระดับทับทิม<button class="inf" type="button" data-t="ขั้นที่ 3 เงิน 2% ระดับทับทิม" data-c="จากการสร้างกลุ่ม 300,000 PV/เดือน" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 3 เงิน 2% ระดับทับทิม">+</button></div></li>
+        <li class="a r" style="--d:5"><span class="num">4</span><div class="t">เงินส่วนลดพิเศษผู้นำ <b>6%</b><button class="inf" type="button" data-t="ขั้นที่ 4 เงินส่วนลดพิเศษผู้นำ 6%" data-c="จากการสร้างกลุ่ม 21% (150,000 PV/เดือน)" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 4 เงินส่วนลดพิเศษผู้นำ 6%">+</button></div></li>
+        <li class="a r" style="--d:6"><span class="num">5</span><div class="t">เงิน <b>1%</b> ไข่มุก<button class="inf" type="button" data-t="ขั้นที่ 5 เงิน 1% ไข่มุก" data-c="สร้างกลุ่ม 21% ได้ 3 สายงาน ในเดือนเดียวกัน" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 5 เงิน 1% ไข่มุก">+</button></div></li>
+        <li class="a r" style="--d:7"><span class="num">6</span><div class="t">เงิน <b>0.25%</b> ระดับมรกต (3PT)<button class="inf" type="button" data-t="ขั้นที่ 6 เงิน 0.25% ระดับมรกต (3PT)" data-c="เป็นเงินรายปี เฉลี่ยรายได้ 150,000-300,000/เดือน" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 6 เงิน 0.25% ระดับมรกต (3PT)">+</button></div></li>
+        <li class="a r" style="--d:8"><span class="num">7</span><div class="t">เงิน <b>0.25%</b> ระดับเพชร (6PT)<button class="inf" type="button" data-t="ขั้นที่ 7 เงิน 0.25% ระดับเพชร (6PT)" data-c="เป็นเงินรายปี เฉลี่ยรายได้ 3-5 แสน/เดือน" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 7 เงิน 0.25% ระดับเพชร (6PT)">+</button></div></li>
+        <li class="a r" style="--d:9"><span class="num">8</span><div class="t">เงิน <b>0.25%</b> ระดับเพชรบริหาร (7PT)<button class="inf" type="button" data-t="ขั้นที่ 8 เงิน 0.25% ระดับเพชรบริหาร (7PT)" data-c="เป็นเงินรายปี" aria-label="คำอธิบายเพิ่ม: ขั้นที่ 8 เงิน 0.25% ระดับเพชรบริหาร (7PT)">+</button></div></li>
+        <li class="a r" style="--d:10"><span class="num">9</span><div class="t">เงินรางวัลการดำรงคุณสมบัติครั้งแรก</div></li>
+        <li class="a r" style="--d:11"><span class="num">10</span><div class="t">เงินรางวัลประจำปีสองผู้สถาปนา (FAA)</div></li>
+        </ol>
+    </div>
+  </div>
+</section>
+<!-- 5 -->
+<section class="slide cmp" id="s5" aria-label="การเป็นนักธุรกิจแอมเวย์ระดับแพลตินัม">
+  <div class="inner">
+    <div class="split">
+      <div class="colL">
+        <div class="title a">การเป็นนักธุรกิจแอมเวย์ระดับแพลตินัม</div>
+        <div class="tier a r" style="--d:2"><img class="pinimg short" src="img/pin-silver.webp" alt="เข็มเงิน">
+          <div class="tt"><div>ถ้าคุณทำ PV = <b class="pv">150,000</b> ต่อเดือน ได้ <b class="pv">1 ครั้ง</b></div><div>คุณจะได้เป็นระดับ<b class="lvl">เข็มเงิน</b></div><div class="times" aria-hidden="true"><i style="--k:0"></i></div></div></div>
+        <div class="tier a r" style="--d:4"><img class="pinimg short" src="img/pin-gold.webp" alt="เข็มทอง">
+          <div class="tt"><div>ถ้าคุณทำ PV = <b class="pv">150,000</b> ต่อเดือน ได้ <b class="pv">3 ครั้ง</b></div><div>คุณจะได้เป็นระดับ<b class="lvl">เข็มทอง</b></div><div class="times" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i></div></div></div>
+        <div class="tier a r" style="--d:6"><img class="pinimg" src="img/pin-platinum.webp" alt="แพลตินัม">
+          <div class="tt"><div>ถ้าคุณทำ PV = <b class="pv">150,000</b> ต่อเดือน ได้ <b class="pv">6 ครั้ง</b></div><div>คุณจะได้เป็นระดับ<b class="lvl">แพลตินัม</b></div><div class="times" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i></div></div></div>
+        <div class="perk a r" style="--d:8"><img class="clay bob" src="img/globe.webp" alt=""><div>เมื่อคุณเป็นแพลตินัม คุณจะได้สิทธิ์<b>ท่องเที่ยวต่างประเทศฟรี</b>ทั้งสามีและภรรยา ถ้าคุณทำคะแนนท่องเที่ยวถึงเกณฑ์</div></div>
+        <div class="more a" style="--d:9">เทียบกับคนทำงานประจำ<button class="inf" type="button" data-t="ลองคิดเปรียบเทียบ" data-c="ลองคิดเปรียบเทียบกับชีวิตคนทำงานประจำ ต้องเล่าเรียนต่อเนื่องเป็นเวลากว่า 18 ปี จบมหาวิทยาลัยมา ทำงานได้เงินเดือน 15,000 บาท แต่ถ้าเรียนวิชาแอมเวย์จนเข้าใจและทำเป็น ไม่จำเป็นต้องเรียนนานเป็นปีก็สามารถมีรายได้กว่า 60,000 บาทต่อเดือนอย่างต่อเนื่อง ควรจัดเวลาไปดูบรรยากาศการเรียนที่ Center สักครั้ง จะได้พบผู้สำเร็จมากมาย โดยเฉพาะอาจารย์ FCA (Founders Crown Ambassador มงกุฎทูตสองผู้สถาปนา)" aria-label="คำอธิบายเพิ่ม: ลองคิดเปรียบเทียบ">+</button></div>
+      </div>
+      <div class="box a" style="--d:3">
+        <div class="head">แผนธุรกิจ</div>
+        <svg class="flow" viewBox="0 0 440 280" role="img" aria-label="Amway ส่งต่อถึงผู้แนะนำ ผู้แนะนำตัดขาดจากคุณ คุณแนะนำ ก ข ค ง จ">
+          <defs><marker id="ah5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahp"/></marker></defs>
+          <g class="nd" style="--d:4"><rect class="amw-r" x="18" y="22" width="120" height="46" rx="8"/><text class="tB" x="78" y="53">Amway</text></g>
+          <line pathLength="100" class="ln" x1="78" y1="70" x2="78" y2="112" marker-end="url(#ah5)" style="--d:5"/>
+          <g class="nd" style="--d:6"><ellipse class="ref" cx="78" cy="150" rx="66" ry="30"/><text class="tB" x="78" y="157">ผู้แนะนำ</text></g>
+          <line pathLength="100" class="ln" x1="146" y1="150" x2="238" y2="150" marker-end="url(#ah5)" style="--d:7"/>
+          <g class="cut" style="--d:8"><line x1="182" y1="136" x2="182" y2="164"/><line x1="192" y1="136" x2="192" y2="164"/></g>
+          <g class="nd" style="--d:9"><ellipse class="you" cx="272" cy="150" rx="40" ry="30"/><text class="tY" x="272" y="157">คุณ</text></g>
+          <line pathLength="100" class="ln" x1="312" y1="150" x2="392" y2="56" style="--d:10"/><line pathLength="100" class="ln" x1="312" y1="150" x2="392" y2="98" style="--d:11"/><line pathLength="100" class="ln" x1="312" y1="150" x2="392" y2="140" style="--d:12"/><line pathLength="100" class="ln" x1="312" y1="150" x2="392" y2="182" style="--d:13"/><line pathLength="100" class="ln" x1="312" y1="150" x2="392" y2="224" style="--d:14"/><g class="nd" style="--d:11"><circle cx="408" cy="56" r="18"/><text x="408" y="62">ก</text></g><g class="nd" style="--d:12"><circle cx="408" cy="98" r="18"/><text x="408" y="104">ข</text></g><g class="nd" style="--d:13"><circle cx="408" cy="140" r="18"/><text x="408" y="146">ค</text></g><g class="nd" style="--d:14"><circle cx="408" cy="182" r="18"/><text x="408" y="188">ง</text></g><g class="nd" style="--d:15"><circle cx="408" cy="224" r="18"/><text x="408" y="230">จ</text></g>
+          <g class="nd" style="--d:16"><rect class="pvb" x="262" y="4" width="122" height="34" rx="8"/><text class="tP" x="323" y="28">150,000 PV</text></g>
+        </svg>
+        <div class="bar y a" style="--d:17">ธุรกิจแอมเวย์ไม่ใช่ระบบธุรกิจลูกโซ่ สามารถตัดขาดจากกันได้<button class="inf" type="button" data-t="ตัดขาดจากผู้แนะนำได้" data-c="เมื่อคุณเป็นแพลตินัมแล้ว ทั้งคุณและองค์กรของคุณจะตัดขาดจากผู้แนะนำและขึ้นตรงกับบริษัทแอมเวย์เลย ธุรกิจนี้ไม่ใช่ลูกโซ่ ตัดขาดจากกันได้เมื่อคุณได้รับการดูแลจนเก่งแล้ว แต่สายสัมพันธ์ยังดีต่อกันเหมือนเดิม" aria-label="คำอธิบายเพิ่ม: ตัดขาดจากผู้แนะนำได้">+</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 6 -->
+<section class="slide slow cmp" id="s6" aria-label="ตัวอย่างการคิดส่วนลด">
+  <div class="inner">
+    <div class="title a">2. ส่วนลด 3%-21% จากระดับ PV ที่ทำได้</div>
+    <div class="ex">
+      <div>
+        <div class="spoke">
+          <svg class="lines" viewBox="0 0 100 100"><line x1="50" y1="50" x2="50" y2="12" style="--d:1"/><line x1="50" y1="50" x2="74.4" y2="20.9" style="--d:2"/><line x1="50" y1="50" x2="87.4" y2="43.4" style="--d:3"/><line x1="50" y1="50" x2="82.9" y2="69" style="--d:4"/><line x1="50" y1="50" x2="63" y2="85.7" style="--d:5"/><line x1="50" y1="50" x2="37" y2="85.7" style="--d:6"/><line x1="50" y1="50" x2="17.1" y2="69" style="--d:7"/><line x1="50" y1="50" x2="12.6" y2="43.4" style="--d:8"/><line x1="50" y1="50" x2="25.6" y2="20.9" style="--d:9"/></svg>
+
+          <div class="c">คุณ</div>
+          <div class="p" style="--d:1;--x:50%;--y:12%">1</div><div class="p" style="--d:2;--x:74.4%;--y:20.9%">2</div><div class="p" style="--d:3;--x:87.4%;--y:43.4%">3</div><div class="p" style="--d:4;--x:82.9%;--y:69%">4</div><div class="p" style="--d:5;--x:63%;--y:85.7%">5</div><div class="p" style="--d:6;--x:37%;--y:85.7%">6</div><div class="p" style="--d:7;--x:17.1%;--y:69%">7</div><div class="p" style="--d:8;--x:12.6%;--y:43.4%">8</div><div class="p" style="--d:9;--x:25.6%;--y:20.9%">9</div>
+
+        </div>
+        <table class="tbl a" style="--d:1"><thead><tr><th>PV</th><th>% ส่วนลด</th><th>BV (3.23)</th></tr></thead><tbody><tr class="mark150" style="--d:1"><td>150,000</td><td class="p">21%</td><td>484,500</td></tr><tr class="" style="--d:2"><td>90,000</td><td class="p">18%</td><td>290,700</td></tr><tr class="" style="--d:3"><td>55,000</td><td class="p">15%</td><td>177,650</td></tr><tr class="" style="--d:4"><td>30,000</td><td class="p">12%</td><td>96,900</td></tr><tr class="mark15" style="--d:5"><td>15,000</td><td class="p">9%</td><td>48,450</td></tr><tr class="" style="--d:6"><td>5,000</td><td class="p">6%</td><td>16,150</td></tr><tr class="" style="--d:7"><td>2,500</td><td class="p">3%</td><td>8,075</td></tr></tbody></table>
+      </div>
+      <div class="story sup">
+        <img class="clay bico bob" src="img/ic-bulb.webp" alt="">
+        <p class="a r" style="--d:2"><span class="pill">สมมติ</span>ถ้าคุณขยายกลุ่มผู้ใช้สินค้าได้ 9 คน ซึ่งเริ่มต้นจากคุณ 1 คน รวมเป็น 10 คน ถ้าทุกคนในทีมมี PV คนละ 15,000 ดังนั้นคุณมีความสำเร็จที่ <span class="em">15,000 PV × 10 คน</span> = <span class="mk">150,000 PV = 21%</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6b -->
+<section class="slide slow cmp" id="s6b" aria-label="ตัวอย่างการคิดส่วนลด (ต่อ)">
+  <div class="inner">
+    <div class="title a">2. ส่วนลด 3%-21% จากระดับ PV ที่ทำได้ <span class="contd">(ต่อ)</span></div>
+    <div class="duo d6">
+      <div class="story blk a" style="--d:1"><img class="clay bico bob" src="img/crowd.webp" alt="">
+        <div class="a r" style="--d:2">
+          <div class="sh">เงินส่วนลดของทีมงาน<button class="inf" type="button" data-t="เงินส่วนลดของทีมงาน" data-c="จากตัวอย่างนี้มาทำความเข้าใจกันต่อไปว่าระหว่างคุณกับทีมงาน ใครจะได้รับเงินส่วนลดเท่าไร ขอเริ่มอธิบายเงินส่วนลดของทีมงานให้คุณเข้าใจก่อน ดังนี้|เงินส่วนลดของทีมงาน ที่มีอยู่ 9 คน บริษัททำหน้าที่โอนเงินให้ทุกคนดังนี้" aria-label="คำอธิบายเพิ่ม: เงินส่วนลดของทีมงาน">+</button></div>
+          <div class="em">ทีมงานแต่ละคน มี PV = 15,000 ซึ่งตรงกับตาราง PV = 9%</div>
+        </div>
+        <div class="bar t a z" style="--d:4">มี BV = 48,450 x 9% = 4,360.5 บาท</div>
+        <p class="a r" style="--d:5">บริษัทโอนเงินให้ทีมงานคนละ <b>4,360.5 x 9 คน = 39,244.5 บาท</b></p>
+      </div>
+      <div class="story blk a" style="--d:6"><img class="clay bico bob" src="img/tl3.webp" alt="">
+        <div class="a r" style="--d:7">
+          <div class="sh">เงินส่วนลดของคุณ</div>
+          <div class="em">คุณมี PV รวมทั้งหมด 150,000 PV = 21%</div>
+        </div>
+        <div class="bar y a z" style="--d:9">BV รวม (ดูตาราง BV) = 484,500 × 21% = 101,745 บาท<button class="inf" type="button" data-t="BV รวม 101,745 บาท" data-c="ซึ่งเป็นยอดเงินส่วนลดของทั้งกลุ่มก่อนแบ่งจ่ายให้ทีมงาน แต่บริษัทช่วยคิดเงิน และหักเงินส่วนของทีมงานออกไป และได้โอนเข้าบัญชีของทุกคนแล้ว = 39,244.5 บาท" aria-label="คำอธิบายเพิ่ม: BV รวม 101,745 บาท">+</button></div>
+      </div>
+    </div>
+    <div class="result a z" style="--d:11">
+          <img class="clay rico bob" src="img/moneybag.webp" alt="">
+          <div class="lbl">ดังนั้น คุณจะมีเงินส่วนลดรายเดือน เหลือดังนี้</div>
+          <div class="val">101,745 - 39,244.5 = <b><span class="num" data-to="62500.5" data-dec="1">62,500.5</span> บาท</b></div>
+        </div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="slide cmp" id="s7" aria-label="เงินส่วนลดพิเศษผู้นำ 6%">
+  <div class="inner">
+    <div>
+      <div class="kicker a">แผนธุรกิจ</div>
+      <div class="title a" style="--d:1">4. เงินส่วนลดพิเศษ ผู้นำ <span class="acc">6%</span> จากการสร้างสายงาน 21%</div>
+    </div>
+    <div class="split s7g">
+      <div class="box a" style="--d:2">
+        <div class="head">ตัวอย่าง การช่วย 3 สายงาน</div>
+        <div class="leg">
+          <div class="you3 a" style="--d:3">คุณ</div>
+          <div class="rows">
+            <div class="lrow a r" style="--d:4"><span class="ltr">ข</span><div class="calc"><span>PV 150,000</span><span>BV 484,500 × 6% =</span></div><div class="chip"><span class="num" data-to="29070">29,070</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ข" data-c="เมื่อ ก เก่งแล้ว ก จะไปช่วยสอนให้การดูแลสนับสนุนญาติและเพื่อนของ ก บ้าง ตัวคุณเองจะมีเวลาเหลือ คุณสามารถแบ่งเวลาให้กับ ข และ ช่วยเหลือให้ ข เข้าใจวิธีการสร้างธุรกิจ ในที่สุดเมื่อ ข ทำได้ 21% คุณจะได้เงิน 6% อีก = 29,070 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ข">+</button></div>
+            <div class="lrow a r" style="--d:6"><span class="ltr">ก</span><div class="calc"><span>PV 150,000</span><span>BV 484,500 × 6% =</span></div><div class="chip"><span class="num" data-to="29070">29,070</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ก" data-c="จากภาพนี้อธิบายได้ว่า เมื่อคุณได้ช่วย ก จนเก่ง เข้าใจวิธีการทำธุรกิจแล้ว ก ทำได้ 150,000 PV บริษัทตอบแทนคุณด้วยการโอนเงินให้คุณดังนี้ 6% × 484,500 BV เป็นเงิน 29,070 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ก">+</button></div>
+            <div class="lrow a r" style="--d:8"><span class="ltr">ค</span><div class="calc"><span>ถ้า BV 500,000 × 6% =</span></div><div class="chip"><span class="num" data-to="30000">30,000</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ค" data-c="การได้เงิน 6% จะได้มากขึ้น ตามการช่วยเหลือที่คุณมีต่อทีมงาน ยกตัวอย่างคุณช่วยเหลือ ให้ ค เป็น 21% และมี ธุรกิจเติบโตเป็น 500,000 BV × 6% = 30,000 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ค">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="colR">
+        <div class="hl6 a r" style="--d:10"><img class="clay bob" src="img/clock.webp" alt=""><div><span class="mk">เงิน 6% รายเดือน เป็นเงิน 29,070 บาท ต่อการสร้างผู้นำ 1 สายงาน</span><button class="inf" type="button" data-t="ธุรกิจยิ่งโต คุณยิ่งมีเวลา" data-c="ธุรกิจยิ่งโต คุณยิ่งมีเวลา เหมือนสอนคนขับรถให้เป็น เมื่อสอนเป็นแล้ว ผู้สอนก็ว่างงาน ในแอมเวย์เช่นกัน คุณจะได้ค่าสอนตลอดชีวิต คือ เงิน 6% รายเดือน เป็นเงิน 29,070 บาท ต่อการสร้างผู้นำ 1 สายงาน ถ้าคุณยังไม่เบื่อที่จะสอนคนใหม่ คุณมีสิทธิ์ได้รับ 6% ในการสอนสายงานใหม่อีกเรื่อยๆ เป็นรายได้แบบ Passive Income แม้หยุดทำ ยังมีรายได้ต่อเนื่อง ที่สำคัญถ้าคุณจากโลกนี้ไปแล้ว เงิน 6% ยังคงส่งมาตลอดชีพสามารถโอนไปทายาทเป็นผู้รับมรดกได้" aria-label="คำอธิบายเพิ่ม: ธุรกิจยิ่งโต คุณยิ่งมีเวลา">+</button></div></div>
+        <div class="result sum a z" style="--d:12"><img class="clay rico bob" src="img/ic-cash.webp" alt="">
+          <div class="pill2">สรุป</div>
+          <div class="st">เพียงคุณพัฒนาผู้นำ ช่วยเหลือทีมงาน เพียง 3 คน ที่มองเห็นโอกาสทางธุรกิจ แล้วหาวิธีการช่วยให้เขาทำธุรกิจให้สำเร็จ คุณก็มีรายได้ 6% จากการสร้าง 3 สายงาน ก็<b>มากกว่า 80,000 บาท ต่อเดือน</b>แล้ว ถ้าคุณได้ช่วยให้ธุรกิจขององค์กรยิ่งเติบโตขึ้น เงิน 6% ที่บริษัทจ่ายให้คุณก็ยิ่งสูงขึ้นเช่นกัน</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 8 -->
+<section class="slide cmp" id="s8" aria-label="รายได้ตามระดับความสำเร็จ">
+  <div class="inner">
+    <div class="title t2 a">การประสบความสำเร็จและมีรายได้ในระดับที่สูงขึ้น ไม่ขึ้นกับยอดธุรกิจ แต่ขึ้นกับ<span class="acc">การสนับสนุนผู้อื่นให้ประสบความสำเร็จมากขึ้น</span></div>
+    <div class="split s8a">
+      <div class="colL">
+        <table class="tbl lvt a" style="--d:1"><thead><tr><th>จำนวนสายงานแพลตินัม</th><th>ระดับความสำเร็จ</th><th>รายได้ (บาท)</th></tr></thead><tbody><tr style="--d:1"><td>2 PT+ 55,000 PV</td><td class="lv"><img class="pins" src="img/pin-sapphire.webp" alt="">ไพลิน</td><td><b>80,000 - 120,000</b> / เดือน</td></tr><tr style="--d:2"><td>3 PT</td><td class="lv"><img class="pins" src="img/pin-emerald.webp" alt="">มรกต</td><td><b>150,000 - 300,000</b> / เดือน</td></tr><tr style="--d:3"><td>6 PT</td><td class="lv"><img class="pins" src="img/pin-diamond.webp" alt="">เพชร</td><td><b>300,000 - 500,000</b> / เดือน</td></tr></tbody></table>
+      </div>
+      <div class="colR">
+        <div class="box exb a" style="--d:3">
+          <div class="head">ตัวอย่างเช่น</div>
+          <img class="clay bob cico2" src="img/tljump.webp" alt="">
+          <p class="a r" style="--d:6">ถ้าคุณช่วยทีมงาน 3 คน ให้เป็น แพลตินัม ตัวคุณจะได้เป็นมรกต และมีรายได้ประมาณ <span class="em">250,000 บาทต่อเดือน</span></p>
+          <p class="a r" style="--d:8">ถ้าสะสมแพลตินัมต่อไป อีกรวมเป็น <span class="em">6 สายงาน</span> คุณจะได้เป็น<span class="em">ระดับเพชร</span> รายได้สูงขึ้นกว่า <span class="mk">400,000 บาทต่อเดือน</span><button class="inf" type="button" data-t="สิทธิ์ของระดับเพชร" data-c="เวลาท่องเที่ยวได้สิทธิ์นั่งเครื่องบินระดับนักธุรกิจ (Business Class) และได้รับการประกาศเกียรติคุณลงรูปหน้าปกของนิตยสารอะชีฟรายเดือนของแอมเวย์" aria-label="คำอธิบายเพิ่ม: สิทธิ์ของระดับเพชร">+</button></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 8b -->
+<section class="slide cmp" id="s8b" aria-label="เกียรติรางวัลระดับโลก">
+  <div class="inner">
+    <div class="split s8b">
+      <div class="colL lcol">
+        <img class="clay bob gico a z" style="--d:1" src="img/globe.webp" alt="">
+        <div class="lead a" style="--d:2">การช่วยเหลือคนใหม่และพัฒนาให้เป็นผู้นำทั้งแนวกว้างและลึก จะทำให้คุณก้าวหน้าเป็นระดับที่<span class="em">สูงกว่าเพชร</span> คุณจะได้เป็นผู้นำระดับโลกจนถึง<span class="em">สภาสองผู้สถาปนา</span> ต่อไป</div>
+      </div>
+      <div class="colR">
+        <div class="box wbox a" style="--d:3">
+          <div class="head">ตารางคุณสมบัติเกียรติรางวัลระดับโลก</div>
+          <img class="clay bob cico2" src="img/city.webp" alt="">
+          <table class="tbl wt"><thead><tr><th>ระดับเกียรติรางวัล</th><th>สายงาน FP</th><th>คะแนนคุณสมบัติ</th></tr></thead><tbody><tr class="grp g1" style="--d:1"><td colspan="3">สภาสองผู้สถาปนา<button class="inf" type="button" data-t="สภาสองผู้สถาปนา" data-c="สูงสุด 12 คะแนนคุณสมบัติต่อสายงาน" aria-label="คำอธิบายเพิ่ม: สภาสองผู้สถาปนา">+</button></td></tr><tr class="g1" style="--d:2"><td><span class="rkc"><img class="pins pinr pin-f-crown-amb" src="img/pin-f-crown-amb.webp" alt=""><span class="rkn"><span class="nw">มงกุฎทูต</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>14+</td><td>100</td></tr><tr class="g1" style="--d:3"><td><span class="rkc"><img class="pins pinr pin-crown-amb" src="img/pin-crown-amb.webp" alt=""><span class="rkn"><span class="nw">มงกุฎทูต</span></span></span></td><td>14+</td><td>88</td></tr><tr class="g1" style="--d:3"><td><span class="rkc"><img class="pins pinr pin-f-crown" src="img/pin-f-crown.webp" alt=""><span class="rkn"><span class="nw">มงกุฎ</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>12+</td><td>76</td></tr><tr class="g1" style="--d:5"><td><span class="rkc"><img class="pins pinr pin-crown" src="img/pin-crown.webp" alt=""><span class="rkn"><span class="nw">มงกุฎ</span></span></span></td><td>12+</td><td>64</td></tr><tr class="grp g2" style="--d:6"><td colspan="3">ผู้นำของผู้นำ<button class="inf" type="button" data-t="ผู้นำของผู้นำ" data-c="สูงสุด 9 คะแนนคุณสมบัติต่อสายงาน" aria-label="คำอธิบายเพิ่ม: ผู้นำของผู้นำ">+</button></td></tr><tr class="g2" style="--d:7"><td><span class="rkc"><img class="pins pinr pin-f-triple-diamond" src="img/pin-f-triple-diamond.webp" alt=""><span class="rkn"><span class="nw">ตรีเพชร</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>10+</td><td>52</td></tr><tr class="g2" style="--d:8"><td><span class="rkc"><img class="pins pinr pin-triple-diamond" src="img/pin-triple-diamond.webp" alt=""><span class="rkn"><span class="nw">ตรีเพชร</span></span></span></td><td>10+</td><td>43</td></tr><tr class="g2" style="--d:9"><td><span class="rkc"><img class="pins pinr pin-f-double-diamond" src="img/pin-f-double-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรคู่</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>8+</td><td>34</td></tr><tr class="g2" style="--d:10"><td><span class="rkc"><img class="pins pinr pin-double-diamond" src="img/pin-double-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรคู่</span></span></span></td><td>8+</td><td>25</td></tr><tr class="grp g3" style="--d:11"><td colspan="3">ผู้นำระดับโลก<button class="inf" type="button" data-t="ผู้นำระดับโลก" data-c="สูงสุด 6 คะแนนคุณสมบัติต่อสายงาน" aria-label="คำอธิบายเพิ่ม: ผู้นำระดับโลก">+</button></td></tr><tr class="g3" style="--d:12"><td><span class="rkc"><img class="pins pinr pin-f-exec-diamond" src="img/pin-f-exec-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรบริหาร</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>6+</td><td>16</td></tr><tr class="g3" style="--d:13"><td><span class="rkc"><img class="pins pinr pin-exec-diamond" src="img/pin-exec-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรบริหาร</span></span></span></td><td>6+</td><td>10</td></tr></tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 9 -->
+<section class="slide cmp" id="s9" aria-label="รางวัลการดำรงคุณสมบัติครั้งแรก">
+  <div class="inner">
+    <div class="solo s9a">
+        <div class="title t2 a">รางวัลการดำรงคุณสมบัติครั้งแรก (ใหม่) <small>Two-Time Cash Award</small><button class="inf" type="button" data-t="Two-Time Cash Award" data-c="ดำรงคุณสมบัติด้วยวิธีใหม่ รางวัลดังกล่าวจะจ่ายตามตารางใหม่ (Two-Time Cash Award)" aria-label="คำอธิบายเพิ่ม: Two-Time Cash Award">+</button></div>
+        <div class="awt2"><table class="tbl awt a" style="--d:1"><thead><tr><th>ระดับขั้นความสำเร็จ</th><th>Cash Award<br>ปีแรก (บาท)<button class="inf" type="button" data-t="Cash Award" data-c="หากดำรงคุณสมบัติที่สูงขึ้น จะได้รับเงินรางวัลจำนวนแรก (Cash Award)" aria-label="คำอธิบายเพิ่ม: Cash Award">+</button></th><th>Requalification Incentive<br>ปีถัดไป (บาท)<button class="inf" type="button" data-t="Requalification Incentive" data-c="หากสามารถดำรงคุณสมบัติซ้ำในปีถัดไป จะได้รับเงินรางวัลอีกจำนวน (Requalification Incentive)" aria-label="คำอธิบายเพิ่ม: Requalification Incentive">+</button></th></tr></thead><tbody><tr style="--d:1"><td><span class="rkc"><img class="pins pinr pin-exec-diamond" src="img/pin-exec-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรบริหาร</span></span></span></td><td>840,000</td><td>280,000</td></tr><tr style="--d:2"><td><span class="rkc"><img class="pins pinr pin-f-exec-diamond" src="img/pin-f-exec-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรบริหาร</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>960,000</td><td>320,000</td></tr><tr style="--d:3"><td><span class="rkc"><img class="pins pinr pin-double-diamond" src="img/pin-double-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรคู่</span></span></span></td><td>1,200,000</td><td>396,000</td></tr><tr style="--d:4"><td><span class="rkc"><img class="pins pinr pin-f-double-diamond" src="img/pin-f-double-diamond.webp" alt=""><span class="rkn"><span class="nw">เพชรคู่</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>1,680,000</td><td>554,000</td></tr><tr style="--d:5"><td><span class="rkc"><img class="pins pinr pin-triple-diamond" src="img/pin-triple-diamond.webp" alt=""><span class="rkn"><span class="nw">ตรีเพชร</span></span></span></td><td>2,160,000</td><td>713,000</td></tr></tbody></table><table class="tbl awt a" style="--d:2"><thead><tr><th>ระดับขั้นความสำเร็จ</th><th>Cash Award<br>ปีแรก (บาท)</th><th>Requalification Incentive<br>ปีถัดไป (บาท)</th></tr></thead><tbody><tr style="--d:6"><td><span class="rkc"><img class="pins pinr pin-f-triple-diamond" src="img/pin-f-triple-diamond.webp" alt=""><span class="rkn"><span class="nw">ตรีเพชร</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>2,880,000</td><td>950,000</td></tr><tr style="--d:7"><td><span class="rkc"><img class="pins pinr pin-crown" src="img/pin-crown.webp" alt=""><span class="rkn"><span class="nw">มงกุฎ</span></span></span></td><td>3,840,000</td><td>1,267,000</td></tr><tr style="--d:8"><td><span class="rkc"><img class="pins pinr pin-f-crown" src="img/pin-f-crown.webp" alt=""><span class="rkn"><span class="nw">มงกุฎ</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>4,800,000</td><td>1,584,000</td></tr><tr style="--d:9"><td><span class="rkc"><img class="pins pinr pin-crown-amb" src="img/pin-crown-amb.webp" alt=""><span class="rkn"><span class="nw">มงกุฎทูต</span></span></span></td><td>5,760,000</td><td>1,901,000</td></tr><tr style="--d:10"><td><span class="rkc"><img class="pins pinr pin-f-crown-amb" src="img/pin-f-crown-amb.webp" alt=""><span class="rkn"><span class="nw">มงกุฎทูต</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td>6,720,000</td><td>2,218,000</td></tr></tbody></table></div>
+        <div class="result tot a z" style="--d:12"><img class="clay rico bob" src="img/moneybag.webp" alt="">
+          <div class="lbl">รวมเงินรางวัลดำรงคุณสมบัติครั้งแรก มีมูลค่าสูงถึง</div>
+          <div class="val"><b><span class="num" data-to="41023000">41,023,000</span> บาท</b></div>
+        </div>
+      </div>
+  </div>
+</section>
+<!-- 9b -->
+<section class="slide cmp" id="s9b" aria-label="ธุรกิจแอมเวย์เป็นมรดก">
+  <div class="inner">
+    <div class="solo s9b">
+      <div class="box hbox a" style="--d:2">
+        <div class="head">ธุรกิจแอมเวย์เป็นมรดกโอนให้ทายาทได้จริง</div>
+        <img class="clay bob cico2" src="img/house.webp" alt="">
+        <div class="chart">
+          <div class="lab">ลักษณะงานทั่วไป</div>
+          <svg viewBox="0 0 420 156" role="img" aria-label="งานทั่วไป รายได้ขึ้นถึง 60 แล้วเริ่มใหม่ทุกรุ่น พ่อแม่ ลูก หลาน">
+            <defs><marker id="ah9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="ahp"/></marker></defs>
+            <line class="ax" x1="64" y1="16" x2="64" y2="140"/><line class="ax" x1="64" y1="140" x2="350" y2="140"/><text class="tx" x="58" y="22" text-anchor="end">รายได้</text><text class="tx" x="58" y="146" text-anchor="end">อายุ 20</text><text class="tx" x="356" y="146" text-anchor="start">เวลา (ปี)</text><line pathLength="100" class="ln up" x1="64" y1="140" x2="140" y2="40" style="--d:3" /><line pathLength="100" class="ln dot" x1="140" y1="40" x2="140" y2="140" style="--d:4" /><text class="tl fd" style="--d:4" transform="translate(92.0 84) rotate(-52)">พ่อ แม่</text><text class="t60 fd" style="--d:4" x="140" y="30">60</text><line pathLength="100" class="ln up" x1="140" y1="140" x2="216" y2="40" style="--d:5" /><line pathLength="100" class="ln dot" x1="216" y1="40" x2="216" y2="140" style="--d:6" /><text class="tl fd" style="--d:6" transform="translate(168.0 84) rotate(-52)">ลูก</text><text class="t60 fd" style="--d:6" x="216" y="30">60</text><line pathLength="100" class="ln up" x1="216" y1="140" x2="292" y2="40" style="--d:7" marker-end="url(#ah9)"/><text class="tl fd" style="--d:8" transform="translate(244.0 84) rotate(-52)">หลาน</text><text class="t60 fd" style="--d:8" x="292" y="30">60</text>
+          </svg>
+        </div>
+        <div class="chart">
+          <div class="lab b">ลักษณะงานแอมเวย์</div>
+          <svg viewBox="0 0 420 156" role="img" aria-label="งานแอมเวย์ รายได้ต่อเนื่องจากพ่อแม่ เพชร ลูก เพชรคู่ หลาน ถึงมงกุฎทูต"><line class="ax" x1="64" y1="16" x2="64" y2="140"/><line class="ax" x1="64" y1="140" x2="350" y2="140"/><text class="tx" x="58" y="22" text-anchor="end">รายได้</text><text class="tx" x="58" y="146" text-anchor="end">อายุ 20</text><text class="tx" x="356" y="146" text-anchor="start">เวลา (ปี)</text><line pathLength="100" class="ln up" x1="64" y1="140" x2="340" y2="40" style="--d:3" marker-end="url(#ah9)"/><circle class="pt fd" style="--d:4" cx="120" cy="120" r="5"/><text class="tl te fd" style="--d:4" x="114" y="110">พ่อ แม่</text><circle class="pt fd" style="--d:5" cx="162" cy="104" r="5"/><text class="tl te fd" style="--d:5" x="156" y="94">เพชร</text><circle class="pt fd" style="--d:6" cx="204" cy="89" r="5"/><text class="tl te fd" style="--d:6" x="198" y="79">ลูก</text><circle class="pt fd" style="--d:7" cx="246" cy="74" r="5"/><text class="tl te fd" style="--d:7" x="240" y="64">เพชรคู่</text><circle class="pt fd" style="--d:8" cx="288" cy="59" r="5"/><text class="tl te fd" style="--d:8" x="282" y="49">หลาน</text><text class="tl tk fd" style="--d:9" x="346" y="34">มงกุฎทูต</text></svg>
+        </div>
+        <div class="bar y a" style="--d:11">ลักษณะงานทั่วไป ไม่สามารถโอนความสำเร็จให้ผู้อื่นได้ แต่ในธุรกิจแอมเวย์ สามารถถ่ายทอดความสำเร็จ <span class="mk">เป็นมรดกให้ทายาทได้</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 10 -->
+<section class="slide cmp" id="s10" aria-label="ธุรกิจยุติธรรม แซงกันได้">
+  <div class="inner">
+    <div>
+      <div class="kicker a">แผนธุรกิจ</div>
+      <div class="title a" style="--d:1">ธุรกิจยุติธรรม <span class="acc">แซงกันได้</span></div>
+    </div>
+    <div class="split">
+      <div class="colL">
+        <div class="inc a r" style="--d:2"><span class="ib you">คุณ</span><div>มรกต (3 PT) รายได้ <b>150,000 - 300,000</b> บาทต่อเดือน</div></div>
+        <div class="inc a r" style="--d:3"><span class="ib k">ก</span><div>เพชร (6 PT) รายได้ <b>300,000 - 500,000</b> บาทต่อเดือน</div></div>
+        <div class="net"><svg class="nl" viewBox="0 0 150 100" preserveAspectRatio="none" aria-hidden="true"><line pathLength="100" x1="33" y1="50" x2="33" y2="14" style="--d:4"/><line pathLength="100" x1="33" y1="50" x2="33" y2="86" style="--d:5"/><line pathLength="100" x1="33" y1="50" x2="100" y2="50" style="--d:6"/><line pathLength="100" x1="100" y1="50" x2="69" y2="32" style="--d:7"/><line pathLength="100" x1="100" y1="50" x2="100" y2="14" style="--d:8"/><line pathLength="100" x1="100" y1="50" x2="131" y2="32" style="--d:9"/><line pathLength="100" x1="100" y1="50" x2="131" y2="68" style="--d:10"/><line pathLength="100" x1="100" y1="50" x2="100" y2="86" style="--d:11"/><line pathLength="100" x1="100" y1="50" x2="69" y2="68" style="--d:12"/></svg><div class="n c" style="--x:22.00%;--y:50%;--w:16.00%;--d:2">คุณ</div><div class="n p" style="--x:22.00%;--y:14%;--w:11.33%;--d:3">ข<small>PT</small></div><div class="n p" style="--x:22.00%;--y:86%;--w:11.33%;--d:4">ค<small>PT</small></div><div class="n c2" style="--x:66.67%;--y:50%;--w:16.00%;--d:5">ก<small>PT</small></div><div class="n p" style="--x:46.00%;--y:32%;--w:11.33%;--d:6">1<small>PT</small></div><div class="n p" style="--x:66.67%;--y:14%;--w:11.33%;--d:7">2<small>PT</small></div><div class="n p" style="--x:87.33%;--y:32%;--w:11.33%;--d:8">3<small>PT</small></div><div class="n p" style="--x:87.33%;--y:68%;--w:11.33%;--d:9">4<small>PT</small></div><div class="n p" style="--x:66.67%;--y:86%;--w:11.33%;--d:10">5<small>PT</small></div><div class="n p" style="--x:46.00%;--y:68%;--w:11.33%;--d:11">6<small>PT</small></div></div>
+      </div>
+      <div class="box fbox a" style="--d:6">
+        <div class="head">จากภาพ<button class="inf" type="button" data-t="จากภาพ" data-c="จากภาพ ถ้าคุณช่วยเหลือผู้อื่นได้ 3 คนให้เป็นแพลตินัม เช่น ก ข ค คุณจึงเป็น มรกต มีรายได้ 250,000 บาทต่อเดือน (ดูภาพเพื่อความเข้าใจ) แต่ ก ได้ช่วยให้ผู้อื่นเป็น แพลตินัม ได้ 6 คน ก จึงได้เป็นเพชร รายได้กว่า 400,000 บาทต่อเดือน" aria-label="คำอธิบายเพิ่ม: จากภาพ">+</button></div>
+        <p class="a r big2" style="--d:8">ก มาภายหลัง แต่ ก ทำงานมากกว่าคุณ ช่วยเหลือให้ผู้อื่นเป็นแพลตินัมได้ 6 คน <span class="em">ก จึงเป็นเพชรก่อนคุณ</span></p>
+        <div class="quote a r" style="--d:10"><img class="clay bob" src="img/muscle.webp" alt=""><div>ธุรกิจนี้ไม่สำคัญว่า ใครมาก่อน ใครมาหลัง <span class="mk">ความสำเร็จอยู่ที่ว่าใครเรียนรู้และขยันทำงาน ออกไปช่วยคนอื่นให้สำเร็จได้มากกว่า</span> ย่อมมีรายได้และตำแหน่งที่สูงกว่า</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide cv cmp" id="s11" aria-label="โปรแกรมคอร์พลัส">
+  <i class="blob b1"></i><i class="blob b2"></i>
+  <img class="deco clay bob c1" src="img/coins.webp" alt="">
+  <img class="deco clay bob c2" src="img/moneybag.webp" alt="">
+  <div class="inner">
+    <div class="kicker a" style="--d:1">Amway Core Plus</div>
+    <h1 class="a" style="--d:2">โปรแกรม<span class="acc">คอร์พลัส</span></h1>
+    <div class="rule" style="--w:140px"></div>
+    <div class="yr a z" style="--d:5">ปีคุณสมบัติ 2569/2570</div>
+    <div class="cvico" aria-hidden="true"><img class="clay a" style="--d:6" src="img/pin-bronze.webp" alt=""><img class="clay a" style="--d:7" src="img/pin-silver.webp" alt=""><img class="clay a" style="--d:8" src="img/pin-gold.webp" alt=""></div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide cmp" id="s12" aria-label="เงินรางวัลจากโปรแกรมคอร์พลัส">
+  <div class="inner">
+    <div class="title a">เงินรางวัลจากโปรแกรม<span class="acc">คอร์พลัส</span></div>
+    <div class="box lad a" style="--d:1">
+      <div class="head">เงินรางวัลสำหรับนักธุรกิจช่วงเริ่มต้น</div>
+      <div class="stair" style="--n:5">
+        <div class="stp a" style="--d:2"><img class="clay si" src="img/pB.webp" alt=""><div class="sn">เงินรางวัล<span class="nw">โก-บรอนซ์</span></div><div class="ped" style="--h:0;--d:2"></div></div>
+        <div class="stp a" style="--d:3"><img class="clay si" src="img/crowd.webp" alt=""><div class="sn">เงินรางวัล<span class="nw">บรอนซ์ฟาวน์เดชั่น</span><small>Bronze Foundation Incentive+</small></div><div class="ped" style="--h:1;--d:3"><span class="pct"><i>&larr;</i>9%<i>&rarr;</i></span></div></div>
+        <div class="stp a" style="--d:4"><div class="sn">เงินรางวัล<span class="nw">บรอนซ์บิวเดอร์</span><small>Bronze Builder Incentive+</small></div><div class="pinp"><img src="img/pin-bronze.webp" alt="เข็มบรอนซ์"></div><div class="cap">เข็มเกียรติคุณระดับบรอนซ์<br>Bronze Pin</div><div class="ped" style="--h:2;--d:4"><span class="pct"><i>&larr;</i>15%<i>&rarr;</i></span></div></div>
+        <div class="stp a" style="--d:5"><div class="sn">เงินรางวัลการดำรงคุณสมบัติเข็มเงิน/เข็มทองครั้งแรก</div><div class="pinp"><img src="img/pin-silver.webp" alt="เข็มเงิน"><img src="img/pin-gold.webp" alt="เข็มทอง"></div><div class="ped" style="--h:3;--d:5"><span class="pct"><i>&larr;</i>21%<i>&rarr;</i></span></div></div>
+        <div class="stp a" style="--d:6"><span class="tagn">ใหม่</span><img class="clay si" src="img/tljump.webp" alt=""><div class="sn">เงินรางวัลเออร์ลี่ คิว <span class="nw">บูสเตอร์</span><small>Early Q Booster+</small></div><div class="ped" style="--h:4;--d:6"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12b -->
+<section class="slide cmp" id="s12b" aria-label="เงินรางวัลจากโปรแกรมคอร์พลัส (ต่อ)">
+  <div class="inner">
+    <div class="title a">เงินรางวัลจากโปรแกรม<span class="acc">คอร์พลัส</span> <span class="contd">(ต่อ)</span></div>
+    <div class="box lad ldr a" style="--d:1">
+      <div class="head s">เงินรางวัลสำหรับผู้นำ</div>
+      <div class="stair" style="--n:4">
+        <div class="stp a" style="--d:8"><img class="clay si" src="img/coins.webp" alt=""><div class="sn">เงินรางวัลการเติบโตของยอดกลุ่มส่วนตัว<small>Personal Group Growth Incentive+</small></div><div class="ped" style="--h:0;--d:8"></div></div>
+        <div class="stp a" style="--d:9"><span class="tagn">ปรับปรุง</span><img class="clay si" src="img/ic-hr.webp" alt=""><div class="sn">เงินรางวัลการเติบโตของสายงานติดตัว<small>Frontline Growth Incentive+</small></div><div class="ped" style="--h:1;--d:9"></div></div>
+        <div class="stp a" style="--d:10"><img class="clay si" src="img/cash.webp" alt=""><div class="sn">เงินรางวัลการดำรงคุณสมบัติใหม่และต่อเนื่อง<small>Two-Time Cash Incentive+</small></div><div class="ped" style="--h:2;--d:10"></div></div>
+        <div class="stp a" style="--d:11"><span class="tagn">ใหม่</span><img class="clay si" src="img/clock.webp" alt=""><div class="sn">เงินรางวัลการกลับมาดำรงคุณสมบัติ<small>Comeback Incentive+</small></div><div class="ped" style="--h:3;--d:11"></div></div>
+      </div>
+    </div>
+    <div class="slog a r" style="--d:7">ก้าวสู่ความสำเร็จที่มากกว่า<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40C20 38 32 28 38 10"/><path d="M28 12l10-3 3 10"/></svg></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="slide cmp" id="s13" aria-label="เงินรางวัลโก-บรอนซ์">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล <span class="acc">โก-บรอนซ์</span><small>GO BRONZE INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="split">
+      <div class="box a" style="--d:2">
+        <div class="head">ตัวอย่างที่ 1</div>
+        <div class="gtree">
+          <div class="gnode a z" style="--d:3"><div class="gav"><div class="ph you">คุณ</div><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,000 PPV<button class="inf" type="button" data-t="ยอดซื้อส่วนตัว (PPV)" data-c="ยอดซื้อส่วนตัว (PPV) หมายถึง ยอดการซื้อสินค้าส่วนตัว บวกกับ ยอดการซื้อสินค้าของสมาชิกติดตัว" aria-label="คำอธิบายเพิ่ม: ยอดซื้อส่วนตัว (PPV)">*</button></span></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:5"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,500 GPV<button class="inf" type="button" data-t="ยอดกลุ่มธุรกิจส่วนตัว (GPV)" data-c="ยอดกลุ่มธุรกิจส่วนตัว (GPV) หมายถึง ยอดกลุ่มธุรกิจทั้งหมดของผู้ที่คุณให้การสปอนเซอร์" aria-label="คำอธิบายเพิ่ม: ยอดกลุ่มธุรกิจส่วนตัว (GPV)">*</button></span><span class="gs">สมัคร</span></div><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,500 GPV</span><span class="gs">สมัคร</span></div></div>
+        </div>
+        <div class="result gr a z" style="--d:8"><img class="clay rico bob" src="img/ic-cash.webp" alt=""><div class="val">ได้เงินรางวัล <b><span class="num" data-to="1000">1,000</span> บาท</b></div></div>
+      </div>
+      <div class="box a" style="--d:3">
+        <div class="head">ตัวอย่างที่ 2</div>
+        <div class="gtree">
+          <div class="gnode a z" style="--d:4"><div class="gav"><div class="ph you">คุณ</div><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,000 PPV</span></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,500 GPV</span><span class="gs">เดือน 1</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,500 GPV</span><span class="gs">เดือน 1</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fA.webp" alt=""><svg class="okc" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg></div><span class="gv">1,500 GPV</span><span class="gs">สมัคร</span></div></div>
+        </div>
+        <div class="result gr a z" style="--d:10"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="val">ได้เงินรางวัล <b><span class="num" data-to="1500">1,500</span> บาท</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide cmp" id="s14" aria-label="เงินรางวัลบรอนซ์ฟาวน์เดชั่น">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์ฟาวน์เดชั่น</span><small>BRONZE FOUNDATION INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="three bf3">
+      <div class="card a" style="--d:2"><img class="clay cico bob" src="img/tl3.webp" alt=""><div class="n">1</div><h3>คุณสมบัติ</h3>
+        <div class="bigc a z" style="--d:3"><b>12%</b><span>หรือต่ำกว่า</span></div>
+        <p>ในปีคุณสมบัติ 2568/69<br>(ก.ย. 68 – ส.ค. 69)</p></div>
+      <div class="card a" style="--d:4"><img class="clay cico bob" src="img/crowd.webp" alt=""><div class="n">2</div><h3>เงื่อนไข</h3>
+        <div class="gtree">
+          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">9%</span></div><span class="gv">1,000 PV<button class="inf" type="button" data-t="เงื่อนไข 9%" data-c="ยอดซื้อส่วนตัวอย่างน้อย 1,000 PV" aria-label="คำอธิบายเพิ่ม: เงื่อนไข 9%">*</button></span></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""></div><span class="gv">3%</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""></div><span class="gv">3%</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""></div><span class="gv">3%</span></div></div>
+        </div></div>
+      <div class="card a" style="--d:6"><img class="clay cico bob" src="img/coins.webp" alt=""><div class="n">3</div><h3>รางวัล</h3>
+        <div class="bigc p2 a z" style="--d:7"><b>20%</b></div>
+        <p>ของส่วนลดประจำเดือน<button class="inf" type="button" data-t="ส่วนลดประจำเดือน" data-c="ส่วนลดประจำเดือน หมายถึง ส่วนลดจากยอดการซื้อส่วนตัว บวกกับ ส่วนลดแตกต่าง" aria-label="คำอธิบายเพิ่ม: ส่วนลดประจำเดือน">*</button></p></div>
+    </div>
+    <div class="bar y a" style="--d:9">ได้รับเงินรางวัลภายในระยะเวลาอย่างน้อย <span class="em">2 ปีคุณสมบัติ</span> นับตั้งแต่ได้รับเงินรางวัลครั้งแรก ถึงสูงสุด <span class="em">3 ปี</span> (จ่ายเงินสูงสุด 12 ครั้ง)</div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="slide cmp" id="s15" aria-label="ตัวอย่างเงินรางวัลบรอนซ์ฟาวน์เดชั่น">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์ฟาวน์เดชั่น</span><small>BRONZE FOUNDATION INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="split s15g">
+      <div class="colL">
+        <div class="exh a" style="--d:2"><img src="img/ic-bulb.webp" alt="">ตัวอย่าง</div>
+        <div class="gtree">
+          <div class="gnode a z" style="--d:3"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">9%</span></div><span class="gv">15,000 PV</span></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:5"><div class="gav"><img class="ph" src="img/fA.webp" alt=""><span class="pbg">3%</span></div><span class="gv">4,000 PV</span></div><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><span class="pbg">3%</span></div><span class="gv">4,000 PV</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><span class="pbg">3%</span></div><span class="gv">4,000 PV</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""></div><span class="gv">2,000 PV</span></div></div>
+        </div>
+        <div class="ratio a" style="--d:9">อัตราส่วน พีวี ต่อ บีวี = 1 : 3.23</div>
+      </div>
+      <div class="box calcb a" style="--d:4">
+        <div class="ln1 a r" style="--d:5">ยอดกลุ่ม <b>29,000 พีวี (9%)</b><button class="inf" type="button" data-t="หมายเหตุ" data-c="คำนวณจากตารางส่วนลดที่คาดว่าจะได้รับ" aria-label="คำอธิบายเพิ่ม: หมายเหตุ">*</button><br>ยอดรวมส่วนลดประจำเดือน = <b>7,267.50 บาท</b></div>
+        <div class="clist a r" style="--d:7">
+          <span class="k">ยอดส่วนตัว:</span><span class="f">(15,000 x 9% x 3.23)</span><span class="v">= 4,360.50 บาท</span>
+          <span class="k">ยอดส่วนต่าง:</span><span class="f">(12,000 x 6% x 3.23)</span><span class="v">= 2,325.60 บาท</span>
+          <span class="k"></span><span class="f">(2,000 x 9% x 3.23)</span><span class="v">= 581.40 บาท</span>
+        </div>
+        <div class="bfi a z" style="--d:10"><span class="bt">เงินรางวัลบรอนซ์ฟาวน์เดชั่น</span><div class="bv">7,267.50 x <span class="em">20%</span> = <b>1,453.50 บาท</b></div></div>
+        <div class="result gr a z" style="--d:12"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="lbl">ยอดรวมผลตอบแทน : 7,267.50 + 1,453.50 =</div><div class="val"><b><span class="num" data-to="8721">8,721</span> บาท</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="slide cmp" id="s16" aria-label="เงินรางวัลบรอนซ์บิวเดอร์ และเข็มเกียรติคุณระดับบรอนซ์">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์บิวเดอร์</span> และเข็มเกียรติคุณระดับบรอนซ์<small>BRONZE BUILDER INCENTIVE* &amp; BRONZE PIN*</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="three bf3">
+      <div class="card a" style="--d:2"><img class="clay cico bob" src="img/tl3.webp" alt=""><div class="n">1</div><h3>คุณสมบัติ</h3>
+        <div class="bigc txt a z" style="--d:3"><b>ไม่เคย</b><span>เป็นเข็มทอง</span></div>
+        <p>ระยะเวลา 2 ปีคุณสมบัติก่อนหน้า<br>ต้อง<span class="mk">ไม่เคยดำรงคุณสมบัติเป็นเข็มทอง</span><br><small class="sm">(ตั้งแต่เดือนกันยายน 2567 เป็นต้นไป)</small></p></div>
+      <div class="card a" style="--d:4"><img class="clay cico bob" src="img/crowd.webp" alt=""><div class="n">2</div><h3>เงื่อนไข</h3>
+        <div class="gtree">
+          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">15%</span></div><span class="gv">1,000 PV<button class="inf" type="button" data-t="เงื่อนไข 15%" data-c="ยอดซื้อส่วนตัวอย่างน้อย 1,000 PV" aria-label="คำอธิบายเพิ่ม: เงื่อนไข 15%">*</button></span></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""></div><span class="gv">6%</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""></div><span class="gv">6%</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""></div><span class="gv">6%</span></div></div>
+        </div></div>
+      <div class="card a" style="--d:6"><img class="clay cico bob" src="img/coins.webp" alt=""><div class="n">3</div><h3>รางวัล</h3>
+        <div class="bigc p2 a z" style="--d:7"><b>30%</b></div>
+        <p>ของส่วนลดประจำเดือน<button class="inf" type="button" data-t="ส่วนลดประจำเดือน" data-c="ส่วนลดประจำเดือน หมายถึง ส่วนลดจากยอดการซื้อส่วนตัว บวกกับ ส่วนลดแตกต่าง" aria-label="คำอธิบายเพิ่ม: ส่วนลดประจำเดือน">*</button> และ</p>
+        <div class="bpin a z" style="--d:9"><img src="img/pin-bronze.webp" alt="เข็มบรอนซ์"><span>เข็มเกียรติคุณระดับบรอนซ์</span></div></div>
+    </div>
+    <div class="bar y a" style="--d:10">ได้รับเงินรางวัลภายในระยะเวลาอย่างน้อย <span class="em">2 ปีคุณสมบัติ</span> นับตั้งแต่ได้รับเงินรางวัลครั้งแรก ถึงสูงสุด <span class="em">3 ปี</span> (จ่ายเงินสูงสุด 12 ครั้ง)</div>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide cmp" id="s17" aria-label="ตัวอย่างเงินรางวัลบรอนซ์บิวเดอร์">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์บิวเดอร์</span> และเข็มเกียรติคุณระดับบรอนซ์<small>BRONZE BUILDER INCENTIVE* &amp; BRONZE PIN*</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="split s15g">
+      <div class="colL">
+        <div class="exh a" style="--d:2"><img src="img/ic-bulb.webp" alt="">ตัวอย่าง</div>
+        <div class="gtree g17">
+          <div class="youw"><div class="gnode a z" style="--d:3"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">15%</span></div><span class="gv">53,000 PV</span></div><img class="ypin a z" style="--d:4" src="img/pin-bronze.webp" alt="เข็มบรอนซ์"></div>
+          <div class="stem"></div>
+          <div class="kids"><div class="gnode a z" style="--d:5"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><span class="pbg">6%</span></div><span class="gv">10,000 PV</span></div><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><span class="pbg">6%</span></div><span class="gv">10,000 PV</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fA.webp" alt=""><span class="pbg">6%</span></div><span class="gv">10,000 PV</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""><span class="pbg">3%</span></div><span class="gv">3,000 PV</span></div></div>
+        </div>
+        <div class="ratio a" style="--d:9">อัตราส่วน พีวี ต่อ บีวี = 1 : 3.23</div>
+      </div>
+      <div class="box calcb a" style="--d:4">
+        <div class="ln1 a r" style="--d:5">ยอดกลุ่ม <b>86,000 พีวี (15%)</b><button class="inf" type="button" data-t="หมายเหตุ" data-c="คำนวณจากตารางส่วนลดที่คาดว่าจะได้รับ" aria-label="คำอธิบายเพิ่ม: หมายเหตุ">*</button><br>ยอดรวมส่วนลดประจำเดือน = <b>35,562.30 บาท</b></div>
+        <div class="clist a r" style="--d:7">
+          <span class="k">ยอดส่วนตัว:</span><span class="f">(53,000 x 15% x 3.23)</span><span class="v">= 25,678.50 บาท</span>
+          <span class="k">ยอดส่วนต่าง:</span><span class="f">(30,000 x 9% x 3.23)</span><span class="v">= 8,721 บาท</span>
+          <span class="k"></span><span class="f">(3,000 x 12% x 3.23)</span><span class="v">= 1,162.80 บาท</span>
+        </div>
+        <div class="bfi a z" style="--d:10"><span class="bt">เงินรางวัลบรอนซ์บิวเดอร์</span><div class="bv">35,562.30 x <span class="em">30%</span> = <b>10,668.69 บาท</b></div></div>
+        <div class="result gr a z" style="--d:12"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="lbl">ยอดรวมผลตอบแทน : 35,562.30 + 10,668.69 =</div><div class="val"><b><span class="num" data-to="46230.99" data-dec="2">46,230.99</span> บาท</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="slide cmp" id="s18" aria-label="เงินรางวัลการดำรงคุณสมบัติระดับเข็มเงิน และเข็มทองครั้งแรก">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัลการดำรงคุณสมบัติระดับ<span class="acc">เข็มเงิน และเข็มทองครั้งแรก</span><small>NEW SP/GP ONE-TIME CASH INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
+    <div class="qrow a" style="--d:2"><span class="ql"><img src="img/tl3.webp" alt="">คุณสมบัติ</span><span class="qt">สำหรับนักธุรกิจแอมเวย์ระดับ<b>เข็มเงิน</b> / <b>เข็มทอง</b>ครั้งแรก</span></div>
+    <div class="qrow rw a" style="--d:3"><span class="ql"><img src="img/coins.webp" alt="">รางวัล</span></div>
+    <div class="duo">
+      <div class="aw sv a z" style="--d:4"><div class="awh"><img src="img/pin-silver.webp" alt="เข็มเงิน">นธอ.ระดับเข็มเงินครั้งแรก</div>
+        <div class="awc"><span>เงินรางวัล</span><b><span class="num" data-to="10000">10,000</span></b><span>บาท</span></div></div>
+      <div class="aw gd a z" style="--d:6"><div class="awh"><img src="img/pin-gold.webp" alt="เข็มทอง">นธอ.ระดับเข็มทองครั้งแรก</div>
+        <div class="awc"><span>เงินรางวัล</span><b><span class="num" data-to="40000">40,000</span></b><span>บาท</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 19 -->
+<section class="slide cmp" id="s19" aria-label="เงินรางวัลเออร์ลี่ คิว บูสเตอร์">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัล <span class="acc">เออร์ลี่ คิว บูสเตอร์</span> (EBI)<small>EARLY Q BOOSTER INCENTIVE+</small></div><img class="clay t19 a z bob" style="--d:1" src="img/tljump.webp" alt=""></div>
+    <div class="per a" style="--d:2"><div class="pt">ระยะเวลาทำคุณสมบัติ <b>กันยายน 69 – กุมภาพันธ์ 70</b> (6 เดือน)</div><div class="cal a z" style="--d:3"><span>SEP 69</span><i>&rarr;</i><span>FEB 70</span><em>6 เดือน</em></div></div>
+    <div class="qrow a" style="--d:4"><span class="ql"><img src="img/tl3.webp" alt="">คุณสมบัติ</span><span class="qt">ดำรงคุณสมบัติที่<b>ต่ำกว่าระดับแพลตินัม</b> ณ ปีคุณสมบัติ 2568/69</span></div>
+    <div class="qrow a" style="--d:5"><span class="ql"><img src="img/crowd.webp" alt="">เงื่อนไข</span><span class="qt">สำหรับ นธอ. ที่มีจำนวนเดือนคุณสมบัติเข็มเงิน<b>ไม่น้อยกว่า 3 เดือน</b></span></div>
+    <div class="qrow tb a" style="--d:6"><span class="ql"><img src="img/coins.webp" alt="">รางวัล</span>
+      <table class="tbl t19t"><thead><tr><th>จำนวน Q</th><th>เงินรางวัล</th></tr></thead>
+        <tbody><tr style="--d:7"><td>ครบ 3Q แรก ในปีบัญชีปัจจุบัน</td><td class="p">15,000 บาท / ครบ 3Q แรก</td></tr>
+        <tr style="--d:8"><td>Q4 - Q6</td><td class="p">5,000 บาท / Q</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<!-- 20 -->
+<section class="slide cmp" id="s20" aria-label="โปรแกรมคอร์พลัส เงินรางวัลสำหรับผู้นำ">
+  <div class="inner">
+    <div class="title a ctr">โปรแกรม<span class="acc">คอร์พลัส</span> ปีคุณสมบัติ 2569/70</div>
+    <div class="lhead a z" style="--d:2">เงินรางวัลสำหรับผู้นำ</div>
+    <div class="lead4"><div class="lc a" style="--d:4"><img class="clay bob" src="img/coins.webp" alt=""><div class="lt"><span>เงินรางวัล</span>การเติบโตของยอดกลุ่มส่วนตัว<small>(Personal Group Growth Incentive*)</small></div></div><div class="lc a" style="--d:6"><img class="clay bob" src="img/ic-hr.webp" alt=""><div class="lt"><span>เงินรางวัล</span>การเติบโตของสายงานติดตัว<small>(Frontline Growth Incentive*)</small></div></div><div class="lc a" style="--d:8"><img class="clay bob" src="img/cash.webp" alt=""><div class="lt"><span>เงินรางวัล</span>การดำรงคุณสมบัติใหม่และต่อเนื่อง<small>(Two-Time Cash Incentive*)</small></div></div><div class="lc a" style="--d:10"><img class="clay bob" src="img/clock.webp" alt=""><div class="lt"><span>เงินรางวัล</span>การกลับมาดำรงคุณสมบัติอีกครั้ง<small>(Comeback Incentive*)</small></div></div></div>
+  </div>
+</section>
+
+<!-- 21 -->
+<section class="slide cmp" id="s21" aria-label="เงินรางวัลการดำรงคุณสมบัติใหม่และต่อเนื่อง">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัลการดำรงคุณสมบัติ<span class="acc">ใหม่และต่อเนื่อง</span><small>TWO-TIME CASH INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายปี</div></div>
+    <div class="qrow a" style="--d:2"><span class="ql"><img src="img/tl3.webp" alt="">คุณสมบัติ</span><span class="qt">สำหรับนักธุรกิจแอมเวย์ระดับ<b>แพลตินัมใหม่</b> – นักธุรกิจแอมเวย์ระดับ<b>เพชรสองผู้สถาปนาใหม่</b></span></div>
+    <div class="qrow tb a" style="--d:3"><span class="ql"><img src="img/crowd.webp" alt="">เงื่อนไข</span>
+      <div class="cond2">
+        <div class="cb"><div class="ch">สำหรับนักธุรกิจแอมเวย์แพลตินัม – ไพลินสองผู้สถาปนา</div><ul><li>ต้องไม่เคยดำรงคุณสมบัติ (สูงสุด) มาก่อน</li></ul></div>
+        <div class="cb"><div class="ch">สำหรับนักธุรกิจแอมเวย์ระดับมรกต – เพชรสองผู้สถาปนา</div><ul><li>จะนับเฉพาะสายงานในประเทศเท่านั้น</li><li>ตั้งแต่เดือนกันยายน 2557 เป็นต้นไป ต้องไม่เคยได้รับส่วนลดพิเศษมรกต/เพชร</li></ul></div>
+      </div></div>
+  </div>
+</section>
+
+<!-- 21b -->
+<section class="slide cmp" id="s21b" aria-label="เงินรางวัลการดำรงคุณสมบัติใหม่และต่อเนื่อง (ต่อ)">
+  <div class="inner">
+    <div class="ttl"><div class="title a">เงินรางวัลการดำรงคุณสมบัติ<span class="acc">ใหม่และต่อเนื่อง</span> <span class="contd">(ต่อ)</span><small>TWO-TIME CASH INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายปี</div></div>
+    <div class="rw21">
+      <img class="clay bob cbig a z" style="--d:4" src="img/cash.webp" alt="">
+      <div class="qrow tb a" style="--d:2"><span class="ql"><img src="img/coins.webp" alt="">รางวัล</span>
+      <table class="tbl t21"><thead><tr><th>ตำแหน่ง</th><th>ดำรงคุณสมบัติครั้งแรก</th><th>ดำรงคุณสมบัติอีกครั้งในปีติดกัน</th></tr></thead><tbody><tr style="--d:6"><td><span class="rkc"><img class="pins pinr pin-platinum" src="img/pin-platinum.webp" alt=""><span class="rkn"><span class="nw">ระดับแพลตินัม</span></span></span></td><td class="p">67,000</td><td class="p">67,000</td></tr><tr style="--d:7"><td><span class="rkc"><img class="pins pinr pin-f-platinum" src="img/pin-f-platinum.webp" alt=""><span class="rkn"><span class="nw">ระดับแพลตินัม</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td class="p">96,000</td><td class="p">96,000</td></tr><tr style="--d:8"><td><span class="rkc"><img class="pins pinr pin-sapphire" src="img/pin-sapphire.webp" alt=""><span class="rkn"><span class="nw">ระดับไพลิน</span></span></span></td><td class="p">128,000</td><td class="p">128,000</td></tr><tr style="--d:9"><td><span class="rkc"><img class="pins pinr pin-f-sapphire" src="img/pin-f-sapphire.webp" alt=""><span class="rkn"><span class="nw">ระดับไพลิน</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td class="p">192,000</td><td class="p">192,000</td></tr><tr style="--d:10"><td><span class="rkc"><img class="pins pinr pin-emerald" src="img/pin-emerald.webp" alt=""><span class="rkn"><span class="nw">ระดับมรกต</span></span></span></td><td class="p">256,000</td><td class="p">256,000</td></tr><tr style="--d:11"><td><span class="rkc"><img class="pins pinr pin-f-emerald" src="img/pin-f-emerald.webp" alt=""><span class="rkn"><span class="nw">ระดับมรกต</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td class="p">320,000</td><td class="p">320,000</td></tr><tr style="--d:12"><td><span class="rkc"><img class="pins pinr pin-diamond" src="img/pin-diamond.webp" alt=""><span class="rkn"><span class="nw">ระดับเพชร</span></span></span></td><td class="p">400,000</td><td class="p">400,000</td></tr><tr style="--d:13"><td><span class="rkc"><img class="pins pinr pin-f-diamond" src="img/pin-f-diamond.webp" alt=""><span class="rkn"><span class="nw">ระดับเพชร</span><span class="nw">สองผู้สถาปนา</span></span></span></td><td class="p">480,000</td><td class="p">480,000</td></tr></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- 22 -->
+<section class="slide cmp" id="s22" aria-label="เดือนกันยายน เข็มเงินใหม่">
+  <div class="inner">
+    <div class="title a ctr tico">เดือนกันยายน <span class="arw">&rarr;</span> <span class="acc">เข็มเงินใหม่</span><img class="a z" style="--d:1" src="img/pin-silver.webp" alt=""></div>
+    
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">60,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if"></span><span class="iv">1,500 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF</span><span class="if"></span><span class="iv">12,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB</span><span class="if"></span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/ic-cash.webp" alt=""></span><span class="il">ค่าตำแหน่ง</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib e">EBI</span><span class="il">EBI<button class="inf" type="button" data-t="EBI" data-c="จะได้รับเมื่อเป็นเข็มทอง" aria-label="คำอธิบายเพิ่ม: EBI">*</button></span><span class="if"></span><span class="iv">5,000 <small>บาท</small></span></div></div>
+    <div class="result gr itot a z" style="--d:10"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="val">รวม <b><span class="num" data-to="106500">106,500</span> บาท</b></div></div>
+    <div class="nzb a z" style="--d:12"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 23 -->
+<section class="slide cmp" id="s23" aria-label="เข็มทองใหม่">
+  <div class="inner">
+    <div class="title a ctr tico"><span class="acc">เข็มทองใหม่</span><img class="a z" style="--d:1" src="img/pin-gold.webp" alt=""></div>
+    
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">กันยายน</span><span class="if"></span><span class="iv">101,500 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">ตุลาคม</span><span class="if"></span><span class="iv">91,500 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">พฤศจิกายน</span><span class="if"></span><span class="iv">131,500 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">15,000 <small>บาท</small></span></div></div>
+    <div class="result gr itot a z" style="--d:8"><img class="clay rico bob" src="img/ic-cash.webp" alt=""><div class="val">รวม <b><span class="num" data-to="339500">339,500</span> บาท</b></div></div>
+    <div class="nzb a z" style="--d:10"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 24 -->
+<section class="slide cmp" id="s24" aria-label="รายได้ PT ใหม่">
+  <div class="inner">
+    <div class="title a ctr tico">รายได้ <span class="acc">PT ใหม่</span><img class="a z" style="--d:1" src="img/pin-platinum.webp" alt=""></div>
+    
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if">60,000 x 6</span><span class="iv">360,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if">1,500 x 12</span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF</span><span class="if">12,000 x 6</span><span class="iv">72,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB</span><span class="if">18,000 x 6</span><span class="iv">108,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/pin-silver.webp" alt=""></span><span class="il">เข็มเงินใหม่</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-gold.webp" alt=""></span><span class="il">เข็มทองใหม่</span><span class="if"></span><span class="iv">40,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-platinum.webp" alt=""></span><span class="il">แพลตินัมใหม่</span><span class="if"></span><span class="iv">67,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">30,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib q">PQ</span><span class="il">PQ รายเดือน</span><span class="if">10% x 60,000</span><span class="iv">6,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib q">PQ</span><span class="il">PQ รายปี 20%</span><span class="if"></span><span class="iv">72,000 <small>บาท</small></span></div></div>
+    <div class="result gr itot a z" style="--d:14"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="783000">783,000</span> บาท</b></div></div>
+    <div class="nzb a z" style="--d:16"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 25 -->
+<section class="slide cmp" id="s25" aria-label="FPT รายใหม่">
+  <div class="inner">
+    <div class="title a ctr tico"><span class="acc">FPT</span> รายใหม่<img class="a z" style="--d:1" src="img/pin-f-platinum.webp" alt=""></div>
+    <div class="result gr itot a z" style="--d:15"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="val">รวม <b><span class="num" data-to="1527000">1,527,000</span> บาท</b></div></div>
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if">60,000 x 12</span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if">1,500 x 12</span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF (20%)</span><span class="if">12,000 x 12</span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB (30%)</span><span class="if">18,000 x 12</span><span class="iv">216,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/pin-silver.webp" alt=""></span><span class="il">เข็มเงินใหม่</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-gold.webp" alt=""></span><span class="il">เข็มทองใหม่</span><span class="if"></span><span class="iv">40,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-platinum.webp" alt=""></span><span class="il">แพลตินัมใหม่</span><span class="if"></span><span class="iv">67,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-f-platinum.webp" alt=""></span><span class="il">แพลตินัมสองผู้สถาปนา</span><span class="if"></span><span class="iv">96,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">30,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib q">PQ</span><span class="il">PQ รายเดือน 10% เดือนที่ 6-12</span><span class="if">6,000 x 7</span><span class="iv">42,000 <small>บาท</small></span></div><div class="ir a" style="--d:13"><span class="ib q">PQ</span><span class="il">PQ รายปี 20% ทั้ง 12 เดือน</span><span class="if">720,000 x 20%</span><span class="iv">144,000 <small>บาท</small></span></div></div>
+    
+    <div class="nzb a z" style="--d:17"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 26 -->
+<section class="slide cmp" id="s26" aria-label="มรกตรายใหม่">
+  <div class="inner">
+    <div class="title a ctr tico"><span class="acc">มรกต</span>รายใหม่<img class="a z" style="--d:1" src="img/pin-emerald.webp" alt=""></div>
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib p1">%</span><span class="il">6% (3)</span><span class="if"></span><span class="iv">523,260 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib p1">%</span><span class="il">0.25% รายปี</span><span class="if"></span><span class="iv">90,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib q">PQ</span><span class="il">PQ รายปี (20%)</span><span class="if"></span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib s">FQ</span><span class="il">FQ (18Q)</span><span class="if"></span><span class="iv">156,978 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน</span><span class="if"></span><span class="iv">128,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน Q</span><span class="if"></span><span class="iv">192,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต</span><span class="if"></span><span class="iv">256,000 <small>บาท</small></span></div></div>
+    <div class="result gr itot a z" style="--d:12"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="2210238">2,210,238</span> บาท</b></div></div>
+    <div class="nzb a z" style="--d:15"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="slide cmp" id="s27" aria-label="เพชรรายใหม่">
+  <div class="inner">
+    <div class="title a ctr tico"><span class="acc">เพชร</span>รายใหม่<img class="a z" style="--d:1" src="img/pin-diamond.webp" alt=""></div>
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib p1">%</span><span class="il">6% (6)</span><span class="if"></span><span class="iv">1,046,520 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib p1">%</span><span class="il">0.25% มรกต</span><span class="if"></span><span class="iv">180,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib p1">%</span><span class="il">0.25% เพชร</span><span class="if"></span><span class="iv">336,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib q">PQ</span><span class="il">PQ</span><span class="if"></span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib s">FQ</span><span class="il">FQ</span><span class="if"></span><span class="iv">523,260 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน</span><span class="if"></span><span class="iv">128,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน Q</span><span class="if"></span><span class="iv">192,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต</span><span class="if"></span><span class="iv">256,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต Q</span><span class="if"></span><span class="iv">320,000 <small>บาท</small></span></div><div class="ir a" style="--d:13"><span class="ib im"><img src="img/pin-diamond.webp" alt=""></span><span class="il">เพชร</span><span class="if"></span><span class="iv">400,000 <small>บาท</small></span></div></div>
+    <div class="result gr itot a z" style="--d:15"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="4245780">4,245,780</span> บาท</b></div></div>
+    <div class="nzb a z" style="--d:18"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
+  </div>
+</section>
+
+<!-- 28 -->
+<section class="slide cmp" id="s28" aria-label="ธุรกิจแอมเวย์เหมือนเป็นการตีเช็คเปล่า">
+  <i class="blob b1"></i><i class="blob b2"></i>
+  <div class="inner">
+    <div class="chk-t a">ธุรกิจ <span class="acc">Amway</span></div>
+    <div class="chk-h a" style="--d:1">เหมือนเป็นการ<span class="mk">ตีเช็คเปล่า</span></div>
+    <div class="chk-s a" style="--d:2">คุณกรอกตัวเลขด้วยตัวคุณเอง</div>
+    <div class="cheque a z" style="--d:3" aria-label="เช็คเปล่า กรอกตัวเลข 1,000,000">
+      <div class="cq-date">DATE <i></i></div>
+      <div class="cq-row"><span class="cq-l">PAY TO THE ORDER OF</span><span class="cq-amt">1,000,000.-</span></div>
+      <div class="cq-row"><span class="cq-l">THAI BAHT</span><i class="cq-line"></i></div>
+      <div class="cq-sig">YOUR SUCCESS</div>
+      <svg class="cq-pen" viewBox="0 0 120 120" aria-hidden="true"><rect x="52" y="6" width="16" height="84" rx="8" transform="rotate(35 60 60)"/><path d="M38 98l-6 16 14-10z" transform="rotate(0)"/></svg>
+    </div>
+    <div class="four4">
+      <div class="f4 k1 a" style="--d:6"><span class="fi"><img src="img/muscle.webp" alt=""></span><span class="ft">รายได้ขึ้นอยู่กับ<b>ความขยัน</b></span></div>
+      <div class="f4 k2 a" style="--d:7"><span class="fi"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="24" width="6" height="9" rx="1.5"/><rect x="17" y="17" width="6" height="16" rx="1.5"/><rect x="27" y="9" width="6" height="24" rx="1.5"/><path class="ln" d="M6 20L18 11l6 4 10-9"/></svg></span><span class="ft">ทำมาก<b>ได้มาก</b></span></div>
+      <div class="f4 k3 a" style="--d:8"><span class="fi"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="27" width="6" height="6" rx="1.5"/><rect x="17" y="24" width="6" height="9" rx="1.5"/><rect x="27" y="21" width="6" height="12" rx="1.5"/></svg></span><span class="ft">ทำน้อย<b>ได้น้อย</b></span></div>
+      <div class="f4 k4 a" style="--d:9"><span class="fi"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="ln" d="M12 12l16 16M28 12L12 28"/></svg></span><span class="ft">ไม่ทำก็<b>ไม่ได้</b></span></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="pop" id="pop" role="dialog" aria-labelledby="popt" hidden><button class="x" id="popx" type="button" aria-label="ปิด">&times;</button><div class="pt" id="popt"></div><div class="pc" id="popc"></div></div>
+
+
+<nav class="nav" aria-label="เลื่อนสไลด์">
+  <button class="btn" id="prev" aria-label="สไลด์ก่อนหน้า"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="dots" id="dots"></div>
+  <button class="btn" id="next" aria-label="สไลด์ถัดไป"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+</nav>
+
+<script src="../theme-config.js"></script>
+<script src="../theme.js"></script>
+<script>
+(function(){
+  var root=document.documentElement;
+
+  // full screen: real full screen where the browser allows it, otherwise a clean "focus" view
+  var fsb=document.getElementById('fs'), awakeT=null;
+  function fsEl(){return document.fullscreenElement||document.webkitFullscreenElement}
+  function canFs(){var d=document.documentElement;return !!(d.requestFullscreen||d.webkitRequestFullscreen)&&(document.fullscreenEnabled||document.webkitFullscreenEnabled)}
+  function setFocus(on){root.classList.toggle('focus',on);fsb.setAttribute('aria-label',on?'ออกจากเต็มจอ':'เต็มจอ');fsb.title=fsb.getAttribute('aria-label');if(on)wake();}
+  function wake(){root.classList.add('awake');clearTimeout(awakeT);awakeT=setTimeout(function(){root.classList.remove('awake')},2500)}
+  fsb.onclick=function(){
+    if(fsEl()){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
+    if(root.classList.contains('focus')){setFocus(false);return}
+    if(canFs()){
+      var d=document.documentElement, r=(d.requestFullscreen||d.webkitRequestFullscreen).call(d);
+      setFocus(true);
+      if(r&&r.catch)r.catch(function(){});
+    } else setFocus(true);
+  };
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){document.addEventListener(ev,function(){setFocus(!!fsEl())})});
+  ['pointermove','touchstart','keydown'].forEach(function(ev){document.addEventListener(ev,function(){if(root.classList.contains('focus'))wake()},{passive:true})});
+  document.addEventListener('keydown',function(e){ if((e.key==='f'||e.key==='F')&&!e.metaKey&&!e.ctrlKey) fsb.click(); if(e.key==='Escape'&&root.classList.contains('focus')&&!fsEl()) setFocus(false); });
+  var deck=document.getElementById('deck'), slides=[].slice.call(deck.querySelectorAll('.slide'));
+  var dots=document.getElementById('dots'), cur=document.getElementById('cur');
+  var prev=document.getElementById('prev'), next=document.getElementById('next');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var idx=0;
+  slides.forEach(function(s,i){
+    var b=document.createElement('button');b.className='dot';b.setAttribute('aria-label','ไปสไลด์ '+(i+1));
+    b.onclick=function(){go(i)};dots.appendChild(b);
+  });
+  function go(i){ i=Math.max(0,Math.min(slides.length-1,i)); deck.scrollTo({left:slides[i].offsetLeft,behavior:reduce?'auto':'smooth'}); }
+  prev.onclick=function(){go(idx-1)}; next.onclick=function(){go(idx+1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(idx+1)}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(idx-1)}
+  });
+  function fmt(v,dec){return v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})}
+  function count(el){
+    var to=parseFloat(el.dataset.to), dec=parseInt(el.dataset.dec||'0',10);
+    if(reduce){el.textContent=fmt(to,dec);return}
+    var t0=null,dur=1600,wait=el.closest('.slow')?2900:350; el.textContent=fmt(0,dec);
+    function step(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3);
+      el.textContent=fmt(p<1?Math.floor(to*e*Math.pow(10,dec))/Math.pow(10,dec):to,dec); if(p<1)requestAnimationFrame(step); }
+    setTimeout(function(){requestAnimationFrame(step)},wait);
+  }
+  function setCur(i){
+    idx=i; cur.textContent=('0'+(i+1)).slice(-2);
+    [].forEach.call(dots.children,function(d,j){d.classList.toggle('cur',j===i)});
+    prev.disabled=i===0; next.disabled=i===slides.length-1;
+    slides.forEach(function(s,j){
+      if(j===i){ if(!s.classList.contains('on')){ s.classList.add('on'); s.querySelectorAll('.num[data-to]').forEach(count);} }
+      else if(!reduce){ s.classList.remove('on'); s.scrollTop=0; }
+    });
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting&&e.intersectionRatio>=.6) setCur(slides.indexOf(e.target)); });
+  },{root:deck,threshold:[.6]});
+  slides.forEach(function(s){io.observe(s)});
+  if(reduce) slides.forEach(function(s){s.classList.add('on')});
+  setCur(0);
+})();
+</script>
+<script>
+(function(){
+  var pop=document.getElementById('pop'),pt=document.getElementById('popt'),pc=document.getElementById('popc'),px=document.getElementById('popx'),cur=null;
+  function close(){var c=cur;if(!c)return null;pop.hidden=true;c.setAttribute('aria-expanded','false');cur=null;return c}
+  function place(b){
+    if(window.innerWidth<=560){pop.style.left='';pop.style.top='';return}
+    var r=b.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight,m=12;
+    var x=Math.min(Math.max(m,r.left+r.width/2-w/2),window.innerWidth-w-m);
+    var y=r.bottom+10; if(y+h>window.innerHeight-m)y=Math.max(m,r.top-h-10);
+    pop.style.left=x+'px';pop.style.top=y+'px';
+  }
+  function open(b){
+    if(cur===b){close();return}
+    close();cur=b;
+    pt.textContent=b.getAttribute('data-t')||'';pc.innerHTML='';
+    (b.getAttribute('data-c')||'').split('|').forEach(function(t){var p=document.createElement('p');p.textContent=t;pc.appendChild(p)});
+    pop.hidden=false;b.setAttribute('aria-expanded','true');place(b);
+    try{px.focus({preventScroll:true})}catch(e){}
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.inf'),function(b){
+    b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',function(e){e.stopPropagation();open(b)});
+  });
+  px.addEventListener('click',function(e){e.stopPropagation();var c=close();if(c)c.focus({preventScroll:true})});
+  document.addEventListener('click',function(e){if(cur&&!pop.contains(e.target))close()});
+  window.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur){e.stopPropagation();e.preventDefault();var c=close();if(c)c.focus({preventScroll:true})}},true);
+  window.addEventListener('resize',function(){if(cur)place(cur)});
+  var deck=document.getElementById('deck'),sx=deck.scrollLeft;
+  deck.addEventListener('scroll',function(){if(cur&&Math.abs(deck.scrollLeft-sx)>40)close();if(!cur)sx=deck.scrollLeft});
+  Array.prototype.forEach.call(document.querySelectorAll('.slide'),function(sl){sl.addEventListener('scroll',function(){if(cur&&sl.contains(cur)&&window.innerWidth>560)place(cur)})});
+})();
+</script>
+<script>
+/* fit-to-screen frame: pick the canvas nearest the screen shape (2:1, 16:9, 3:2, 10:7, 4:3), then scale it to fit */
+(function(){
+  var CAN=[[2,1800],[16/9,1600],[3/2,1350],[10/7,1286],[4/3,1200]],H=900,MINK=.42;
+  var sl=[].slice.call(document.querySelectorAll('.slide.cmp'));
+  if(!sl.length)return;
+  var tt=document.getElementById('tot');if(tt)tt.textContent=String(document.querySelectorAll('.slide').length);
+  /* text pieces: if a narrower canvas makes any of them wrap into many more lines (a column of single words), stop narrowing */
+  var FT=66,FB=76;
+  function leaves(inn){
+    return [].filter.call(inn.querySelectorAll('*'),function(e){
+      if(e.closest('.pop,template,svg'))return false;
+      for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&n.nodeValue.trim())return true;}
+      return false;
+    });
+  }
+  function lines(e){
+    if(!e.offsetParent&&getComputedStyle(e).position!=='fixed')return 0;
+    var cs=getComputedStyle(e);if(cs.display==='inline')return e.getClientRects().length;
+    var lh=parseFloat(cs.lineHeight);if(!lh)lh=parseFloat(cs.fontSize)*1.5;
+    return Math.round(e.offsetHeight/lh);
+  }
+  function fit(){
+    var vw=window.innerWidth,vh=window.innerHeight;
+    var sm=vh<520,T=sm?46:66,B=sm?58:76,S=sm?8:16;FT=T;FB=B;
+    var aw=vw-2*S,ah=vh-T-B,r=aw/ah;
+    sl.forEach(function(s){
+      var inn=s.querySelector('.inner');
+      undodge(s);
+      if(vw<=900||r<1.15||ah<220){s.classList.remove('fit');inn.style.cssText='';return;}
+      var W0=CAN[0][1],best=9;
+      CAN.forEach(function(c){var d=Math.abs(Math.log(r/c[0]));if(d<best){best=d;W0=c[1];}});
+      s.classList.add('fit');
+      /* try narrower canvases too: content then wraps taller but can be scaled up more, so it fills the screen */
+      inn.style.minHeight='0px';
+      var bk=0,bW=W0,bh=H,tx=leaves(inn),L0=null;
+      for(var f=1;f>=.64;f-=.06){
+        var W=Math.round(W0*f);
+        inn.style.setProperty('--W',W+'px');
+        var h=inn.offsetHeight, k=Math.min(aw/W,ah/h);
+        if(inn.scrollWidth>W+2)continue;
+        var L=tx.map(lines);
+        if(L0===null)L0=L;
+        else{var bad=false;for(var i=0;i<L.length;i++){if(L[i]>Math.max(L0[i]*1.6,L0[i]+1)+.2){bad=true;break;}}if(bad)break;}
+        if(k>bk+.004){bk=k;bW=W;bh=h;}
+      }
+      if(bk<MINK){s.classList.remove('fit');inn.style.cssText='';return;}
+      inn.style.setProperty('--W',bW+'px');
+      inn.style.setProperty('--k',bk.toFixed(4));
+      inn.style.minHeight=Math.floor(ah/bk)+'px';
+      inn.style.setProperty('--fx',(S+aw/2)+'px');
+      inn.style.setProperty('--fy',(T+ah/2)+'px');
+      s.scrollTop=0;
+    });
+    sl.forEach(dodge);
+  }
+  /* icons may cover frames and lines but never words: nudge an icon up or sideways, or make it a little smaller, until it clears the text */
+  function txtRects(s){
+    var out=[],tw=document.createTreeWalker(s,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.nodeValue.trim()?1:2;}}),n;
+    while((n=tw.nextNode())){var el=n.parentElement;if(!el||el.closest('button,.pop,.nzb'))continue;
+      var r=document.createRange();r.selectNodeContents(n);[].forEach.call(r.getClientRects(),function(q){if(q.width>2&&q.height>2)out.push(q);});}
+    return out;
+  }
+  function undodge(s){
+    [].forEach.call(s.querySelectorAll('img[data-dg]'),function(im){im.style.removeProperty('--dgx');im.style.removeProperty('--dgy');im.style.scale='';im.removeAttribute('data-dg');});
+  }
+  function move(im,dx,dy,sc){
+    if(!dx&&!dy&&sc===1)return;
+    im.setAttribute('data-dg','1');
+    im.style.setProperty('--dgx',dx+'px');im.style.setProperty('--dgy',dy+'px');
+    if(sc<1)im.style.scale=String(sc);
+  }
+  function dodge(s){
+    var ims=[].filter.call(s.querySelectorAll('img'),function(im){var src=im.getAttribute('src')||'';return im.offsetWidth>30&&!/nz-band|\/f[A-F]\.webp|logo/.test(src)&&!im.closest('.nzb,.av,.pins');});
+    if(!ims.length)return;
+    undodge(s);
+    s.classList.add('measure');
+    var inn=s.querySelector('.inner'),k=parseFloat(inn.style.getPropertyValue('--k'))||1;
+    var fitm=s.classList.contains('fit');if(!fitm)k=1;
+    var tr=txtRects(s),sr=s.getBoundingClientRect(),vh=window.innerHeight;
+    var STEPS=[[0,0]];[10,20,30,40,55,70].forEach(function(d){STEPS.push([0,-d],[d,-d],[-d,-d],[d,0],[-d,0],[0,d]);});
+    ims.forEach(function(im){
+      var a=im.getBoundingClientRect(),done=false;
+      var bob=im.classList.contains('bob');
+      function hits(dx,dy,sc){return hit1(dx,dy,sc)||(bob&&hit1(dx,dy-10,sc));}
+      function hit1(dx,dy,sc){
+        var w=a.width*sc,h=a.height*sc,cx=a.left+a.width/2+dx*k,cy=a.top+a.height/2+dy*k;
+        var l=cx-w*.46,r=cx+w*.46,t=cy-h*.46,b=cy+h*.5;
+        if(cy-h/2<sr.top+FT-8||(fitm&&cy+h/2>Math.min(sr.bottom,vh)-FB+8)||cx-w/2<sr.left-4||cx+w/2>sr.right+4)return true;
+        for(var i=0;i<tr.length;i++){var q=tr[i];if(Math.min(r,q.right)-Math.max(l,q.left)>3&&Math.min(b,q.bottom)-Math.max(t,q.top-10)>0)return true;}
+        return false;
+      }
+      if(!hits(0,0,1))return;
+      [1,.9,.8,.7].some(function(sc){return STEPS.some(function(d){
+        if(!hits(d[0],d[1],sc)){move(im,d[0],d[1],sc);done=true;return true;}
+        return false;});});
+    });
+    void s.offsetWidth;s.classList.remove('measure');
+  }
+  var tm;function later(){clearTimeout(tm);tm=setTimeout(fit,80);}
+  fit();
+  window.addEventListener('resize',later);
+  window.addEventListener('orientationchange',later);
+  window.addEventListener('load',fit);
+  document.addEventListener('fullscreenchange',later);
+  document.addEventListener('webkitfullscreenchange',later);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  [].forEach.call(document.querySelectorAll('.slide.cmp img'),function(im){if(!im.complete)im.addEventListener('load',later);});
+})();
+</script>
+</body>
+</html>
