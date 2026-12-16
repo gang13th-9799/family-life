@@ -1250,6 +1250,70 @@ svg text{font-family:Prompt;text-anchor:middle}
 a.brand{color:inherit;text-decoration:none}
 /* โลโก้ Family Life เป็นสีแดงเสมอ ไม่เปลี่ยนตามธีม (Gang) */
 .mark{background:var(--logo-red,#d71920)}
+/* หน้า ตัวอย่างการคิดส่วนลด (2 หน้า) จัดใหม่ตามภาพวงกลม (Gang) */
+.ex6,.ex7{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3cqw,44px);align-items:center;margin-top:clamp(10px,1.4cqw,22px)}
+.ex6 .rc,.ex7 .rc{display:flex;flex-direction:column;gap:clamp(16px,2cqw,30px);min-width:0}
+.cw{display:flex;flex-direction:column;align-items:center;min-width:0}
+.spoke.big{width:min(100%,440px);margin:0 auto 10px}
+.spoke .c span,.spoke .c b{display:block;line-height:1.1;text-align:center}
+.spoke.pct .c{align-content:center;gap:2px}
+.spoke.pct .c b{font-size:1.35em;font-weight:800}
+.spoke.pct .p{align-content:center;gap:0;line-height:1.05}
+.spoke.pct .p b{display:block;font-size:.72em;color:var(--grey);font-weight:600}
+.spoke.pct .p small{display:block;font-size:1em;font-weight:800;color:var(--sl)}
+.cap{font-family:Prompt;font-weight:600;text-align:center;font-size:clamp(17px,1.7cqw,22px);line-height:1.6}
+.cap b{color:var(--emph);font-weight:800}
+.ct{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.ct i{width:14px;height:14px;border-radius:50%;background:var(--fill);flex:0 0 14px}
+.ct i.tm{background:var(--sl)}
+.ex6 .tbl{font-size:clamp(14px,1.4cqw,18px)}
+.ex6 .tbl td{padding:6px 12px}
+.ex7 .story.blk .sh i{width:14px;height:14px;flex:0 0 14px}
+@media (max-width:760px){.ex6,.ex7{grid-template-columns:1fr}}
+.slide:not(.fit) .spoke.big .p{font-size:clamp(20px,5.2cqw,28px)}
+.slide:not(.fit) .spoke.big .c{font-size:clamp(22px,5.6cqw,30px)}
+.slide:not(.fit) .spoke.pct .p{font-size:clamp(18px,4.6cqw,26px)}
+.fit .ex6,.fit .ex7{grid-template-columns:520px minmax(0,1fr);gap:48px;margin-top:20px}
+.fit .ex7{margin-top:6px}
+.fit .spoke.big{width:470px}
+.fit .ex7 .spoke.big{width:440px}
+.fit .spoke.big .c{font-size:34px}
+.fit .spoke.big .p{font-size:28px}
+.fit .spoke.pct .p{font-size:27px}
+.fit .cap{font-size:25px}
+#s6.fit .ex6 .story.sup{padding:30px 190px 30px 34px}
+#s6.fit .ex6 .story.sup p{font-size:28px;line-height:1.6}
+#s6.fit .ex6 .story .bico{width:170px;right:-26px;top:-40px}
+.fit .ex6 .tbl{font-size:21px}
+.fit .ex6 .tbl th{font-size:17px;padding:9px 14px}
+.fit .ex6 .tbl td{padding:5px 14px}
+#s6b.fit .ex7 .story.blk{padding:22px 178px 22px 30px;gap:10px}
+#s6b.fit .ex7 .story.blk .sh{padding-right:0;font-size:30px}
+#s6b.fit .ex7 .story.blk .em{font-size:23px}
+#s6b.fit .ex7 .story.blk .bar{font-size:25px}
+#s6b.fit .ex7 .story.blk p{font-size:22px;margin:0}
+#s6b.fit .ex7 .story .bico{width:150px;right:-20px;top:-30px}
+#s6b.fit .ex7 .story.blk:last-child .bico{right:-20px;width:136px;top:-34px}
+#s6b.fit .result{margin-top:26px}
+/* หน้า บรอนซ์ฟาวน์เดชั่น/บิวเดอร์: PV ใต้ทุก % เหมือนหน้าตัวอย่าง (Gang) */
+.bf3 .gnote{font-size:clamp(15px,1.4cqw,19px)!important;color:var(--grey);margin-top:12px;line-height:1.4}
+.bf3 .gnote b{color:var(--ink)}
+.bf3 .qwd{font-weight:800;font-size:clamp(22px,2.2cqw,30px)!important;color:var(--emph);margin:2px 0 -2px}
+.fit .bf3 .gnote{font-size:20px!important}
+.fit .bf3 .qwd{font-size:30px!important}
+.fit .bf3 .gtree{--cw:120px}
+.fit .bf3 .gv{font-size:18px;padding:2px 10px}
+.cmp:not(.fit) .bf3 .gtree{--cw:clamp(90px,9cqw,120px)}
+/* รายการเงินรางวัล: ป้ายกับจำนวนเงินอ่านต่อกันง่ายขึ้น มีเส้นประนำสายตา (Gang) */
+.cmp:not(#s10) .inc .il{display:flex;min-width:0}
+.cmp:not(#s10) .inc .il::after{content:"";flex:1 1 24px;min-width:24px;border-bottom:3px dotted var(--line);margin:0 0 .45em 14px;align-self:flex-end}
+.cmp:not(#s10) .inc .il .inf{margin-left:8px}
+#s22 .inc,#s22 .itot,#s23 .inc,#s23 .itot{max-width:900px}
+.fit#s22 .inc,.fit#s22 .itot,.fit#s23 .inc,.fit#s23 .itot{max-width:940px}
+.fit#s22 .il,.fit#s23 .il{font-size:30px}
+.fit#s22 .ir .iv,.fit#s23 .ir .iv{font-size:34px;min-width:0}
+.fit#s22 .ir,.fit#s23 .ir{padding:7px 16px}
+.num[data-to]{font-variant-numeric:tabular-nums}
 </style>
 <link rel="stylesheet" href="../theme.css">
 </head>
@@ -1449,20 +1513,21 @@ a.brand{color:inherit;text-decoration:none}
 <section class="slide slow cmp" id="s6" aria-label="ตัวอย่างการคิดส่วนลด">
   <div class="inner">
     <div class="title a">2. ส่วนลด 3%-21% จากระดับ PV ที่ทำได้</div>
-    <div class="ex">
-      <div>
-        <div class="spoke">
+    <div class="ex6">
+      <div class="cw">
+        <div class="spoke big">
           <svg class="lines" viewBox="0 0 100 100"><line x1="50" y1="50" x2="50" y2="12" style="--d:1"/><line x1="50" y1="50" x2="74.4" y2="20.9" style="--d:2"/><line x1="50" y1="50" x2="87.4" y2="43.4" style="--d:3"/><line x1="50" y1="50" x2="82.9" y2="69" style="--d:4"/><line x1="50" y1="50" x2="63" y2="85.7" style="--d:5"/><line x1="50" y1="50" x2="37" y2="85.7" style="--d:6"/><line x1="50" y1="50" x2="17.1" y2="69" style="--d:7"/><line x1="50" y1="50" x2="12.6" y2="43.4" style="--d:8"/><line x1="50" y1="50" x2="25.6" y2="20.9" style="--d:9"/></svg>
-
           <div class="c">คุณ</div>
           <div class="p" style="--d:1;--x:50%;--y:12%">1</div><div class="p" style="--d:2;--x:74.4%;--y:20.9%">2</div><div class="p" style="--d:3;--x:87.4%;--y:43.4%">3</div><div class="p" style="--d:4;--x:82.9%;--y:69%">4</div><div class="p" style="--d:5;--x:63%;--y:85.7%">5</div><div class="p" style="--d:6;--x:37%;--y:85.7%">6</div><div class="p" style="--d:7;--x:17.1%;--y:69%">7</div><div class="p" style="--d:8;--x:12.6%;--y:43.4%">8</div><div class="p" style="--d:9;--x:25.6%;--y:20.9%">9</div>
-
+        </div>
+        <div class="cap a" style="--d:3"><span class="ct"><i></i>คุณ 1 คน</span> + <span class="ct"><i class="tm"></i>สายงาน 9 คน</span><br><b>คนละ 15,000 PV</b></div>
+      </div>
+      <div class="rc">
+        <div class="story sup">
+          <img class="clay bico bob" src="img/ic-bulb.webp" alt="">
+          <p class="a r" style="--d:2"><span class="pill">สมมติ</span>ถ้าคุณขยายกลุ่มผู้ใช้สินค้าได้ 9 คน ซึ่งเริ่มต้นจากคุณ 1 คน รวมเป็น 10 คน ถ้าทุกคนในทีมมี PV คนละ 15,000 ดังนั้นคุณมีความสำเร็จที่ <span class="em">15,000 PV × 10 คน</span> = <span class="mk">150,000 PV = 21%</span></p>
         </div>
         <table class="tbl a" style="--d:1"><thead><tr><th>PV</th><th>% ส่วนลด</th><th>BV (3.23)</th></tr></thead><tbody><tr class="mark150" style="--d:1"><td>150,000</td><td class="p">21%</td><td>484,500</td></tr><tr class="" style="--d:2"><td>90,000</td><td class="p">18%</td><td>290,700</td></tr><tr class="" style="--d:3"><td>55,000</td><td class="p">15%</td><td>177,650</td></tr><tr class="" style="--d:4"><td>30,000</td><td class="p">12%</td><td>96,900</td></tr><tr class="mark15" style="--d:5"><td>15,000</td><td class="p">9%</td><td>48,450</td></tr><tr class="" style="--d:6"><td>5,000</td><td class="p">6%</td><td>16,150</td></tr><tr class="" style="--d:7"><td>2,500</td><td class="p">3%</td><td>8,075</td></tr></tbody></table>
-      </div>
-      <div class="story sup">
-        <img class="clay bico bob" src="img/ic-bulb.webp" alt="">
-        <p class="a r" style="--d:2"><span class="pill">สมมติ</span>ถ้าคุณขยายกลุ่มผู้ใช้สินค้าได้ 9 คน ซึ่งเริ่มต้นจากคุณ 1 คน รวมเป็น 10 คน ถ้าทุกคนในทีมมี PV คนละ 15,000 ดังนั้นคุณมีความสำเร็จที่ <span class="em">15,000 PV × 10 คน</span> = <span class="mk">150,000 PV = 21%</span></p>
       </div>
     </div>
   </div>
@@ -1472,21 +1537,31 @@ a.brand{color:inherit;text-decoration:none}
 <section class="slide slow cmp" id="s6b" aria-label="ตัวอย่างการคิดส่วนลด (ต่อ)">
   <div class="inner">
     <div class="title a">2. ส่วนลด 3%-21% จากระดับ PV ที่ทำได้ <span class="contd">(ต่อ)</span></div>
-    <div class="duo d6">
+    <div class="ex7">
+      <div class="cw">
+        <div class="spoke big pct">
+          <svg class="lines" viewBox="0 0 100 100"><line x1="50" y1="50" x2="50" y2="12" style="--d:1"/><line x1="50" y1="50" x2="74.4" y2="20.9" style="--d:2"/><line x1="50" y1="50" x2="87.4" y2="43.4" style="--d:3"/><line x1="50" y1="50" x2="82.9" y2="69" style="--d:4"/><line x1="50" y1="50" x2="63" y2="85.7" style="--d:5"/><line x1="50" y1="50" x2="37" y2="85.7" style="--d:6"/><line x1="50" y1="50" x2="17.1" y2="69" style="--d:7"/><line x1="50" y1="50" x2="12.6" y2="43.4" style="--d:8"/><line x1="50" y1="50" x2="25.6" y2="20.9" style="--d:9"/></svg>
+          <div class="c"><span>คุณ</span><b>21%</b></div>
+          <div class="p" style="--d:1;--x:50%;--y:12%"><b>1</b><small>9%</small></div><div class="p" style="--d:2;--x:74.4%;--y:20.9%"><b>2</b><small>9%</small></div><div class="p" style="--d:3;--x:87.4%;--y:43.4%"><b>3</b><small>9%</small></div><div class="p" style="--d:4;--x:82.9%;--y:69%"><b>4</b><small>9%</small></div><div class="p" style="--d:5;--x:63%;--y:85.7%"><b>5</b><small>9%</small></div><div class="p" style="--d:6;--x:37%;--y:85.7%"><b>6</b><small>9%</small></div><div class="p" style="--d:7;--x:17.1%;--y:69%"><b>7</b><small>9%</small></div><div class="p" style="--d:8;--x:12.6%;--y:43.4%"><b>8</b><small>9%</small></div><div class="p" style="--d:9;--x:25.6%;--y:20.9%"><b>9</b><small>9%</small></div>
+        </div>
+        <div class="cap a" style="--d:3"><span class="ct"><i class="tm"></i>สายงาน 15,000 PV = 9%</span><br><span class="ct"><i></i>คุณ รวม 150,000 PV = 21%</span></div>
+      </div>
+      <div class="rc">
       <div class="story blk a" style="--d:1"><img class="clay bico bob" src="img/crowd.webp" alt="">
         <div class="a r" style="--d:2">
-          <div class="sh">เงินส่วนลดของทีมงาน<button class="inf" type="button" data-t="เงินส่วนลดของทีมงาน" data-c="จากตัวอย่างนี้มาทำความเข้าใจกันต่อไปว่าระหว่างคุณกับทีมงาน ใครจะได้รับเงินส่วนลดเท่าไร ขอเริ่มอธิบายเงินส่วนลดของทีมงานให้คุณเข้าใจก่อน ดังนี้|เงินส่วนลดของทีมงาน ที่มีอยู่ 9 คน บริษัททำหน้าที่โอนเงินให้ทุกคนดังนี้" aria-label="คำอธิบายเพิ่ม: เงินส่วนลดของทีมงาน">+</button></div>
-          <div class="em">ทีมงานแต่ละคน มี PV = 15,000 ซึ่งตรงกับตาราง PV = 9%</div>
+          <div class="sh"><i class="tm"></i>เงินส่วนลดของสายงาน<button class="inf" type="button" data-t="เงินส่วนลดของสายงาน" data-c="จากตัวอย่างนี้มาทำความเข้าใจกันต่อไปว่าระหว่างคุณกับสายงาน ใครจะได้รับเงินส่วนลดเท่าไร ขอเริ่มอธิบายเงินส่วนลดของสายงานให้คุณเข้าใจก่อน ดังนี้|เงินส่วนลดของสายงาน ที่มีอยู่ 9 คน บริษัททำหน้าที่โอนเงินให้ทุกคนดังนี้" aria-label="คำอธิบายเพิ่ม: เงินส่วนลดของสายงาน">+</button></div>
+          <div class="em">สายงานแต่ละคน มี PV = 15,000 ซึ่งตรงกับตาราง PV = 9%</div>
         </div>
         <div class="bar t a z" style="--d:4">มี BV = 48,450 x 9% = 4,360.5 บาท</div>
-        <p class="a r" style="--d:5">บริษัทโอนเงินให้ทีมงานคนละ <b>4,360.5 x 9 คน = 39,244.5 บาท</b></p>
+        <p class="a r" style="--d:5">บริษัทโอนเงินให้สายงาน คนละ <b>4,360.5 x 9 คน = 39,244.5 บาท</b></p>
       </div>
       <div class="story blk a" style="--d:6"><img class="clay bico bob" src="img/tl3.webp" alt="">
         <div class="a r" style="--d:7">
-          <div class="sh">เงินส่วนลดของคุณ</div>
+          <div class="sh"><i></i>เงินส่วนลดของคุณ</div>
           <div class="em">คุณมี PV รวมทั้งหมด 150,000 PV = 21%</div>
         </div>
-        <div class="bar y a z" style="--d:9">BV รวม (ดูตาราง BV) = 484,500 × 21% = 101,745 บาท<button class="inf" type="button" data-t="BV รวม 101,745 บาท" data-c="ซึ่งเป็นยอดเงินส่วนลดของทั้งกลุ่มก่อนแบ่งจ่ายให้ทีมงาน แต่บริษัทช่วยคิดเงิน และหักเงินส่วนของทีมงานออกไป และได้โอนเข้าบัญชีของทุกคนแล้ว = 39,244.5 บาท" aria-label="คำอธิบายเพิ่ม: BV รวม 101,745 บาท">+</button></div>
+        <div class="bar y a z" style="--d:9">BV รวม (ดูตาราง BV) = 484,500 × 21% = 101,745 บาท<button class="inf" type="button" data-t="BV รวม 101,745 บาท" data-c="ซึ่งเป็นยอดเงินส่วนลดของทั้งกลุ่มก่อนแบ่งจ่ายให้สายงาน แต่บริษัทช่วยคิดเงิน และหักเงินส่วนของสายงานออกไป และได้โอนเข้าบัญชีของทุกคนแล้ว = 39,244.5 บาท" aria-label="คำอธิบายเพิ่ม: BV รวม 101,745 บาท">+</button></div>
+      </div>
       </div>
     </div>
     <div class="result a z" style="--d:11">
@@ -1512,7 +1587,7 @@ a.brand{color:inherit;text-decoration:none}
           <div class="rows">
             <div class="lrow a r" style="--d:4"><span class="ltr">ข</span><div class="calc"><span>PV 150,000</span><span>BV 484,500 × 6% =</span></div><div class="chip"><span class="num" data-to="29070">29,070</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ข" data-c="เมื่อ ก เก่งแล้ว ก จะไปช่วยสอนให้การดูแลสนับสนุนญาติและเพื่อนของ ก บ้าง ตัวคุณเองจะมีเวลาเหลือ คุณสามารถแบ่งเวลาให้กับ ข และ ช่วยเหลือให้ ข เข้าใจวิธีการสร้างธุรกิจ ในที่สุดเมื่อ ข ทำได้ 21% คุณจะได้เงิน 6% อีก = 29,070 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ข">+</button></div>
             <div class="lrow a r" style="--d:6"><span class="ltr">ก</span><div class="calc"><span>PV 150,000</span><span>BV 484,500 × 6% =</span></div><div class="chip"><span class="num" data-to="29070">29,070</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ก" data-c="จากภาพนี้อธิบายได้ว่า เมื่อคุณได้ช่วย ก จนเก่ง เข้าใจวิธีการทำธุรกิจแล้ว ก ทำได้ 150,000 PV บริษัทตอบแทนคุณด้วยการโอนเงินให้คุณดังนี้ 6% × 484,500 BV เป็นเงิน 29,070 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ก">+</button></div>
-            <div class="lrow a r" style="--d:8"><span class="ltr">ค</span><div class="calc"><span>ถ้า BV 500,000 × 6% =</span></div><div class="chip"><span class="num" data-to="30000">30,000</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ค" data-c="การได้เงิน 6% จะได้มากขึ้น ตามการช่วยเหลือที่คุณมีต่อทีมงาน ยกตัวอย่างคุณช่วยเหลือ ให้ ค เป็น 21% และมี ธุรกิจเติบโตเป็น 500,000 BV × 6% = 30,000 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ค">+</button></div>
+            <div class="lrow a r" style="--d:8"><span class="ltr">ค</span><div class="calc"><span>ถ้า BV 500,000 × 6% =</span></div><div class="chip"><span class="num" data-to="30000">30,000</span> บาท</div><button class="inf" type="button" data-t="ช่วยเหลือ ค" data-c="การได้เงิน 6% จะได้มากขึ้น ตามการช่วยเหลือที่คุณมีต่อสายงาน ยกตัวอย่างคุณช่วยเหลือ ให้ ค เป็น 21% และมี ธุรกิจเติบโตเป็น 500,000 BV × 6% = 30,000 บาท" aria-label="คำอธิบายเพิ่ม: ช่วยเหลือ ค">+</button></div>
           </div>
         </div>
       </div>
@@ -1520,7 +1595,7 @@ a.brand{color:inherit;text-decoration:none}
         <div class="hl6 a r" style="--d:10"><img class="clay bob" src="img/clock.webp" alt=""><div><span class="mk">เงิน 6% รายเดือน เป็นเงิน 29,070 บาท ต่อการสร้างผู้นำ 1 สายงาน</span><button class="inf" type="button" data-t="ธุรกิจยิ่งโต คุณยิ่งมีเวลา" data-c="ธุรกิจยิ่งโต คุณยิ่งมีเวลา เหมือนสอนคนขับรถให้เป็น เมื่อสอนเป็นแล้ว ผู้สอนก็ว่างงาน ในแอมเวย์เช่นกัน คุณจะได้ค่าสอนตลอดชีวิต คือ เงิน 6% รายเดือน เป็นเงิน 29,070 บาท ต่อการสร้างผู้นำ 1 สายงาน ถ้าคุณยังไม่เบื่อที่จะสอนคนใหม่ คุณมีสิทธิ์ได้รับ 6% ในการสอนสายงานใหม่อีกเรื่อยๆ เป็นรายได้แบบ Passive Income แม้หยุดทำ ยังมีรายได้ต่อเนื่อง ที่สำคัญถ้าคุณจากโลกนี้ไปแล้ว เงิน 6% ยังคงส่งมาตลอดชีพสามารถโอนไปทายาทเป็นผู้รับมรดกได้" aria-label="คำอธิบายเพิ่ม: ธุรกิจยิ่งโต คุณยิ่งมีเวลา">+</button></div></div>
         <div class="result sum a z" style="--d:12"><img class="clay rico bob" src="img/ic-cash.webp" alt="">
           <div class="pill2">สรุป</div>
-          <div class="st">เพียงคุณพัฒนาผู้นำ ช่วยเหลือทีมงาน เพียง 3 คน ที่มองเห็นโอกาสทางธุรกิจ แล้วหาวิธีการช่วยให้เขาทำธุรกิจให้สำเร็จ คุณก็มีรายได้ 6% จากการสร้าง 3 สายงาน ก็<b>มากกว่า 80,000 บาท ต่อเดือน</b>แล้ว ถ้าคุณได้ช่วยให้ธุรกิจขององค์กรยิ่งเติบโตขึ้น เงิน 6% ที่บริษัทจ่ายให้คุณก็ยิ่งสูงขึ้นเช่นกัน</div>
+          <div class="st">เพียงคุณพัฒนาผู้นำ ช่วยเหลือสายงาน เพียง 3 คน ที่มองเห็นโอกาสทางธุรกิจ แล้วหาวิธีการช่วยให้เขาทำธุรกิจให้สำเร็จ คุณก็มีรายได้ 6% จากการสร้าง 3 สายงาน ก็<b>มากกว่า 80,000 บาท ต่อเดือน</b>แล้ว ถ้าคุณได้ช่วยให้ธุรกิจขององค์กรยิ่งเติบโตขึ้น เงิน 6% ที่บริษัทจ่ายให้คุณก็ยิ่งสูงขึ้นเช่นกัน</div>
         </div>
       </div>
     </div>
@@ -1538,7 +1613,7 @@ a.brand{color:inherit;text-decoration:none}
         <div class="box exb a" style="--d:3">
           <div class="head">ตัวอย่างเช่น</div>
           <img class="clay bob cico2" src="img/tljump.webp" alt="">
-          <p class="a r" style="--d:6">ถ้าคุณช่วยทีมงาน 3 คน ให้เป็น แพลตินัม ตัวคุณจะได้เป็นมรกต และมีรายได้ประมาณ <span class="em">250,000 บาทต่อเดือน</span></p>
+          <p class="a r" style="--d:6">ถ้าคุณช่วยสายงาน 3 คน ให้เป็น แพลตินัม ตัวคุณจะได้เป็นมรกต และมีรายได้ประมาณ <span class="em">250,000 บาทต่อเดือน</span></p>
           <p class="a r" style="--d:8">ถ้าสะสมแพลตินัมต่อไป อีกรวมเป็น <span class="em">6 สายงาน</span> คุณจะได้เป็น<span class="em">ระดับเพชร</span> รายได้สูงขึ้นกว่า <span class="mk">400,000 บาทต่อเดือน</span><button class="inf" type="button" data-t="สิทธิ์ของระดับเพชร" data-c="เวลาท่องเที่ยวได้สิทธิ์นั่งเครื่องบินระดับนักธุรกิจ (Business Class) และได้รับการประกาศเกียรติคุณลงรูปหน้าปกของนิตยสารอะชีฟรายเดือนของแอมเวย์" aria-label="คำอธิบายเพิ่ม: สิทธิ์ของระดับเพชร">+</button></p>
         </div>
       </div>
@@ -1702,13 +1777,14 @@ a.brand{color:inherit;text-decoration:none}
     <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์ฟาวน์เดชั่น</span><small>BRONZE FOUNDATION INCENTIVE+</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
     <div class="three bf3">
       <div class="card a" style="--d:2"><img class="clay cico bob" src="img/tl3.webp" alt=""><div class="n">1</div><h3>คุณสมบัติ</h3>
-        <div class="bigc a z" style="--d:3"><b>12%</b><span>หรือต่ำกว่า</span></div>
+        <div class="bigc a z" style="--d:3"><b>9%</b><span>หรือต่ำกว่า</span></div>
         <p>ในปีคุณสมบัติ 2568/69<br>(ก.ย. 68 – ส.ค. 69)</p></div>
       <div class="card a" style="--d:4"><img class="clay cico bob" src="img/crowd.webp" alt=""><div class="n">2</div><h3>เงื่อนไข</h3>
         <div class="gtree">
-          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">9%</span></div><span class="gv">1,000 PV<button class="inf" type="button" data-t="เงื่อนไข 9%" data-c="ยอดซื้อส่วนตัวอย่างน้อย 1,000 PV" aria-label="คำอธิบายเพิ่ม: เงื่อนไข 9%">*</button></span></div>
+          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">9%</span></div><span class="gv">15,000 PV</span></div>
           <div class="stem"></div>
-          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""></div><span class="gv">3%</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""></div><span class="gv">3%</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""></div><span class="gv">3%</span></div></div>
+          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><span class="pbg">3%</span></div><span class="gv">2,500 PV</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><span class="pbg">3%</span></div><span class="gv">2,500 PV</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""><span class="pbg">3%</span></div><span class="gv">2,500 PV</span></div></div>
+          <p class="gnote a" style="--d:9">ยอดซื้อส่วนตัวอย่างน้อย <b>1,000 PV</b></p>
         </div></div>
       <div class="card a" style="--d:6"><img class="clay cico bob" src="img/coins.webp" alt=""><div class="n">3</div><h3>รางวัล</h3>
         <div class="bigc p2 a z" style="--d:7"><b>20%</b></div>
@@ -1752,13 +1828,15 @@ a.brand{color:inherit;text-decoration:none}
     <div class="ttl"><div class="title a">เงินรางวัล<span class="acc">บรอนซ์บิวเดอร์</span> และเข็มเกียรติคุณระดับบรอนซ์<small>BRONZE BUILDER INCENTIVE* &amp; BRONZE PIN*</small></div><div class="mchip a r" style="--d:1"><img src="img/clock.webp" alt="">รายเดือน</div></div>
     <div class="three bf3">
       <div class="card a" style="--d:2"><img class="clay cico bob" src="img/tl3.webp" alt=""><div class="n">1</div><h3>คุณสมบัติ</h3>
-        <div class="bigc txt a z" style="--d:3"><b>ไม่เคย</b><span>เป็นเข็มทอง</span></div>
+        <div class="bigc a z" style="--d:3"><b>15%</b></div>
+        <p class="qwd a r" style="--d:4">ไม่เคยเป็นเข็มทอง</p>
         <p>ระยะเวลา 2 ปีคุณสมบัติก่อนหน้า<br>ต้อง<span class="mk">ไม่เคยดำรงคุณสมบัติเป็นเข็มทอง</span><br><small class="sm">(ตั้งแต่เดือนกันยายน 2567 เป็นต้นไป)</small></p></div>
       <div class="card a" style="--d:4"><img class="clay cico bob" src="img/crowd.webp" alt=""><div class="n">2</div><h3>เงื่อนไข</h3>
         <div class="gtree">
-          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">15%</span></div><span class="gv">1,000 PV<button class="inf" type="button" data-t="เงื่อนไข 15%" data-c="ยอดซื้อส่วนตัวอย่างน้อย 1,000 PV" aria-label="คำอธิบายเพิ่ม: เงื่อนไข 15%">*</button></span></div>
+          <div class="gnode a z" style="--d:5"><div class="gav"><div class="ph you">คุณ</div><span class="pbg">15%</span></div><span class="gv">55,000 PV</span></div>
           <div class="stem"></div>
-          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""></div><span class="gv">6%</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""></div><span class="gv">6%</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""></div><span class="gv">6%</span></div></div>
+          <div class="kids"><div class="gnode a z" style="--d:6"><div class="gav"><img class="ph" src="img/fE.webp" alt=""><span class="pbg">6%</span></div><span class="gv">5,000 PV</span></div><div class="gnode a z" style="--d:7"><div class="gav"><img class="ph" src="img/fD.webp" alt=""><span class="pbg">6%</span></div><span class="gv">5,000 PV</span></div><div class="gnode a z" style="--d:8"><div class="gav"><img class="ph" src="img/fF.webp" alt=""><span class="pbg">6%</span></div><span class="gv">5,000 PV</span></div></div>
+          <p class="gnote a" style="--d:9">ยอดซื้อส่วนตัวอย่างน้อย <b>1,000 PV</b></p>
         </div></div>
       <div class="card a" style="--d:6"><img class="clay cico bob" src="img/coins.webp" alt=""><div class="n">3</div><h3>รางวัล</h3>
         <div class="bigc p2 a z" style="--d:7"><b>30%</b></div>
@@ -1861,13 +1939,12 @@ a.brand{color:inherit;text-decoration:none}
 </section>
 
 <!-- 22 -->
-<section class="slide cmp" id="s22" aria-label="เดือนกันยายน เข็มเงินใหม่">
+<section class="slide cmp" id="s22" aria-label="รวมเงินรางวัล เข็มเงินใหม่">
   <div class="inner">
-    <div class="title a ctr tico">เดือนกันยายน <span class="arw">&rarr;</span> <span class="acc">เข็มเงินใหม่</span><img class="a z" style="--d:1" src="img/pin-silver.webp" alt=""></div>
+    <div class="title a ctr tico">รวมเงินรางวัล <span class="arw">&rarr;</span> <span class="acc">เข็มเงินใหม่</span><img class="a z" style="--d:1" src="img/pin-silver.webp" alt=""></div>
     
-    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">60,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if"></span><span class="iv">1,500 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF</span><span class="if"></span><span class="iv">12,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB</span><span class="if"></span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/ic-cash.webp" alt=""></span><span class="il">ค่าตำแหน่ง</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib e">EBI</span><span class="il">EBI<button class="inf" type="button" data-t="EBI" data-c="จะได้รับเมื่อเป็นเข็มทอง" aria-label="คำอธิบายเพิ่ม: EBI">*</button></span><span class="if"></span><span class="iv">5,000 <small>บาท</small></span></div></div>
+    <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%<button class="inf" type="button" data-t="21%" data-c="โบนัสเฉลี่ย" aria-label="คำอธิบายเพิ่ม: 21%">*</button></span><span class="if"></span><span class="iv">60,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if"></span><span class="iv">1,500 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF</span><span class="if"></span><span class="iv">12,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB</span><span class="if"></span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/ic-cash.webp" alt=""></span><span class="il">ค่าตำแหน่ง</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib e">EBI</span><span class="il">EBI<button class="inf" type="button" data-t="EBI" data-c="จะได้รับเมื่อเป็นเข็มทอง" aria-label="คำอธิบายเพิ่ม: EBI">*</button></span><span class="if"></span><span class="iv">5,000 <small>บาท</small></span></div></div>
     <div class="result gr itot a z" style="--d:10"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="val">รวม <b><span class="num" data-to="106500">106,500</span> บาท</b></div></div>
-    <div class="nzb a z" style="--d:12"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1878,7 +1955,6 @@ a.brand{color:inherit;text-decoration:none}
     
     <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">กันยายน</span><span class="if"></span><span class="iv">101,500 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">ตุลาคม</span><span class="if"></span><span class="iv">91,500 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib im"><img src="img/clock.webp" alt=""></span><span class="il">พฤศจิกายน</span><span class="if"></span><span class="iv">131,500 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">15,000 <small>บาท</small></span></div></div>
     <div class="result gr itot a z" style="--d:8"><img class="clay rico bob" src="img/ic-cash.webp" alt=""><div class="val">รวม <b><span class="num" data-to="339500">339,500</span> บาท</b></div></div>
-    <div class="nzb a z" style="--d:10"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1889,7 +1965,6 @@ a.brand{color:inherit;text-decoration:none}
     
     <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if">60,000 x 6</span><span class="iv">360,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if">1,500 x 12</span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF</span><span class="if">12,000 x 6</span><span class="iv">72,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB</span><span class="if">18,000 x 6</span><span class="iv">108,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/pin-silver.webp" alt=""></span><span class="il">เข็มเงินใหม่</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-gold.webp" alt=""></span><span class="il">เข็มทองใหม่</span><span class="if"></span><span class="iv">40,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-platinum.webp" alt=""></span><span class="il">แพลตินัมใหม่</span><span class="if"></span><span class="iv">67,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">30,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib q">PQ</span><span class="il">PQ รายเดือน</span><span class="if">10% x 60,000</span><span class="iv">6,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib q">PQ</span><span class="il">PQ รายปี 20%</span><span class="if"></span><span class="iv">72,000 <small>บาท</small></span></div></div>
     <div class="result gr itot a z" style="--d:14"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="783000">783,000</span> บาท</b></div></div>
-    <div class="nzb a z" style="--d:16"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1900,7 +1975,6 @@ a.brand{color:inherit;text-decoration:none}
     <div class="result gr itot a z" style="--d:15"><img class="clay rico bob" src="img/moneybag.webp" alt=""><div class="val">รวม <b><span class="num" data-to="1527000">1,527,000</span> บาท</b></div></div>
     <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if">60,000 x 12</span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib c">GB</span><span class="il">Go bronze</span><span class="if">1,500 x 12</span><span class="iv">18,000 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib s">BF</span><span class="il">BF (20%)</span><span class="if">12,000 x 12</span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib g">BB</span><span class="il">BB (30%)</span><span class="if">18,000 x 12</span><span class="iv">216,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib im"><img src="img/pin-silver.webp" alt=""></span><span class="il">เข็มเงินใหม่</span><span class="if"></span><span class="iv">10,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-gold.webp" alt=""></span><span class="il">เข็มทองใหม่</span><span class="if"></span><span class="iv">40,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-platinum.webp" alt=""></span><span class="il">แพลตินัมใหม่</span><span class="if"></span><span class="iv">67,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-f-platinum.webp" alt=""></span><span class="il">แพลตินัมสองผู้สถาปนา</span><span class="if"></span><span class="iv">96,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib e">EBI</span><span class="il">EBI</span><span class="if"></span><span class="iv">30,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib q">PQ</span><span class="il">PQ รายเดือน 10% เดือนที่ 6-12</span><span class="if">6,000 x 7</span><span class="iv">42,000 <small>บาท</small></span></div><div class="ir a" style="--d:13"><span class="ib q">PQ</span><span class="il">PQ รายปี 20% ทั้ง 12 เดือน</span><span class="if">720,000 x 20%</span><span class="iv">144,000 <small>บาท</small></span></div></div>
     
-    <div class="nzb a z" style="--d:17"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1910,7 +1984,6 @@ a.brand{color:inherit;text-decoration:none}
     <div class="title a ctr tico"><span class="acc">มรกต</span>รายใหม่<img class="a z" style="--d:1" src="img/pin-emerald.webp" alt=""></div>
     <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib p1">%</span><span class="il">6% (3)</span><span class="if"></span><span class="iv">523,260 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib p1">%</span><span class="il">0.25% รายปี</span><span class="if"></span><span class="iv">90,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib q">PQ</span><span class="il">PQ รายปี (20%)</span><span class="if"></span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib s">FQ</span><span class="il">FQ (18Q)</span><span class="if"></span><span class="iv">156,978 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน</span><span class="if"></span><span class="iv">128,000 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน Q</span><span class="if"></span><span class="iv">192,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต</span><span class="if"></span><span class="iv">256,000 <small>บาท</small></span></div></div>
     <div class="result gr itot a z" style="--d:12"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="2210238">2,210,238</span> บาท</b></div></div>
-    <div class="nzb a z" style="--d:15"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1920,7 +1993,6 @@ a.brand{color:inherit;text-decoration:none}
     <div class="title a ctr tico"><span class="acc">เพชร</span>รายใหม่<img class="a z" style="--d:1" src="img/pin-diamond.webp" alt=""></div>
     <div class="inc a" style="--d:2"><div class="ir a" style="--d:3"><span class="ib p1">%</span><span class="il">21%</span><span class="if"></span><span class="iv">720,000 <small>บาท</small></span></div><div class="ir a" style="--d:4"><span class="ib p1">%</span><span class="il">6% (6)</span><span class="if"></span><span class="iv">1,046,520 <small>บาท</small></span></div><div class="ir a" style="--d:5"><span class="ib p1">%</span><span class="il">0.25% มรกต</span><span class="if"></span><span class="iv">180,000 <small>บาท</small></span></div><div class="ir a" style="--d:6"><span class="ib p1">%</span><span class="il">0.25% เพชร</span><span class="if"></span><span class="iv">336,000 <small>บาท</small></span></div><div class="ir a" style="--d:7"><span class="ib q">PQ</span><span class="il">PQ</span><span class="if"></span><span class="iv">144,000 <small>บาท</small></span></div><div class="ir a" style="--d:8"><span class="ib s">FQ</span><span class="il">FQ</span><span class="if"></span><span class="iv">523,260 <small>บาท</small></span></div><div class="ir a" style="--d:9"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน</span><span class="if"></span><span class="iv">128,000 <small>บาท</small></span></div><div class="ir a" style="--d:10"><span class="ib im"><img src="img/pin-sapphire.webp" alt=""></span><span class="il">ไพลิน Q</span><span class="if"></span><span class="iv">192,000 <small>บาท</small></span></div><div class="ir a" style="--d:11"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต</span><span class="if"></span><span class="iv">256,000 <small>บาท</small></span></div><div class="ir a" style="--d:12"><span class="ib im"><img src="img/pin-emerald.webp" alt=""></span><span class="il">มรกต Q</span><span class="if"></span><span class="iv">320,000 <small>บาท</small></span></div><div class="ir a" style="--d:13"><span class="ib im"><img src="img/pin-diamond.webp" alt=""></span><span class="il">เพชร</span><span class="if"></span><span class="iv">400,000 <small>บาท</small></span></div></div>
     <div class="result gr itot a z" style="--d:15"><img class="clay rico bob" src="img/coins.webp" alt=""><div class="val">รวม <b><span class="num" data-to="4245780">4,245,780</span> บาท</b></div></div>
-    <div class="nzb a z" style="--d:18"><img src="img/nz-band.webp" alt="นิวซีแลนด์"><span class="nzt">NEW ZEALAND<small>DREAM • EXPLORE • ACHIEVE</small></span></div>
   </div>
 </section>
 
@@ -1956,6 +2028,55 @@ a.brand{color:inherit;text-decoration:none}
   <button class="btn" id="next" aria-label="สไลด์ถัดไป"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
 </nav>
 
+<script src="slide-order.js"></script>
+<script>
+/* จัดลำดับสไลด์: ใช้ slide-order.js (ทุกเครื่อง) หรือลำดับที่แอดมินจัดไว้ในเครื่องนี้ ต้องทำก่อนสคริปต์เลื่อนสไลด์ */
+(function(){
+  var KEY='fl-slide-order', deck=document.getElementById('deck');
+  var all=[].slice.call(deck.children).filter(function(n){return n.classList&&n.classList.contains('slide')}), byId={};
+  all.forEach(function(s){byId[s.id]=s});
+  function clean(list){var seen={},out=[];(Array.isArray(list)?list:[]).forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;out.push(id)}});all.forEach(function(s){if(!seen[s.id])out.push(s.id)});return out}
+  function same(a,b){return a.join()===b.join()}
+  var site=clean(window.SLIDE_ORDER), base=site.join(), order=site, local=false;
+  try{var o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&o.base===base){var c=clean(o.order);if(!same(c,site)){order=c;local=true}}}catch(e){}
+  order.forEach(function(id){deck.appendChild(byId[id])});
+
+  /* ปุ่มสำหรับแอดมินในแผงตั้งค่า */
+  var pb=document.querySelector('#panel .pb'), foot=pb&&pb.querySelector('.foot');
+  if(!pb)return;
+  var sec=document.createElement('section');
+  sec.innerHTML='<h4>ลำดับสไลด์ <small>สำหรับแอดมิน ย้ายหน้าแผนธุรกิจขึ้นลงได้</small></h4><div class="chips"><button class="chip" type="button" id="ordOpen">จัดลำดับสไลด์</button></div>';
+  pb.insertBefore(sec,foot||null);
+  var css=document.createElement('style');
+  css.textContent='#opanel .ph{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}#opanel .ph h3{font-size:18px;font-weight:700}#opanel .x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;cursor:pointer}#opanel .pb{overflow-y:auto;padding:6px 18px 24px}#opanel .tip{font-family:Prompt;font-size:12.5px;color:var(--grey);line-height:1.5;margin:10px 0 8px}#opanel .st{font-family:Prompt;font-size:13px;font-weight:600;margin:12px 0 4px}#opanel ol{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}#opanel li{display:grid;grid-template-columns:30px minmax(0,1fr) 34px 34px;align-items:center;gap:6px;padding:6px 6px 6px 8px;border:1px solid var(--line);border-radius:12px;font-family:Prompt;font-size:13.5px;line-height:1.3;background:var(--card)}#opanel li.mv{border-color:var(--fill,#5fd0b8);background:var(--soft,#eefaf6)}#opanel li b{font-weight:700;color:var(--grey);text-align:center}#opanel li button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;cursor:pointer;padding:0}#opanel li button:disabled{opacity:.3;cursor:default}#opanel .chip{font-family:Prompt;font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin:0 4px 6px 0}#opanel .chip.pri{border-color:var(--ink);font-weight:700}#opanel #ocode{width:100%;font-family:ui-monospace,monospace;font-size:11px;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--bg2);color:var(--ink);resize:none}';
+  document.head.appendChild(css);
+  document.body.insertAdjacentHTML('beforeend','<div class="scrim" id="oscrim" hidden></div><aside class="panel" id="opanel" aria-label="จัดลำดับสไลด์" hidden><div class="ph"><h3>จัดลำดับสไลด์</h3><button class="x" id="oclose" type="button" aria-label="ปิด">&times;</button></div><div class="pb"><p class="tip">กดลูกศร ▲ ▼ เพื่อย้ายหน้า แล้วกด "ใช้ลำดับนี้" หน้าที่ย้ายแล้วจะมีกรอบสี</p><p class="st" id="ostate"></p><ol id="olist"></ol><button class="chip pri" type="button" id="oapply">ใช้ลำดับนี้</button><button class="chip" type="button" id="oreset">กลับไปใช้ลำดับของเว็บ</button><p class="tip">ลำดับที่จัดตรงนี้ใช้เฉพาะในเครื่องนี้ ถ้าอยากให้ทุกคนเห็น ให้กด "คัดลอกลำดับ" แล้วเอาไปวางแทนทั้งไฟล์ business-plan/slide-order.js</p><textarea id="ocode" readonly rows="4" aria-label="ลำดับสไลด์สำหรับแอดมิน"></textarea><button class="chip" type="button" id="ocopy">คัดลอกลำดับ</button> <span class="tip" id="ocopied"></span></div></aside>');
+  var op=document.getElementById('opanel'), os=document.getElementById('oscrim'), list=document.getElementById('olist'), work=order.slice();
+  function label(id){return byId[id].getAttribute('aria-label')||id}
+  function code(arr){return '/* ลำดับสไลด์แผนธุรกิจ (ใช้กับทุกเครื่อง)\n * แก้ลำดับได้โดยสลับบรรทัดด้านล่าง หรือกดปุ่มตั้งค่า (เฟือง) > จัดลำดับสไลด์ แล้วกด "คัดลอกลำดับ" มาวางแทนทั้งไฟล์\n * ห้ามลบบรรทัด: สไลด์ที่ไม่มีในรายการจะต่อท้ายให้เอง */\nwindow.SLIDE_ORDER = [\n'+arr.map(function(id,i){return '  "'+id+'"'+(i<arr.length-1?',':' ')+'      '.slice(id.length)+'// '+(i+1)+' '+label(id)}).join('\n')+'\n];\n'}
+  function draw(){
+    list.innerHTML='';
+    work.forEach(function(id,i){
+      var li=document.createElement('li');if(id!==site[i])li.className='mv';
+      li.innerHTML='<b>'+(i+1)+'</b><span></span><button type="button" aria-label="เลื่อนขึ้น">&#9650;</button><button type="button" aria-label="เลื่อนลง">&#9660;</button>';
+      li.children[1].textContent=label(id);
+      var up=li.children[2], dn=li.children[3];up.disabled=i===0;dn.disabled=i===work.length-1;
+      up.onclick=function(){mv(i,-1,0)};dn.onclick=function(){mv(i,1,1)};
+      list.appendChild(li);
+    });
+    document.getElementById('ostate').textContent=same(work,order)?(local?'ตอนนี้ใช้ลำดับที่จัดไว้ในเครื่องนี้':'ตอนนี้ใช้ลำดับของเว็บ'):'ยังไม่ได้กด "ใช้ลำดับนี้"';
+    document.getElementById('ocode').value=code(work);
+  }
+  function mv(i,d,k){var j=i+d;if(j<0||j>=work.length)return;var t=work[i];work[i]=work[j];work[j]=t;draw();var b=list.children[j]&&list.children[j].children[2+k];if(b&&!b.disabled)b.focus();else if(list.children[j])list.children[j].children[2+(1-k)].focus()}
+  function openO(on){op.hidden=!on;os.hidden=!on;if(on){work=order.slice();draw();document.getElementById('oclose').focus()}}
+  document.getElementById('ordOpen').onclick=function(){var pc=document.getElementById('pclose');if(pc)pc.click();openO(true)};
+  document.getElementById('oclose').onclick=os.onclick=function(){openO(false)};
+  document.getElementById('oapply').onclick=function(){try{if(same(work,site))localStorage.removeItem(KEY);else localStorage.setItem(KEY,JSON.stringify({base:base,order:work}))}catch(e){}location.reload()};
+  document.getElementById('oreset').onclick=function(){try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+  document.getElementById('ocopy').onclick=function(){var t=document.getElementById('ocode'),m=document.getElementById('ocopied');function ok(){m.textContent='คัดลอกแล้ว'}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t.value).then(ok,function(){t.select();document.execCommand('copy');ok()});else{t.select();document.execCommand('copy');ok()}};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!op.hidden)openO(false)});
+})();
+</script>
 <script src="../theme-config.js"></script>
 <script src="../theme.js"></script>
 <script>
@@ -1999,7 +2120,12 @@ a.brand{color:inherit;text-decoration:none}
   function count(el){
     var to=parseFloat(el.dataset.to), dec=parseInt(el.dataset.dec||'0',10);
     if(reduce){el.textContent=fmt(to,dec);return}
-    var t0=null,dur=1600,wait=el.closest('.slow')?2900:350; el.textContent=fmt(0,dec);
+    var t0=null,dur=1600,wait=el.closest('.slow')?2900:350;
+    /* lock the number's width at its final value, so only the digits move and the box around it stays still */
+    el.style.width=''; el.textContent=fmt(to,dec);
+    var fs=parseFloat(getComputedStyle(el).fontSize)||16, w=el.offsetWidth;
+    if(w){ el.style.display='inline-block'; el.style.textAlign='right'; el.style.whiteSpace='nowrap'; el.style.width=(w/fs+0.02)+'em'; }
+    el.textContent=fmt(0,dec);
     function step(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3);
       el.textContent=fmt(p<1?Math.floor(to*e*Math.pow(10,dec))/Math.pow(10,dec):to,dec); if(p<1)requestAnimationFrame(step); }
     setTimeout(function(){requestAnimationFrame(step)},wait);
